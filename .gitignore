@@ -1,0 +1,8 @@
+results/UNFROZEN/popgen/gbe_figures_v2/
+.figure_cache.json
+build/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.DS_Store

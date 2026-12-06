@@ -1,0 +1,526 @@
+site_id	isolate	state	score	boundary_flag	note
+I-L.1	CEW1	cew1	49.58	True	reference
+I-L.1	DF5111	unscored	NA	False	matrix code .: no flank maps; no sequence call
+I-L.1	DF5123	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+I-L.1	DF5062	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+I-L.1	CEZ-010	unscored	NA	True	matrix code >: only the retained-side flank maps; no sequence call
+I-L.1	CEZ-047	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+I-L.1	CEZ-061	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+I-L.1	CEZ-077	variant_ge_24.21	48.29	True	matrix code a: variant allele a (isolate_alleles.tsv)
+I-L.1	CEZ-083	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+I-L.1	CEZ-107	unscored	NA	True	matrix code >: only the retained-side flank maps; no sequence call
+I-L.1	CEZ-119	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+I-L.1	CEZ-138	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+I-L.1	CEZ-144	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+I-L.1	CEZ-156	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+I-L.1	CEZ-166	variant_ge_24.21	48.29	True	matrix code a: variant allele a (isolate_alleles.tsv)
+I-L.1	CEZ-224	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+I-L.1	CEZ-253	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+I-L.1	CEZ-263	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+I-L.1	CEZ-274	unscored	NA	True	matrix code >: only the retained-side flank maps; no sequence call
+I-L.1	DF5103	unscored	NA	False	matrix code .: no flank maps; no sequence call
+I-L.1	DF5110	unresolved	NA	True	matrix code ~: ONT consensus within edit distance of CEW1; variant not separable from read error
+I-L.2	CEW1	cew1	42.41	False	reference
+I-L.2	DF5111	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+I-L.2	DF5123	cew1	NA	False	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+I-L.2	DF5062	variant_ge_24.21	43.22	False	matrix code a: variant allele a (isolate_alleles.tsv)
+I-L.2	CEZ-010	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+I-L.2	CEZ-047	cew1	42.41	False	matrix code =: CEW1 allele read across all 33 positions
+I-L.2	CEZ-061	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+I-L.2	CEZ-077	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+I-L.2	CEZ-083	unresolved	NA	False	matrix code ~: ONT consensus within edit distance of CEW1; variant not separable from read error
+I-L.2	CEZ-107	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+I-L.2	CEZ-119	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+I-L.2	CEZ-138	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+I-L.2	CEZ-144	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+I-L.2	CEZ-156	cew1	42.41	False	matrix code =: CEW1 allele read across all 33 positions
+I-L.2	CEZ-166	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+I-L.2	CEZ-224	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+I-L.2	CEZ-253	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+I-L.2	CEZ-263	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+I-L.2	CEZ-274	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+I-L.2	DF5103	cew1	NA	False	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+I-L.2	DF5110	cew1	42.41	False	matrix code =: CEW1 allele read across all 33 positions
+I-L.3	CEW1	cew1	31.19	False	reference
+I-L.3	DF5111	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+I-L.3	DF5123	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+I-L.3	DF5062	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+I-L.3	CEZ-010	unscored	NA	False	matrix code .: no flank maps; no sequence call
+I-L.3	CEZ-047	unscored	NA	False	matrix code .: no flank maps; no sequence call
+I-L.3	CEZ-061	unscored	NA	False	matrix code .: no flank maps; no sequence call
+I-L.3	CEZ-077	unscored	NA	False	matrix code .: no flank maps; no sequence call
+I-L.3	CEZ-083	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+I-L.3	CEZ-107	unscored	NA	False	matrix code .: no flank maps; no sequence call
+I-L.3	CEZ-119	unscored	NA	False	matrix code <: only the other flank maps; no sequence call
+I-L.3	CEZ-138	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+I-L.3	CEZ-144	unscored	NA	False	matrix code .: no flank maps; no sequence call
+I-L.3	CEZ-156	unscored	NA	False	matrix code .: no flank maps; no sequence call
+I-L.3	CEZ-166	unscored	NA	False	matrix code .: no flank maps; no sequence call
+I-L.3	CEZ-224	unscored	NA	False	matrix code .: no flank maps; no sequence call
+I-L.3	CEZ-253	unscored	NA	False	matrix code .: no flank maps; no sequence call
+I-L.3	CEZ-263	unscored	NA	False	matrix code .: no flank maps; no sequence call
+I-L.3	CEZ-274	unscored	NA	False	matrix code .: no flank maps; no sequence call
+I-L.3	DF5103	unscored	NA	False	matrix code .: no flank maps; no sequence call
+I-L.3	DF5110	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+I-R.1	CEW1	cew1	46.88	True	reference
+I-R.1	DF5111	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+I-R.1	DF5123	cew1	46.88	True	matrix code =: CEW1 allele read across all 33 positions
+I-R.1	DF5062	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+I-R.1	CEZ-010	cew1	NA	False	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+I-R.1	CEZ-047	cew1	46.88	True	matrix code =: CEW1 allele read across all 33 positions
+I-R.1	CEZ-061	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+I-R.1	CEZ-077	cew1	46.88	True	matrix code =: CEW1 allele read across all 33 positions
+I-R.1	CEZ-083	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+I-R.1	CEZ-107	cew1	46.88	True	matrix code =: CEW1 allele read across all 33 positions
+I-R.1	CEZ-119	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+I-R.1	CEZ-138	cew1	46.88	True	matrix code =: CEW1 allele read across all 33 positions
+I-R.1	CEZ-144	unscored	NA	True	matrix code >: only the retained-side flank maps; no sequence call
+I-R.1	CEZ-156	cew1	46.88	True	matrix code =: CEW1 allele read across all 33 positions
+I-R.1	CEZ-166	cew1	46.88	True	matrix code =: CEW1 allele read across all 33 positions
+I-R.1	CEZ-224	unscored	NA	True	matrix code >: only the retained-side flank maps; no sequence call
+I-R.1	CEZ-253	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+I-R.1	CEZ-263	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+I-R.1	CEZ-274	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+I-R.1	DF5103	cew1	46.88	True	matrix code =: CEW1 allele read across all 33 positions
+I-R.1	DF5110	unscored	NA	True	matrix code .: no flank maps; no sequence call
+II-L.1	CEW1	cew1	37.74	True	reference
+II-L.1	DF5111	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+II-L.1	DF5123	unresolved	NA	True	matrix code ~: ONT consensus within edit distance of CEW1; variant not separable from read error
+II-L.1	DF5062	variant_ge_24.21	28.98	True	matrix code a: variant allele a (isolate_alleles.tsv)
+II-L.1	CEZ-010	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+II-L.1	CEZ-047	cew1	37.74	True	matrix code =: CEW1 allele read across all 33 positions
+II-L.1	CEZ-061	cew1	37.74	True	matrix code =: CEW1 allele read across all 33 positions
+II-L.1	CEZ-077	cew1	37.74	True	matrix code =: CEW1 allele read across all 33 positions
+II-L.1	CEZ-083	cew1	37.74	True	matrix code =: CEW1 allele read across all 33 positions
+II-L.1	CEZ-107	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+II-L.1	CEZ-119	cew1	37.74	True	matrix code =: CEW1 allele read across all 33 positions
+II-L.1	CEZ-138	unresolved	NA	True	matrix code o: ONT consensus farther from CEW1; variant or read error
+II-L.1	CEZ-144	cew1	37.74	True	matrix code =: CEW1 allele read across all 33 positions
+II-L.1	CEZ-156	cew1	37.74	True	matrix code =: CEW1 allele read across all 33 positions
+II-L.1	CEZ-166	cew1	37.74	True	matrix code =: CEW1 allele read across all 33 positions
+II-L.1	CEZ-224	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+II-L.1	CEZ-253	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+II-L.1	CEZ-263	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+II-L.1	CEZ-274	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+II-L.1	DF5103	cew1	37.74	True	matrix code =: CEW1 allele read across all 33 positions
+II-L.1	DF5110	cew1	37.74	True	matrix code =: CEW1 allele read across all 33 positions
+II-R.1	CEW1	cew1	29.44	True	reference
+II-R.1	DF5111	cew1	29.44	True	matrix code =: CEW1 allele read across all 33 positions
+II-R.1	DF5123	cew1	29.44	True	matrix code =: CEW1 allele read across all 33 positions
+II-R.1	DF5062	cew1	29.44	True	matrix code =: CEW1 allele read across all 33 positions
+II-R.1	CEZ-010	cew1	29.44	True	matrix code =: CEW1 allele read across all 33 positions
+II-R.1	CEZ-047	cew1	29.44	True	matrix code =: CEW1 allele read across all 33 positions
+II-R.1	CEZ-061	unscored	NA	True	matrix code >: only the retained-side flank maps; no sequence call
+II-R.1	CEZ-077	cew1	29.44	True	matrix code =: CEW1 allele read across all 33 positions
+II-R.1	CEZ-083	cew1	29.44	True	matrix code =: CEW1 allele read across all 33 positions
+II-R.1	CEZ-107	unresolved	NA	True	matrix code ~: ONT consensus within edit distance of CEW1; variant not separable from read error
+II-R.1	CEZ-119	cew1	29.44	True	matrix code =: CEW1 allele read across all 33 positions
+II-R.1	CEZ-138	unresolved	NA	True	matrix code ~: ONT consensus within edit distance of CEW1; variant not separable from read error
+II-R.1	CEZ-144	cew1	29.44	True	matrix code =: CEW1 allele read across all 33 positions
+II-R.1	CEZ-156	cew1	29.44	True	matrix code =: CEW1 allele read across all 33 positions
+II-R.1	CEZ-166	cew1	29.44	True	matrix code =: CEW1 allele read across all 33 positions
+II-R.1	CEZ-224	unscored	NA	True	matrix code >: only the retained-side flank maps; no sequence call
+II-R.1	CEZ-253	cew1	29.44	True	matrix code =: CEW1 allele read across all 33 positions
+II-R.1	CEZ-263	cew1	29.44	True	matrix code =: CEW1 allele read across all 33 positions
+II-R.1	CEZ-274	cew1	29.44	True	matrix code =: CEW1 allele read across all 33 positions
+II-R.1	DF5103	unscored	NA	True	matrix code >: only the retained-side flank maps; no sequence call
+II-R.1	DF5110	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+II-R.2	CEW1	cew1	36.13	False	reference
+II-R.2	DF5111	cew1	36.13	False	matrix code =: CEW1 allele read across all 33 positions
+II-R.2	DF5123	variant_ge_24.21	38.26	False	matrix code a: variant allele a (isolate_alleles.tsv)
+II-R.2	DF5062	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+II-R.2	CEZ-010	unscored	NA	False	matrix code .: no flank maps; no sequence call
+II-R.2	CEZ-047	variant_ge_24.21	38.26	False	matrix code a: variant allele a (isolate_alleles.tsv)
+II-R.2	CEZ-061	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+II-R.2	CEZ-077	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+II-R.2	CEZ-083	variant_ge_24.21	29.62	False	matrix code b: variant allele b (isolate_alleles.tsv)
+II-R.2	CEZ-107	variant_ge_24.21	34.22	False	matrix code c: variant allele c (isolate_alleles.tsv)
+II-R.2	CEZ-119	unscored	NA	False	matrix code .: no flank maps; no sequence call
+II-R.2	CEZ-138	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+II-R.2	CEZ-144	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+II-R.2	CEZ-156	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+II-R.2	CEZ-166	variant_ge_24.21	38.26	False	matrix code a: variant allele a (isolate_alleles.tsv)
+II-R.2	CEZ-224	unscored	NA	False	matrix code .: no flank maps; no sequence call
+II-R.2	CEZ-253	unscored	NA	False	matrix code .: no flank maps; no sequence call
+II-R.2	CEZ-263	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+II-R.2	CEZ-274	variant_ge_24.21	38.26	False	matrix code a: variant allele a (isolate_alleles.tsv)
+II-R.2	DF5103	variant_ge_24.21	38.26	False	matrix code a: variant allele a (isolate_alleles.tsv)
+II-R.2	DF5110	variant_ge_24.21	38.26	False	matrix code a: variant allele a (isolate_alleles.tsv)
+III-L.1	CEW1	cew1	35.68	True	reference
+III-L.1	DF5111	unscored	NA	False	matrix code .: no flank maps; no sequence call
+III-L.1	DF5123	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+III-L.1	DF5062	unscored	NA	False	matrix code .: no flank maps; no sequence call
+III-L.1	CEZ-010	unscored	NA	True	matrix code >: only the retained-side flank maps; no sequence call
+III-L.1	CEZ-047	cew1	35.68	True	matrix code =: CEW1 allele read across all 33 positions
+III-L.1	CEZ-061	cew1	35.68	True	matrix code =: CEW1 allele read across all 33 positions
+III-L.1	CEZ-077	cew1	35.68	True	matrix code =: CEW1 allele read across all 33 positions
+III-L.1	CEZ-083	cew1	35.68	True	matrix code =: CEW1 allele read across all 33 positions
+III-L.1	CEZ-107	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+III-L.1	CEZ-119	cew1	35.68	True	matrix code =: CEW1 allele read across all 33 positions
+III-L.1	CEZ-138	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+III-L.1	CEZ-144	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+III-L.1	CEZ-156	cew1	35.68	True	matrix code =: CEW1 allele read across all 33 positions
+III-L.1	CEZ-166	cew1	35.68	True	matrix code =: CEW1 allele read across all 33 positions
+III-L.1	CEZ-224	cew1	35.68	True	matrix code =: CEW1 allele read across all 33 positions
+III-L.1	CEZ-253	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+III-L.1	CEZ-263	cew1	35.68	True	matrix code =: CEW1 allele read across all 33 positions
+III-L.1	CEZ-274	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+III-L.1	DF5103	cew1	35.68	True	matrix code =: CEW1 allele read across all 33 positions
+III-L.1	DF5110	cew1	35.68	True	matrix code =: CEW1 allele read across all 33 positions
+III-R.1	CEW1	cew1	50.23	True	reference
+III-R.1	DF5111	variant_ge_24.21	50.41	True	matrix code a: variant allele a (isolate_alleles.tsv)
+III-R.1	DF5123	cew1	50.23	True	matrix code =: CEW1 allele read across all 33 positions
+III-R.1	DF5062	cew1	50.23	True	matrix code =: CEW1 allele read across all 33 positions
+III-R.1	CEZ-010	unresolved	NA	True	matrix code ~: ONT consensus within edit distance of CEW1; variant not separable from read error
+III-R.1	CEZ-047	cew1	50.23	True	matrix code =: CEW1 allele read across all 33 positions
+III-R.1	CEZ-061	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+III-R.1	CEZ-077	cew1	50.23	True	matrix code =: CEW1 allele read across all 33 positions
+III-R.1	CEZ-083	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+III-R.1	CEZ-107	cew1	50.23	True	matrix code =: CEW1 allele read across all 33 positions
+III-R.1	CEZ-119	cew1	50.23	True	matrix code =: CEW1 allele read across all 33 positions
+III-R.1	CEZ-138	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+III-R.1	CEZ-144	cew1	50.23	True	matrix code =: CEW1 allele read across all 33 positions
+III-R.1	CEZ-156	cew1	50.23	True	matrix code =: CEW1 allele read across all 33 positions
+III-R.1	CEZ-166	cew1	50.23	True	matrix code =: CEW1 allele read across all 33 positions
+III-R.1	CEZ-224	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+III-R.1	CEZ-253	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+III-R.1	CEZ-263	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+III-R.1	CEZ-274	unresolved	NA	True	matrix code x: assembly 33-mer far from CEW1 or low-scoring; no read layer confirms a motif
+III-R.1	DF5103	unresolved	NA	True	matrix code o: ONT consensus farther from CEW1; variant or read error
+III-R.1	DF5110	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+III-R.2	CEW1	cew1	28.06	False	reference
+III-R.2	DF5111	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+III-R.2	DF5123	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+III-R.2	DF5062	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+III-R.2	CEZ-010	unscored	NA	False	matrix code .: no flank maps; no sequence call
+III-R.2	CEZ-047	unscored	NA	False	matrix code .: no flank maps; no sequence call
+III-R.2	CEZ-061	unscored	NA	False	matrix code .: no flank maps; no sequence call
+III-R.2	CEZ-077	unscored	NA	False	matrix code .: no flank maps; no sequence call
+III-R.2	CEZ-083	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+III-R.2	CEZ-107	unscored	NA	False	matrix code .: no flank maps; no sequence call
+III-R.2	CEZ-119	unscored	NA	False	matrix code .: no flank maps; no sequence call
+III-R.2	CEZ-138	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+III-R.2	CEZ-144	unscored	NA	False	matrix code .: no flank maps; no sequence call
+III-R.2	CEZ-156	unscored	NA	False	matrix code .: no flank maps; no sequence call
+III-R.2	CEZ-166	unscored	NA	False	matrix code .: no flank maps; no sequence call
+III-R.2	CEZ-224	unscored	NA	False	matrix code .: no flank maps; no sequence call
+III-R.2	CEZ-253	unscored	NA	False	matrix code .: no flank maps; no sequence call
+III-R.2	CEZ-263	unscored	NA	False	matrix code .: no flank maps; no sequence call
+III-R.2	CEZ-274	unscored	NA	False	matrix code .: no flank maps; no sequence call
+III-R.2	DF5103	unscored	NA	False	matrix code .: no flank maps; no sequence call
+III-R.2	DF5110	unscored	NA	False	matrix code .: no flank maps; no sequence call
+IV-L.1	CEW1	cew1	31.09	True	reference
+IV-L.1	DF5111	cew1	31.09	True	matrix code =: CEW1 allele read across all 33 positions
+IV-L.1	DF5123	deleted	NA	False	matrix code D: ONT reads carry a deletion covering the site
+IV-L.1	DF5062	cew1	31.09	True	matrix code =: CEW1 allele read across all 33 positions
+IV-L.1	CEZ-010	unscored	NA	True	matrix code >: only the retained-side flank maps; no sequence call
+IV-L.1	CEZ-047	cew1	31.09	True	matrix code =: CEW1 allele read across all 33 positions
+IV-L.1	CEZ-061	cew1	31.09	True	matrix code =: CEW1 allele read across all 33 positions
+IV-L.1	CEZ-077	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+IV-L.1	CEZ-083	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+IV-L.1	CEZ-107	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+IV-L.1	CEZ-119	cew1	31.09	True	matrix code =: CEW1 allele read across all 33 positions
+IV-L.1	CEZ-138	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+IV-L.1	CEZ-144	cew1	NA	False	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+IV-L.1	CEZ-156	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+IV-L.1	CEZ-166	cew1	31.09	True	matrix code =: CEW1 allele read across all 33 positions
+IV-L.1	CEZ-224	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+IV-L.1	CEZ-253	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+IV-L.1	CEZ-263	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+IV-L.1	CEZ-274	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+IV-L.1	DF5103	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+IV-L.1	DF5110	variant_ge_24.21	24.21	True	rearranged allele: CEW1 for 30 bp, then IV:39,803 breakpoint; ivl_round5/df5110_33mer_allele.tsv; matrix code h (CEW1 to the cut) superseded
+IV-L.2	CEW1	cew1	38.26	False	reference
+IV-L.2	DF5111	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+IV-L.2	DF5123	cew1	38.26	True	matrix code =: CEW1 allele read across all 33 positions
+IV-L.2	DF5062	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+IV-L.2	CEZ-010	unscored	NA	False	matrix code .: no flank maps; no sequence call
+IV-L.2	CEZ-047	cew1	38.26	False	matrix code =: CEW1 allele read across all 33 positions
+IV-L.2	CEZ-061	cew1	38.26	False	matrix code =: CEW1 allele read across all 33 positions
+IV-L.2	CEZ-077	cew1	NA	False	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+IV-L.2	CEZ-083	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+IV-L.2	CEZ-107	variant_ge_24.21	34.22	False	matrix code a: variant allele a (isolate_alleles.tsv)
+IV-L.2	CEZ-119	unscored	NA	False	matrix code .: no flank maps; no sequence call
+IV-L.2	CEZ-138	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+IV-L.2	CEZ-144	cew1	38.26	False	matrix code =: CEW1 allele read across all 33 positions
+IV-L.2	CEZ-156	cew1	NA	False	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+IV-L.2	CEZ-166	cew1	38.26	False	matrix code =: CEW1 allele read across all 33 positions
+IV-L.2	CEZ-224	unscored	NA	False	matrix code .: no flank maps; no sequence call
+IV-L.2	CEZ-253	unscored	NA	False	matrix code .: no flank maps; no sequence call
+IV-L.2	CEZ-263	unscored	NA	False	matrix code .: no flank maps; no sequence call
+IV-L.2	CEZ-274	cew1	38.26	False	matrix code =: CEW1 allele read across all 33 positions
+IV-L.2	DF5103	cew1	38.26	False	matrix code =: CEW1 allele read across all 33 positions
+IV-L.2	DF5110	cew1	38.26	False	matrix code =: CEW1 allele read across all 33 positions
+IV-L.3	CEW1	cew1	35.86	False	reference
+IV-L.3	DF5111	cew1	35.86	False	matrix code =: CEW1 allele read across all 33 positions
+IV-L.3	DF5123	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+IV-L.3	DF5062	cew1	35.86	False	matrix code =: CEW1 allele read across all 33 positions
+IV-L.3	CEZ-010	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+IV-L.3	CEZ-047	unscored	NA	False	matrix code <: only the other flank maps; no sequence call
+IV-L.3	CEZ-061	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+IV-L.3	CEZ-077	deleted	NA	False	matrix code D: ONT reads carry a deletion covering the site
+IV-L.3	CEZ-083	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+IV-L.3	CEZ-107	deleted	NA	False	matrix code D: ONT reads carry a deletion covering the site
+IV-L.3	CEZ-119	unscored	NA	False	matrix code <: only the other flank maps; no sequence call
+IV-L.3	CEZ-138	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+IV-L.3	CEZ-144	deleted	NA	False	matrix code D: ONT reads carry a deletion covering the site
+IV-L.3	CEZ-156	unscored	NA	False	matrix code <: only the other flank maps; no sequence call
+IV-L.3	CEZ-166	deleted	NA	False	matrix code D: ONT reads carry a deletion covering the site
+IV-L.3	CEZ-224	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+IV-L.3	CEZ-253	unscored	NA	False	matrix code <: only the other flank maps; no sequence call
+IV-L.3	CEZ-263	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+IV-L.3	CEZ-274	unresolved	NA	False	matrix code o: ONT consensus farther from CEW1; variant or read error
+IV-L.3	DF5103	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+IV-L.3	DF5110	unscored	NA	False	matrix code .: no flank maps; no sequence call
+IV-R.1	CEW1	cew1	36.05	True	reference
+IV-R.1	DF5111	unresolved	NA	True	matrix code ~: ONT consensus within edit distance of CEW1; variant not separable from read error
+IV-R.1	DF5123	unresolved	NA	True	matrix code x: assembly 33-mer far from CEW1 or low-scoring; no read layer confirms a motif
+IV-R.1	DF5062	cew1	36.05	True	matrix code =: CEW1 allele read across all 33 positions
+IV-R.1	CEZ-010	cew1	36.05	True	matrix code =: CEW1 allele read across all 33 positions
+IV-R.1	CEZ-047	cew1	36.05	True	matrix code =: CEW1 allele read across all 33 positions
+IV-R.1	CEZ-061	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+IV-R.1	CEZ-077	cew1	36.05	True	matrix code =: CEW1 allele read across all 33 positions
+IV-R.1	CEZ-083	variant_ge_24.21	38.65	True	matrix code a: variant allele a (isolate_alleles.tsv)
+IV-R.1	CEZ-107	cew1	36.05	True	matrix code =: CEW1 allele read across all 33 positions
+IV-R.1	CEZ-119	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+IV-R.1	CEZ-138	variant_ge_24.21	34.07	True	matrix code b: variant allele b (isolate_alleles.tsv)
+IV-R.1	CEZ-144	unscored	NA	True	matrix code >: only the retained-side flank maps; no sequence call
+IV-R.1	CEZ-156	cew1	36.05	True	matrix code =: CEW1 allele read across all 33 positions
+IV-R.1	CEZ-166	cew1	36.05	True	matrix code =: CEW1 allele read across all 33 positions
+IV-R.1	CEZ-224	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+IV-R.1	CEZ-253	unscored	NA	True	matrix code >: only the retained-side flank maps; no sequence call
+IV-R.1	CEZ-263	cew1	36.05	True	matrix code =: CEW1 allele read across all 33 positions
+IV-R.1	CEZ-274	variant_ge_24.21	28.55	True	matrix code c: variant allele c (isolate_alleles.tsv)
+IV-R.1	DF5103	unscored	NA	True	matrix code >: only the retained-side flank maps; no sequence call
+IV-R.1	DF5110	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+V-L.1	CEW1	cew1	46.97	True	reference
+V-L.1	DF5111	cew1	46.97	True	matrix code =: CEW1 allele read across all 33 positions
+V-L.1	DF5123	cew1	46.97	True	matrix code =: CEW1 allele read across all 33 positions
+V-L.1	DF5062	cew1	46.97	True	matrix code =: CEW1 allele read across all 33 positions
+V-L.1	CEZ-010	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+V-L.1	CEZ-047	both	NA	True	deleted and intact alleles (2 of 6 spanning ONT reads deleted); matrix code ~
+V-L.1	CEZ-061	deleted	NA	False	matrix code D: ONT reads carry a deletion covering the site
+V-L.1	CEZ-077	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+V-L.1	CEZ-083	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+V-L.1	CEZ-107	unresolved	NA	True	matrix code x: assembly 33-mer far from CEW1 or low-scoring; no read layer confirms a motif
+V-L.1	CEZ-119	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+V-L.1	CEZ-138	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+V-L.1	CEZ-144	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+V-L.1	CEZ-156	unresolved	NA	True	matrix code o: ONT consensus farther from CEW1; variant or read error
+V-L.1	CEZ-166	cew1	46.97	True	matrix code =: CEW1 allele read across all 33 positions
+V-L.1	CEZ-224	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+V-L.1	CEZ-253	unresolved	NA	True	matrix code ~: ONT consensus within edit distance of CEW1; variant not separable from read error
+V-L.1	CEZ-263	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+V-L.1	CEZ-274	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+V-L.1	DF5103	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+V-L.1	DF5110	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+V-L.2	CEW1	cew1	35.86	False	reference
+V-L.2	DF5111	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+V-L.2	DF5123	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+V-L.2	DF5062	variant_ge_24.21	26.79	False	matrix code a-: variant allele a (isolate_alleles.tsv)
+V-L.2	CEZ-010	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+V-L.2	CEZ-047	cew1	35.86	False	matrix code =: CEW1 allele read across all 33 positions
+V-L.2	CEZ-061	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+V-L.2	CEZ-077	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+V-L.2	CEZ-083	unresolved	NA	False	matrix code o: ONT consensus farther from CEW1; variant or read error
+V-L.2	CEZ-107	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+V-L.2	CEZ-119	unscored	NA	False	matrix code <: only the other flank maps; no sequence call
+V-L.2	CEZ-138	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+V-L.2	CEZ-144	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+V-L.2	CEZ-156	cew1	35.86	False	matrix code =: CEW1 allele read across all 33 positions
+V-L.2	CEZ-166	unscored	NA	False	matrix code <: only the other flank maps; no sequence call
+V-L.2	CEZ-224	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+V-L.2	CEZ-253	unscored	NA	False	matrix code <: only the other flank maps; no sequence call
+V-L.2	CEZ-263	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+V-L.2	CEZ-274	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+V-L.2	DF5103	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+V-L.2	DF5110	unscored	NA	False	matrix code .: no flank maps; no sequence call
+V-L.3	CEW1	cew1	46.97	False	reference
+V-L.3	DF5111	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+V-L.3	DF5123	cew1	NA	False	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+V-L.3	DF5062	deleted	NA	False	matrix code D: ONT reads carry a deletion covering the site
+V-L.3	CEZ-010	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+V-L.3	CEZ-047	deleted	NA	False	matrix code D: ONT reads carry a deletion covering the site
+V-L.3	CEZ-061	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+V-L.3	CEZ-077	cew1	NA	False	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+V-L.3	CEZ-083	unresolved	NA	False	matrix code o: ONT consensus farther from CEW1; variant or read error
+V-L.3	CEZ-107	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+V-L.3	CEZ-119	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+V-L.3	CEZ-138	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+V-L.3	CEZ-144	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+V-L.3	CEZ-156	deleted	NA	False	matrix code D: ONT reads carry a deletion covering the site
+V-L.3	CEZ-166	cew1	NA	False	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+V-L.3	CEZ-224	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+V-L.3	CEZ-253	cew1	NA	False	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+V-L.3	CEZ-263	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+V-L.3	CEZ-274	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+V-L.3	DF5103	cew1	NA	False	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+V-L.3	DF5110	unscored	NA	False	matrix code <: only the other flank maps; no sequence call
+V-L.4	CEW1	cew1	35.86	False	reference
+V-L.4	DF5111	unresolved	NA	False	matrix code ~: ONT consensus within edit distance of CEW1; variant not separable from read error
+V-L.4	DF5123	cew1	35.86	False	matrix code =: CEW1 allele read across all 33 positions
+V-L.4	DF5062	variant_ge_24.21	26.79	False	matrix code a-: variant allele a (isolate_alleles.tsv)
+V-L.4	CEZ-010	cew1	35.86	False	matrix code =: CEW1 allele read across all 33 positions
+V-L.4	CEZ-047	cew1	35.86	False	matrix code =: CEW1 allele read across all 33 positions
+V-L.4	CEZ-061	cew1	35.86	False	matrix code =: CEW1 allele read across all 33 positions
+V-L.4	CEZ-077	cew1	35.86	False	matrix code =: CEW1 allele read across all 33 positions
+V-L.4	CEZ-083	unresolved	NA	False	matrix code ~: ONT consensus within edit distance of CEW1; variant not separable from read error
+V-L.4	CEZ-107	cew1	35.86	False	matrix code =: CEW1 allele read across all 33 positions
+V-L.4	CEZ-119	unscored	NA	False	matrix code .: no flank maps; no sequence call
+V-L.4	CEZ-138	cew1	35.86	False	matrix code =: CEW1 allele read across all 33 positions
+V-L.4	CEZ-144	cew1	35.86	False	matrix code =: CEW1 allele read across all 33 positions
+V-L.4	CEZ-156	cew1	35.86	False	matrix code =: CEW1 allele read across all 33 positions
+V-L.4	CEZ-166	cew1	35.86	False	matrix code =: CEW1 allele read across all 33 positions
+V-L.4	CEZ-224	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+V-L.4	CEZ-253	cew1	35.86	False	matrix code =: CEW1 allele read across all 33 positions
+V-L.4	CEZ-263	cew1	35.86	False	matrix code =: CEW1 allele read across all 33 positions
+V-L.4	CEZ-274	cew1	35.86	False	matrix code =: CEW1 allele read across all 33 positions
+V-L.4	DF5103	cew1	35.86	False	matrix code =: CEW1 allele read across all 33 positions
+V-L.4	DF5110	unscored	NA	False	matrix code .: no flank maps; no sequence call
+V-R.1	CEW1	cew1	48.29	True	reference
+V-R.1	DF5111	cew1	48.29	True	matrix code =: CEW1 allele read across all 33 positions
+V-R.1	DF5123	cew1	48.29	True	matrix code =: CEW1 allele read across all 33 positions
+V-R.1	DF5062	cew1	48.29	True	matrix code =: CEW1 allele read across all 33 positions
+V-R.1	CEZ-010	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+V-R.1	CEZ-047	cew1	48.29	True	matrix code =: CEW1 allele read across all 33 positions
+V-R.1	CEZ-061	cew1	48.29	True	matrix code =: CEW1 allele read across all 33 positions
+V-R.1	CEZ-077	cew1	48.29	True	matrix code =: CEW1 allele read across all 33 positions
+V-R.1	CEZ-083	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+V-R.1	CEZ-107	unresolved	NA	True	matrix code ~: ONT consensus within edit distance of CEW1; variant not separable from read error
+V-R.1	CEZ-119	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+V-R.1	CEZ-138	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+V-R.1	CEZ-144	cew1	48.29	True	matrix code =: CEW1 allele read across all 33 positions
+V-R.1	CEZ-156	cew1	48.29	True	matrix code =: CEW1 allele read across all 33 positions
+V-R.1	CEZ-166	cew1	48.29	True	matrix code =: CEW1 allele read across all 33 positions
+V-R.1	CEZ-224	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+V-R.1	CEZ-253	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+V-R.1	CEZ-263	cew1	48.29	True	matrix code =: CEW1 allele read across all 33 positions
+V-R.1	CEZ-274	variant_ge_24.21	47.25	True	matrix code a: variant allele a (isolate_alleles.tsv)
+V-R.1	DF5103	cew1	48.29	True	matrix code =: CEW1 allele read across all 33 positions
+V-R.1	DF5110	cew1	48.29	True	matrix code =: CEW1 allele read across all 33 positions
+V-R.2	CEW1	cew1	28.06	False	reference
+V-R.2	DF5111	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+V-R.2	DF5123	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+V-R.2	DF5062	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+V-R.2	CEZ-010	unscored	NA	False	matrix code .: no flank maps; no sequence call
+V-R.2	CEZ-047	unscored	NA	False	matrix code .: no flank maps; no sequence call
+V-R.2	CEZ-061	unscored	NA	False	matrix code .: no flank maps; no sequence call
+V-R.2	CEZ-077	unscored	NA	False	matrix code .: no flank maps; no sequence call
+V-R.2	CEZ-083	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+V-R.2	CEZ-107	unscored	NA	False	matrix code .: no flank maps; no sequence call
+V-R.2	CEZ-119	unscored	NA	False	matrix code .: no flank maps; no sequence call
+V-R.2	CEZ-138	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+V-R.2	CEZ-144	unscored	NA	False	matrix code .: no flank maps; no sequence call
+V-R.2	CEZ-156	unscored	NA	False	matrix code .: no flank maps; no sequence call
+V-R.2	CEZ-166	unscored	NA	False	matrix code .: no flank maps; no sequence call
+V-R.2	CEZ-224	unscored	NA	False	matrix code .: no flank maps; no sequence call
+V-R.2	CEZ-253	unscored	NA	False	matrix code .: no flank maps; no sequence call
+V-R.2	CEZ-263	unscored	NA	False	matrix code .: no flank maps; no sequence call
+V-R.2	CEZ-274	unscored	NA	False	matrix code .: no flank maps; no sequence call
+V-R.2	DF5103	unresolved	NA	False	matrix code o: ONT consensus farther from CEW1; variant or read error
+V-R.2	DF5110	unscored	NA	False	matrix code <: only the other flank maps; no sequence call
+X-L.1	CEW1	cew1	42.41	True	reference
+X-L.1	DF5111	cew1	42.41	True	matrix code =: CEW1 allele read across all 33 positions
+X-L.1	DF5123	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+X-L.1	DF5062	cew1	42.41	True	matrix code =: CEW1 allele read across all 33 positions
+X-L.1	CEZ-010	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+X-L.1	CEZ-047	cew1	42.41	True	matrix code =: CEW1 allele read across all 33 positions
+X-L.1	CEZ-061	unscored	NA	True	matrix code >: only the retained-side flank maps; no sequence call
+X-L.1	CEZ-077	cew1	42.41	True	matrix code =: CEW1 allele read across all 33 positions
+X-L.1	CEZ-083	unscored	NA	True	matrix code >: only the retained-side flank maps; no sequence call
+X-L.1	CEZ-107	unscored	NA	True	matrix code >: only the retained-side flank maps; no sequence call
+X-L.1	CEZ-119	unscored	NA	True	matrix code >: only the retained-side flank maps; no sequence call
+X-L.1	CEZ-138	unscored	NA	True	matrix code >: only the retained-side flank maps; no sequence call
+X-L.1	CEZ-144	unscored	NA	True	matrix code >: only the retained-side flank maps; no sequence call
+X-L.1	CEZ-156	cew1	42.41	True	matrix code =: CEW1 allele read across all 33 positions
+X-L.1	CEZ-166	cew1	42.41	True	matrix code =: CEW1 allele read across all 33 positions
+X-L.1	CEZ-224	unscored	NA	True	matrix code >: only the retained-side flank maps; no sequence call
+X-L.1	CEZ-253	unscored	NA	True	matrix code >: only the retained-side flank maps; no sequence call
+X-L.1	CEZ-263	cew1	42.41	True	matrix code =: CEW1 allele read across all 33 positions
+X-L.1	CEZ-274	unscored	NA	True	matrix code >: only the retained-side flank maps; no sequence call
+X-L.1	DF5103	cew1	42.41	True	matrix code =: CEW1 allele read across all 33 positions
+X-L.1	DF5110	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+X-L.2	CEW1	cew1	28.06	False	reference
+X-L.2	DF5111	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+X-L.2	DF5123	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+X-L.2	DF5062	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+X-L.2	CEZ-010	unscored	NA	False	matrix code .: no flank maps; no sequence call
+X-L.2	CEZ-047	unscored	NA	False	matrix code .: no flank maps; no sequence call
+X-L.2	CEZ-061	unscored	NA	False	matrix code .: no flank maps; no sequence call
+X-L.2	CEZ-077	unscored	NA	False	matrix code .: no flank maps; no sequence call
+X-L.2	CEZ-083	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+X-L.2	CEZ-107	unscored	NA	False	matrix code .: no flank maps; no sequence call
+X-L.2	CEZ-119	unscored	NA	False	matrix code .: no flank maps; no sequence call
+X-L.2	CEZ-138	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+X-L.2	CEZ-144	unscored	NA	False	matrix code .: no flank maps; no sequence call
+X-L.2	CEZ-156	unscored	NA	False	matrix code .: no flank maps; no sequence call
+X-L.2	CEZ-166	unscored	NA	False	matrix code .: no flank maps; no sequence call
+X-L.2	CEZ-224	unscored	NA	False	matrix code .: no flank maps; no sequence call
+X-L.2	CEZ-253	unscored	NA	False	matrix code .: no flank maps; no sequence call
+X-L.2	CEZ-263	unscored	NA	False	matrix code .: no flank maps; no sequence call
+X-L.2	CEZ-274	unscored	NA	False	matrix code .: no flank maps; no sequence call
+X-L.2	DF5103	unscored	NA	False	matrix code .: no flank maps; no sequence call
+X-L.2	DF5110	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+X-L.3	CEW1	cew1	28.06	False	reference
+X-L.3	DF5111	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+X-L.3	DF5123	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+X-L.3	DF5062	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+X-L.3	CEZ-010	unscored	NA	False	matrix code .: no flank maps; no sequence call
+X-L.3	CEZ-047	unscored	NA	False	matrix code .: no flank maps; no sequence call
+X-L.3	CEZ-061	unscored	NA	False	matrix code .: no flank maps; no sequence call
+X-L.3	CEZ-077	unscored	NA	False	matrix code .: no flank maps; no sequence call
+X-L.3	CEZ-083	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+X-L.3	CEZ-107	unscored	NA	False	matrix code .: no flank maps; no sequence call
+X-L.3	CEZ-119	unscored	NA	False	matrix code .: no flank maps; no sequence call
+X-L.3	CEZ-138	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+X-L.3	CEZ-144	unscored	NA	False	matrix code .: no flank maps; no sequence call
+X-L.3	CEZ-156	unscored	NA	False	matrix code .: no flank maps; no sequence call
+X-L.3	CEZ-166	unscored	NA	False	matrix code .: no flank maps; no sequence call
+X-L.3	CEZ-224	unscored	NA	False	matrix code .: no flank maps; no sequence call
+X-L.3	CEZ-253	unscored	NA	False	matrix code .: no flank maps; no sequence call
+X-L.3	CEZ-263	unscored	NA	False	matrix code .: no flank maps; no sequence call
+X-L.3	CEZ-274	unscored	NA	False	matrix code .: no flank maps; no sequence call
+X-L.3	DF5103	unscored	NA	False	matrix code .: no flank maps; no sequence call
+X-L.3	DF5110	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+X-R.1	CEW1	cew1	34.56	True	reference
+X-R.1	DF5111	unresolved	NA	True	matrix code ~: ONT consensus within edit distance of CEW1; variant not separable from read error
+X-R.1	DF5123	cew1	34.56	True	matrix code =: CEW1 allele read across all 33 positions
+X-R.1	DF5062	cew1	34.56	True	matrix code =: CEW1 allele read across all 33 positions
+X-R.1	CEZ-010	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+X-R.1	CEZ-047	cew1	34.56	True	matrix code =: CEW1 allele read across all 33 positions
+X-R.1	CEZ-061	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+X-R.1	CEZ-077	cew1	34.56	True	matrix code =: CEW1 allele read across all 33 positions
+X-R.1	CEZ-083	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+X-R.1	CEZ-107	cew1	34.56	True	matrix code =: CEW1 allele read across all 33 positions
+X-R.1	CEZ-119	unresolved	21.83	True	matrix code a-: 21.83-bit allele from a single uncut ONT read; treated as unresolved (#457)
+X-R.1	CEZ-138	cew1	34.56	True	matrix code =: CEW1 allele read across all 33 positions
+X-R.1	CEZ-144	cew1	34.56	True	matrix code =: CEW1 allele read across all 33 positions
+X-R.1	CEZ-156	cew1	34.56	True	matrix code =: CEW1 allele read across all 33 positions
+X-R.1	CEZ-166	cew1	34.56	True	matrix code =: CEW1 allele read across all 33 positions
+X-R.1	CEZ-224	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+X-R.1	CEZ-253	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+X-R.1	CEZ-263	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+X-R.1	CEZ-274	cew1	NA	True	matrix code h: CEW1 at the positions read (>=12), germline consensus up to the cut; remainder unseen
+X-R.1	DF5103	cew1	34.56	True	matrix code =: CEW1 allele read across all 33 positions
+X-R.1	DF5110	cew1	34.56	True	matrix code =: CEW1 allele read across all 33 positions
+X-R.2	CEW1	cew1	28.06	False	reference
+X-R.2	DF5111	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+X-R.2	DF5123	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+X-R.2	DF5062	unresolved	NA	False	matrix code o: ONT consensus farther from CEW1; variant or read error
+X-R.2	CEZ-010	unscored	NA	False	matrix code .: no flank maps; no sequence call
+X-R.2	CEZ-047	unscored	NA	False	matrix code .: no flank maps; no sequence call
+X-R.2	CEZ-061	unscored	NA	False	matrix code .: no flank maps; no sequence call
+X-R.2	CEZ-077	unscored	NA	False	matrix code .: no flank maps; no sequence call
+X-R.2	CEZ-083	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+X-R.2	CEZ-107	unscored	NA	False	matrix code .: no flank maps; no sequence call
+X-R.2	CEZ-119	unscored	NA	False	matrix code .: no flank maps; no sequence call
+X-R.2	CEZ-138	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call
+X-R.2	CEZ-144	cew1	28.06	False	matrix code =: CEW1 allele read across all 33 positions
+X-R.2	CEZ-156	unscored	NA	False	matrix code .: no flank maps; no sequence call
+X-R.2	CEZ-166	unscored	NA	False	matrix code .: no flank maps; no sequence call
+X-R.2	CEZ-224	unscored	NA	False	matrix code .: no flank maps; no sequence call
+X-R.2	CEZ-253	unscored	NA	False	matrix code .: no flank maps; no sequence call
+X-R.2	CEZ-263	unscored	NA	False	matrix code .: no flank maps; no sequence call
+X-R.2	CEZ-274	unscored	NA	False	matrix code .: no flank maps; no sequence call
+X-R.2	DF5103	unscored	NA	False	matrix code .: no flank maps; no sequence call
+X-R.2	DF5110	unscored	NA	False	matrix code >: only the retained-side flank maps; no sequence call

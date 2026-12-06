@@ -1,0 +1,14 @@
+end	canonical	canonical_site_rearranged_retained_side	non_canonical_known_site	non_canonical_DF5110_V-L_type_segment	not_located	total
+I-L	30	0	0	0	13	43
+I-R	39	0	0	0	4	43
+II-L	43	0	0	0	0	43
+II-R	42	0	0	0	1	43
+III-L	34	0	0	0	9	43
+III-R	43	0	0	0	0	43
+IV-L	35	5	1	0	2	43
+IV-R	43	0	0	0	0	43
+V-L	37	0	0	1	5	43
+V-R	43	0	0	0	0	43
+X-L	43	0	0	0	0	43
+X-R	43	0	0	0	0	43
+ALL	475	5	1	1	34	516

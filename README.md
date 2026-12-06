@@ -1,0 +1,57 @@
+# Programmed DNA Elimination Break Sites Are Reused and Copied Across Natural Isolates of *Oscheius tipulae*
+
+**Author:** Pablo Manuel González de la Rosa (ORCID: [0000-0002-2009-1531](https://orcid.org/0000-0002-2009-1531))  
+**Data archive:** [https://doi.org/10.5281/zenodo.24892270](https://doi.org/10.5281/zenodo.24892270)  
+**Provenance:** Extracted from [`pgonzale60/PDE_origin@e38c148`](https://github.com/pgonzale60/PDE_origin/tree/e38c148)
+
+## Repository structure
+
+- `configs/motifs/`: Chromosome breakage motif (CBM) position-weight matrix (`nxOscTipu1.2.cbm_hit_r25.meme`).
+- `docs/bio/`: Biological audit notes referenced by the manuscript.
+- `manuscript/otipulae_cbm_repertoire/`: Manuscript and supplement Markdown sources (`draft.md`, `supplementary.md`, `data-availability.md`), Typst Lua filter (`typst_filter.lua`), and PDF build script (`build_pdf.py`).
+- `results/UNFROZEN/popgen/`: Curated intermediate result tables, phylogenetic tree, and figure inputs used to generate all main and supplementary figures.
+- `scripts/popgen/gbe_figures/`: Shared figure styling (`style.py`), figure generation scripts (`fig1_panel.py`–`fig6_tes_and_tree.py`, `figS1_isolate_alleles.py`, `figS2_xl_swap.py`), and incremental figure builder (`build_all.py`).
+- `tests/`: Automated tests for figure styling and incremental figure caching.
+
+## Prerequisites
+
+- `python >= 3.11`
+- Python packages: `matplotlib`, `numpy`, `scipy`, `pandas`, `pillow`, `pymupdf` (plus `pytest` for running tests)
+- `pandoc >= 3.1`
+- `typst`
+
+## Usage
+
+### Build figures incrementally
+
+Figures are written to `results/UNFROZEN/popgen/gbe_figures_v2/` and tracked via SHA-256 fingerprints in `.figure_cache.json`:
+
+```bash
+python scripts/popgen/gbe_figures/build_all.py
+```
+
+Useful flags:
+
+- `--force`: rebuild all figures even when cached outputs match.
+- `--only fig1_panel.py fig2_breakage_confined.py`: rebuild only a subset of figure scripts.
+- `--cache path/to/cache.json`: override the cache file location.
+
+### Compile manuscript and supplementary PDFs
+
+By default, `build_pdf.py` runs `build_all.py` first so any modified figure scripts or traced inputs are regenerated automatically:
+
+```bash
+python manuscript/otipulae_cbm_repertoire/build_pdf.py --out build/otipulae_cbm_repertoire.pdf
+```
+
+This writes `build/otipulae_cbm_repertoire.pdf` and `build/otipulae_cbm_repertoire_supplement.pdf`. Useful flags:
+
+- `--skip-figures`: skip running `build_all.py` and use existing files in `results/UNFROZEN/popgen/gbe_figures_v2/`.
+- `--force-figures`: pass `--force` to `build_all.py` before rendering PDFs.
+- `--figures path/to/figs`: read PNGs and `.legend.md` files from an explicit directory (skips `build_all.py`).
+
+### Run tests
+
+```bash
+pytest
+```

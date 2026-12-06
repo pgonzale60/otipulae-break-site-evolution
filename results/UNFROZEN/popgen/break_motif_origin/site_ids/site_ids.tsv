@@ -1,0 +1,26 @@
+site_id	end	ordinal	contig	pos_nxOscTipu1.2	canonical	endseq_alternative	s6_label	family	copies_in_25	fimo_score_1.2	fimo_rank_1.2
+I-L.1	I-L	1	I	27188	True	False		FAM01	1	49.55	2
+I-L.2	I-L	2	I	20976	False	True		FAM02	2	42.32	7
+I-L.3	I-L	3	I	15131	False	True		FAM03	6	31.14	18
+I-R.1	I-R	1	I	8861021	True	False		FAM04	1	46.75	6
+II-L.1	II-L	1	II	25183	True	False		FAM05	1	37.67	10
+II-R.1	II-R	1	II	8999880	True	False		FAM06	3	29.35	20
+II-R.2	II-R	2	II	9006315	False	True		FAM06	3	36.06	11
+III-L.1	III-L	1	III	16304	True	False		FAM07	1	35.62	16
+III-R.1	III-R	1	III	9596455	True	False		FAM08	1	50.17	1
+III-R.2	III-R	2	III	9618094	False	True		FAM03	6	28.0	21
+IV-L.1	IV-L	1	IV	39790	True	False		FAM09	1	31.12	19
+IV-L.2	IV-L	2	IV	33041	False	True		FAM06	3	38.23	9
+IV-L.3	IV-L	3	IV	26256	False	True		FAM10	3	35.85	13
+IV-R.1	IV-R	1	IV	11180053	True	False		FAM11	1	35.97	12
+V-L.1	V-L	1	V	30670	True	False		FAM12	2	46.88	5
+V-L.2	V-L	2	V	26127	False	True	common_29	FAM10	3	35.85	15
+V-L.3	V-L	3	V	25767	False	False	common_01	FAM12	2	46.88	4
+V-L.4	V-L	4	V	21236	False	True	common_24	FAM10	3	35.85	14
+V-R.1	V-R	1	V	10783696	True	False		FAM13	1	48.28	3
+V-R.2	V-R	2	V	10790669	False	True		FAM03	6	28.0	22
+X-L.1	X-L	1	X	51848	True	False		FAM02	2	42.32	8
+X-L.2	X-L	2	X	46700	False	True		FAM03	6	28.0	24
+X-L.3	X-L	3	X	25122	False	True		FAM03	6	28.0	23
+X-R.1	X-R	1	X	11175781	True	False		FAM14	1	34.56	17
+X-R.2	X-R	2	X	11282658	False	True		FAM03	6	28.0	25

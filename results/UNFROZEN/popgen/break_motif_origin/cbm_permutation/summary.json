@@ -1,0 +1,33 @@
+{
+  "observed": {
+    "replicate": 0,
+    "consensus": "TTWTTTKAGGYTTGGGCYVRGCCRAAGCCMAAA",
+    "meme_evalue": "4.9e-072",
+    "width": 33,
+    "information_bits": 39.65724097538458,
+    "weakest_site": 28.059520101214883,
+    "weakest_fit_site": 29.446191765412834,
+    "weakest_unfit_site": 28.059520101214883,
+    "best_non_site": 12.977813100967827,
+    "margin_bits": 15.081707000247055,
+    "best_non_site_contig": "I",
+    "best_non_site_start_0based": 8315235,
+    "best_non_site_strand": "+",
+    "separates_all_windows": true
+  },
+  "permutations": 1000,
+  "null_at_least_observed": 0,
+  "null_positive_margins": 0,
+  "max_null_margin_bits": -32.21341388383139,
+  "empirical_p": 0.000999000999000999,
+  "pass": true,
+  "seed": 41198,
+  "inputs_sha256": {
+    "nxOscTipu1.2.primary.fa": "7bbc821bde65e346c533361382d3a2c56b316f23beb7e6a363bf37758c1a2f09",
+    "nxOscTipu1.1.primary.filteredRepeats.bed": "c10c72fb76c27d891d992c7d70dc89c14c79ff0ad4b2781d134d865984e419da",
+    "edits_nxOscTipu1.1_to_1.2.tsv": "c98af2161e45f1575a601b6c598246557cd6bfa4a20c1aa8b91664f54891623a",
+    "site_ids.tsv": "ef33168662172284f66f78957fe7405a2e86afff5643c6cc788d5b82c18ac0b5",
+    "genome_bg_m0.txt": "0121ac0216dc095ec0455350bfb5e451e394f123d32529dc2a48e97e4e14aeaf"
+  },
+  "meme_version": "5.5.9"
+}

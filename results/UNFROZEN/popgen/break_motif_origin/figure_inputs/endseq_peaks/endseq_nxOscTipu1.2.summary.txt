@@ -1,0 +1,5 @@
+candidates 627695
+peaks 2097
+paired peaks 50
+opposite-strand pairs (d in [-1, 4]) 25; strand-shift null mean 0.15 max 1 over 20 draws
+pair d window comes from the 25 curated loci: pairing at those loci is circular (see script docstring)

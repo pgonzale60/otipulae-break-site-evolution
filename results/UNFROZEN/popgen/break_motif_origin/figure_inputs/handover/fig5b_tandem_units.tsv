@@ -1,0 +1,8 @@
+end	unit	unit_start	unit_end	length_bp	identity_pct	site_id	site_pos	offset_in_unit	family	source
+V-L	1	21162	26002	4840	99.73	V-L.3	25767	4605	FAM12	site_relations/selfdup.tsv (longest within-end duplication, A=unit 1, B=unit 2; PAF start convention) + site_ids.tsv pos_nxOscTipu1.2
+V-L	1	21162	26002	4840	99.73	V-L.4	21236	74	FAM10	site_relations/selfdup.tsv (longest within-end duplication, A=unit 1, B=unit 2; PAF start convention) + site_ids.tsv pos_nxOscTipu1.2
+V-L	2	26053	30904	4851	99.73	V-L.1	30670	4617	FAM12	site_relations/selfdup.tsv (longest within-end duplication, A=unit 1, B=unit 2; PAF start convention) + site_ids.tsv pos_nxOscTipu1.2
+V-L	2	26053	30904	4851	99.73	V-L.2	26127	74	FAM10	site_relations/selfdup.tsv (longest within-end duplication, A=unit 1, B=unit 2; PAF start convention) + site_ids.tsv pos_nxOscTipu1.2
+X-L	1	8229	29800	21571	99.88	X-L.3	25122	16893	FAM03	site_relations/selfdup.tsv (longest within-end duplication, A=unit 1, B=unit 2; PAF start convention) + site_ids.tsv pos_nxOscTipu1.2
+X-L	2	29798	51375	21577	99.88	X-L.2	46700	16902	FAM03	site_relations/selfdup.tsv (longest within-end duplication, A=unit 1, B=unit 2; PAF start convention) + site_ids.tsv pos_nxOscTipu1.2
+X-L	outside	NA	NA	NA	NA	X-L.1	51848	NA	FAM02	site_ids.tsv; position outside both unit intervals of selfdup.tsv

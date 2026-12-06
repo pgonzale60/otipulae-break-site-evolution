@@ -1,0 +1,3 @@
+locus	contig4_pos	relation	illumina_healed_reads	ont_reads_starting_within_50bp	ont_spanning_uncut	ont_healed_clip_starts_in_200bp_bin	calibrated_expected_reads	calibrated_p_lower
+IV-L.1 junction	22688	inward of the FAM10 copy	22	106	4	98	15.5	0.91
+FAM10 copy (V-L.4 type)	19724	outward of IV-L.1	9	1	6	1	15.5	Illumina reads shared by 2-3 identical copies (IV-L, IV-R, V-R)

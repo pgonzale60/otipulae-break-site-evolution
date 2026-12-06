@@ -1,0 +1,4 @@
+model	site_min	best_nonsite	margin	nonsite_loci_at_or_beyond_site_min
+1.2 PWM (33 bp, 12 canonical)	28.06	12.98	15.08	0
+29-bp palindromic PWM (sfe_pal12, 1.1-trained)	23.44	26.28	-2.84	1
+Srinivasan consensus (mismatches; margin = best non-site minus worst site)	9	7	-2	470
