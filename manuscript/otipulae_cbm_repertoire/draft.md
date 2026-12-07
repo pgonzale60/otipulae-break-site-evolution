@@ -238,7 +238,7 @@ The author declares no competing interests.
 
 ## Data Availability
 
-Raw reads and deposited assemblies are available through the study accessions in [Table S1](supplementary.md) and [Table S5](supplementary.md). The derived files, figure source data and the scripts that produce the figures are deposited in Zenodo (https://doi.org/10.5281/zenodo.24892270), with a SHA-256 checksum for every file; the [review data index](data-availability.md) lists their contents.
+Raw reads and deposited assemblies are available through the study accessions in [Table S1](supplementary.md) and [Table S5](supplementary.md). The derived files, figure source data, and scripts that produce the figures and compile the manuscript are available in the project GitHub repository (https://github.com/pgonzale60/otipulae-break-site-evolution) and deposited in Zenodo (https://doi.org/10.5281/zenodo.24892270), with a SHA-256 checksum for every file; the [review data index](data-availability.md) lists their contents.
 
 ## References
 
