@@ -1,0 +1,19 @@
+analysis: "srinivasan_sfe_like (#98; CBM PWM scores of SFE sequences from Srinivasan et al. 2026: the four SFE-like sequences that did not break, and the functional SFE consensus)"
+issue: "pgonzale60/PDE_origin#98"
+date: "2026-12-06"
+script: scripts/popgen/srinivasan_sfe_like_sites.py
+commands:
+  locate: "python3 scripts/popgen/srinivasan_sfe_like_sites.py locate <nxOscTipu1.2.primary.fa.gz> located.tsv  (Farm22 LSF 61140, queue yesterday)"
+  score: "python3 scripts/popgen/srinivasan_sfe_like_sites.py score located.tsv scores.tsv  (local)"
+  consensus: "python3 scripts/popgen/srinivasan_sfe_like_sites.py consensus results/UNFROZEN/popgen/break_motif_origin/pwm_bar/b2/functional_alleles.tsv consensus.tsv  (local)"
+inputs:
+  source: "Srinivasan et al. 2026 bioRxiv 10.64898/2026.03.06.709695 v1, Fig. 6A (chrV_fimo1-3, chrII-fimo; FIMO score >= 60 on the SFE model, GGC/GCC with 3-4 bp spacer; no DSB or telomere addition detected); sequences transcribed from the figure"
+  sfe_consensus: "TTTAGGTTTGGGCTTAGCCAAAGCCCAAA (Srinivasan et al. 2026 Fig. 1B, 3-bp spacer); replacing the CEW1 chrII-L SFE with it gave wild-type PDE (Fig. 1C-D)"
+  alleles: {path: results/UNFROZEN/popgen/break_motif_origin/pwm_bar/b2/functional_alleles.tsv, note: "CEW1 II-L.1 33-mer, oriented as the CBM matrix; positions 1-4 used as the retained-side flank of the consensus (matrix positions 5-33 = SFE positions 1-29)"}
+  genome_1p2: "/lustre/scratch122/tol/teams/blaxter/users/pg17/tol_nematodes/Oscheius_tipulae/assembly/curated/nxOscTipu1.2/nxOscTipu1.2.primary.fa.gz (registry lustre_fasta_path)"
+  motif: {path: configs/motifs/nxOscTipu1.2.cbm_hit_r25.meme, sha256: 64241287ab720417b0e7654cbb8cb612120b0d4a02b6fc84046fc43d57fb1dee}
+outputs:
+  located.tsv: "one exact match per sequence, all on the + strand, all in retained DNA (II:1,449,181; V:547,171; V:5,762,756; V:6,094,629), +-60 bp context"
+  scores.tsv: "best 33-bp CBM score within the context and fewest substitutions to 28.06 (weakest CEW1 site) and 24.21 (lowest allele shown to break)"
+  consensus.tsv: "CBM score of the native CEW1 II-L.1 33-mer and of the SFE consensus with the native II-L.1 flank (matrix positions 1-4)"
+result: "four non-breaking SFE-like sequences: best scores -13.09 to 4.27; 3-5 substitutions to 28.06 and 3-5 to 24.21; all below the best non-site window genome-wide (12.98). Functional SFE consensus with native II-L.1 flank: 40.28 (native II-L.1 37.74), above the weakest CEW1 site (28.06) and the CBM floor (24.21)"
