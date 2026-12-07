@@ -1,0 +1,11 @@
+analysis: motif_flank_composition (#98; are the A/T-rich ends of the 33-bp CBM matrix local context?)
+issue: "pgonzale60/PDE_origin#98"
+date: "2026-12-06"
+script: scripts/popgen/motif_flank_composition.py
+command: "python3 scripts/popgen/motif_flank_composition.py results/UNFROZEN/popgen/break_motif_origin/family_heldout/inputs/hit_windows_1.2.fa configs/motifs/nxOscTipu1.2.cbm_hit_r25.meme composition.tsv  (local, <1 s)"
+inputs:
+  windows: {path: results/UNFROZEN/popgen/break_motif_origin/family_heldout/inputs/hit_windows_1.2.fa, note: "the 12 MEME training windows (51 bp, oriented)"}
+  motif: {path: configs/motifs/nxOscTipu1.2.cbm_hit_r25.meme, sha256: 64241287ab720417b0e7654cbb8cb612120b0d4a02b6fc84046fc43d57fb1dee}
+outputs:
+  composition.tsv: "per window position: region (retained_flank / motif / eliminated_flank), motif position, base counts, A/T fraction, information content against the genome background"
+result: "motif positions 1-4 are 83-100% A/T (IC 0.29-0.70); the 9 bp outside each end are 58.3% and 59.3% A/T (genome 55.4%) with median IC 0.14 and 0.13"

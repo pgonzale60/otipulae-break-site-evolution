@@ -1,0 +1,72 @@
+{
+ "samples": 43,
+ "queries": {
+  "PDE": 565,
+  "LOWCOH": 14
+ },
+ "placement_strict": {
+  "unique": 389,
+  "multi_copy": 92,
+  "unplaced": 98
+ },
+ "placement_relaxed": {
+  "unique": 431,
+  "multi_copy": 113,
+  "unplaced": 35
+ },
+ "own_frame_samples": 20,
+ "own_frame_status": {
+  "multi_copy_own": 22,
+  "lifted_edge": 20,
+  "lifted": 164,
+  "own_unlifted": 38
+ },
+ "canonical_placeable": [
+  "I-L.1",
+  "I-R.1",
+  "II-L.1",
+  "II-R.1",
+  "III-L.1",
+  "III-R.1",
+  "IV-L.1",
+  "IV-R.1",
+  "V-R.1",
+  "X-L.1",
+  "X-R.1"
+ ],
+ "canonical_recovered_of_11": {
+  "strict": {
+   "median": 7,
+   "min": 1,
+   "max": 11,
+   "samples_at_11": 4
+  },
+  "relaxed": {
+   "median": 8,
+   "min": 1,
+   "max": 11,
+   "samples_at_11": 5
+  },
+  "relaxed_lowcoh": {
+   "median": 8,
+   "min": 1,
+   "max": 11,
+   "samples_at_11": 6
+  }
+ },
+ "spearman_canonical_vs_depth": 0.291,
+ "spearman_canonical_vs_fished_telomeric_reads": 0.519,
+ "partial_spearman_canonical_vs_depth_given_divergence": 0.285,
+ "spearman_canonical_vs_divergence": -0.062,
+ "depth_x_range": [
+  30.1,
+  245.1
+ ],
+ "own_frame_vs_cew1_frame_canonical_calls_on_assembled_isolates": {
+  "neither": 76,
+  "both": 105,
+  "own_conflict": 25,
+  "own_unavailable": 13,
+  "own_frame_only": 1
+ }
+}

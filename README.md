@@ -1,15 +1,17 @@
 # Programmed DNA Elimination Break Sites Are Reused and Copied Across Natural Isolates of *Oscheius tipulae*
 
 **Author:** Pablo Manuel González de la Rosa (ORCID: [0000-0002-2009-1531](https://orcid.org/0000-0002-2009-1531))  
-**Data archive:** [https://doi.org/10.5281/zenodo.24892270](https://doi.org/10.5281/zenodo.24892270)  
-**Provenance:** Extracted from [`pgonzale60/PDE_origin@e38c148`](https://github.com/pgonzale60/PDE_origin/tree/e38c148)
+**Data archive:** [https://doi.org/10.5281/zenodo.24947318](https://doi.org/10.5281/zenodo.24947318)  
+**Provenance:** Extracted from `pgonzale60/PDE_origin` (private): figure scripts and inputs at `e38c148`; the analysis scripts and derived files cited in the manuscript at `3479be3`. Per-isolate germline-end reconstruction tables (`results/UNFROZEN/popgen/prototype_cbms/`) and the DF5123 IV-L alignment (`results/UNFROZEN/popgen/clade_ivl_check/`) were copied from the Farm22 run directories.
 
 ## Repository structure
 
 - `configs/motifs/`: Chromosome breakage motif (CBM) position-weight matrix (`nxOscTipu1.2.cbm_hit_r25.meme`).
 - `docs/bio/`: Biological audit notes referenced by the manuscript.
 - `manuscript/otipulae_cbm_repertoire/`: Manuscript and supplement Markdown sources (`draft.md`, `supplementary.md`, `data-availability.md`), Typst Lua filter (`typst_filter.lua`), and PDF build script (`build_pdf.py`).
-- `results/UNFROZEN/popgen/`: Curated intermediate result tables, phylogenetic tree, and figure inputs used to generate all main and supplementary figures.
+- `registry/taxa/`: Taxon registry entries for *O. tipulae* and the JU75 outgroup.
+- `results/UNFROZEN/`: Derived result tables cited in the manuscript, each analysis folder with its `MANIFEST.yaml` or `REPORT.md`, plus the phylogenetic tree and the figure inputs used to generate all main and supplementary figures.
+- `scripts/popgen/`, `scripts/gene_family_context/`, `scripts/cbm_motif_heldout/`: Analysis scripts that produced the cited results (most run on Farm22 against raw reads and assemblies not stored here; see each result folder's `MANIFEST.yaml` for the command).
 - `scripts/popgen/gbe_figures/`: Shared figure styling (`style.py`), figure generation scripts (`fig1_panel.py`–`fig6_tes_and_tree.py`, `figS1_isolate_alleles.py`, `figS2_xl_swap.py`), and incremental figure builder (`build_all.py`).
 - `tests/`: Automated tests for figure styling and incremental figure caching.
 

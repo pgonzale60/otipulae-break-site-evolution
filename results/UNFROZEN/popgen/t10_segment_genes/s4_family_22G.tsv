@@ -1,0 +1,8 @@
+orthogroup	og_flag	n_segment_genes_ge_summary	segments	n_cew1_grs_members	median_cew1_anti_22G_rpk_members	family_summary_median_anti_22g_rpk	family_summary_grs_genes	family_summary_cew1_total	family_summary_ends
+OG0000008	other	2	IV-L|DF5123;IV-L|JU1094	1	39.2	NA	NA	NA	NA
+OG0000125	other	1	V-L|CEZ-083	0	NA	NA	NA	NA	NA
+OG0001161	OG0001161	7	I-L|CEZ-138;IV-L|DF5123;IV-L|JU1094;V-L|CEZ-083;V-L|CEZ-138	19	217.6	217.6	19	21	11/12
+OG0003527	other	2	IV-L|DF5123;IV-L|JU1094	0	NA	NA	NA	NA	NA
+OG0007756	other	1	V-L|CEZ-083	0	NA	NA	NA	NA	NA
+OG0014255	other	4	IV-L|DF5123;IV-L|JU1094	6	4.0	4.0	6	6	5/12
+UNASSIGNED	other	1	IV-L|JU1094	14	29.4	29.4	14	1	5/12

@@ -1,0 +1,26 @@
+site_id	family	canonical	s6_entries	s6_classes	s6_max_strains	s6_cew1_germ_rpm	s6_family_copies_off_site
+I-L.1	FAM01	True	chrI-L_ref(0)	ref	19	41.804	
+I-L.2	FAM02	False	common_02(6)	common	24	13.201	
+I-L.3	FAM03	False	common_31(2)	common	4	17.602	lowFreq_096,lowFreq_097,lowFreq_099
+I-R.1	FAM04	True	chrI-R_ref(2)	ref	23	45.104	
+II-L.1	FAM05	True	chrII-L_ref(2)	ref	24	61.606	
+II-R.1	FAM06	True	chrII-R_ref(0)	ref	24	45.104	
+II-R.2	FAM06	False	common_17(2)	common	12	28.603	
+III-L.1	FAM07	True	chrIII-L_ref(0)	ref	17	48.405	
+III-R.1	FAM08	True	chrIII-R_ref(0)	ref	24	60.506	
+III-R.2	FAM03	False	common_32(2)	common	8	16.502	lowFreq_096,lowFreq_097,lowFreq_099
+IV-L.1	FAM09	True	chrIV-L_ref(0)	ref	22	49.505	
+IV-L.2	FAM06	False	common_22(4)	common	9	14.301	
+IV-L.3	FAM10	False	common_04(4)	common	12	8.801	common_64,lowFreq_145,lowFreq_234
+IV-R.1	FAM11	True	chrIV-R_ref(2)	ref	24	35.204	
+V-L.1	FAM12	True	chrV-L_ref(0)	ref	24	34.103	
+V-L.2	FAM10	False	common_29(4)	common	4	7.701	common_64,lowFreq_145,lowFreq_234
+V-L.3	FAM12	False	common_01(2)	common	24	27.503	
+V-L.4	FAM10	False	common_24(4)	common	7	9.901	common_64,lowFreq_145,lowFreq_234
+V-R.1	FAM13	True	chrV-R_ref(0)	ref	24	58.306	
+V-R.2	FAM03	False	common_33(2)	common	8	16.502	lowFreq_096,lowFreq_097,lowFreq_099
+X-L.1	FAM02	True	chrX-L_ref(6)	ref	24	44.004	
+X-L.2	FAM03	False	common_20(2)	common	9	23.102	lowFreq_096,lowFreq_097,lowFreq_099
+X-L.3	FAM03	False	common_19(2)	common	8	26.403	lowFreq_096,lowFreq_097,lowFreq_099
+X-R.1	FAM14	True	chrX-R_ref(0)	ref	24	41.804	
+X-R.2	FAM03	False	common_44(2)	common	6	15.402	lowFreq_096,lowFreq_097,lowFreq_099

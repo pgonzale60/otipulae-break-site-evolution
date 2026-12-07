@@ -1,0 +1,34 @@
+analysis: 'relocation_iiil_shortreads (issue #98: short-read tests of what replaces the canonical III-L.1 break at III:16,304 in isolates lacking it)'
+issue: pgonzale60/PDE_origin#98
+date: '2026-12-05'
+report: REPORT.md
+git_state: 'worktree .agent/worktrees/iiil, branch feat/issue-98-iiil-relocation, uncommitted'
+scripts:
+  main: scripts/popgen/relocation_iiil_shortreads.py (subcommands s6, refscan, pileup, report, private)
+  lsf: scripts/popgen/relocation_iiil_shortreads.lsf.sh (array; BBDuk -> minimap2 -ax sr -> pileup)
+inputs:
+  - /Users/pgonzale60/Downloads/1-s2.0-S0960982222016918-mmc7.xlsx (Dockendorff et al. 2022 Table S6; local only, not in repo)
+  - results/UNFROZEN/popgen/break_motif_origin/frame_1p2/inputs/edits_nxOscTipu1.1_to_1.2.tsv (lift rule: pos_1p1 + sum(len(alt)-len(ref)) of corrections starting before it, same contig)
+  - configs/motifs/nxOscTipu1.2.cbm_hit_r25.meme (weakest-site threshold 28.06, min_substitutions/thresholds.tsv)
+  - results/UNFROZEN/popgen/break_motif_origin/site_history/site_history.tsv (lineage)
+  - reference /lustre/scratch122/tol/teams/blaxter/users/pg17/nf_scratch/Oscheius_tipulae/popgen_6a/ref/nxOscTipu1.2.primary.fa (slices.fa sha256 958b4c6d8b3e5e3a81f6ccb58ee595a5875d340c6c091898e94f99a07c9d99d1; slices.tsv sha256 e4e6677dc375dc3b30c2b42a6d3e447f9c7e9f52bf8556bff67c70c3ff7cc6d5)
+  - Illumina reads /lustre/scratch122/tol/teams/blaxter/users/pg17/tol_nematodes/Oscheius_tipulae/genomic_data/<isolate>/illumina/*_{1,2}.fastq.gz (44 isolates = il_fam10 isolates_illumina.txt)
+  - inputs/slices.tsv (III_L = III:1-100000, CTRL = III:5000000-5100000, C001-C066 = 113 S6 candidates +-5 kb merged), inputs/slices.fa, inputs/pileup/<isolate>.{depth,zero_runs,telo}.tsv
+commands:
+  - uv run --with pandas --with openpyxl --with numpy python scripts/popgen/relocation_iiil_shortreads.py s6 <xlsx> <edits> <meme> <outdir>
+  - "Farm22 $SCRATCH/Oscheius_tipulae/relocation_tests/iiil: slices.fa built with samtools faidx (container samtools_minimap2_python), prep.sh; then bsub < relocation_iiil_shortreads.lsf.sh (outputs sr_out/, copied to inputs/pileup)"
+  - python3 scripts/popgen/relocation_iiil_shortreads.py refscan <outdir> <outdir>/inputs/slices.fa <meme>
+  - python3 scripts/popgen/relocation_iiil_shortreads.py report <outdir>; ... private <outdir>
+lsf:
+  - "720864: iiil_sr[1-44], -n 4 -M 12000, queue normal (briefly bswitched to yesterday and back by the orchestrator); [1]=BC4783 and [2]=CEW1 Successfully completed; pending [3-44] bkilled (backfill: 4 cores/12 GB did not start)"
+  - "760428: iiil_sr[3-44], -n 2 -M 4000, queue normal, 42/42 DONE (bjobs); every sr_760428_*.err ends with DONE"
+outputs:
+  - s6_strain_specific_sfes.tsv (113 candidate SFEs, lifted coordinates, strain frequencies, CBM score)
+  - s6_ref_context_scores.tsv (best 33-mer within +-100 bp of each lifted site in 1.2)
+  - iiil_depth_profile.tsv (isolate x 1-kb window, III:1-80000, norm to CTRL median of q20 depth)
+  - iiil_telomere_junctions.tsv (per isolate x slice x position)
+  - iiil_absent_intervals.tsv, iiil_isolate_summary.tsv, iiil_private_junctions.tsv (derived)
+notes:
+  - "Slices overlap (III_L contains C019 positions 9381-21943): junction counts in iiil_telomere_junctions.tsv are per slice; do not add III_L and C019."
+  - "Slice C043 (IV:11169537-11187495) extends past the contig end (IV length 11185225); samtools faidx truncated it."
+  - "Pull volume 0.1-5 M pairs per isolate; the MAPQ>=20 depth is zero across III:1-21 kb (repeats) in all isolates, so zero runs use any-MAPQ reads."

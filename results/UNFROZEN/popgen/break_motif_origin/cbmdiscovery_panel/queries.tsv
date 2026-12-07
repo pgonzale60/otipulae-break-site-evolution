@@ -1,0 +1,580 @@
+sample	anchor	class	c_telo	c_germ	coherence	strict	strict_site	relaxed	relaxed_site	own_frame	own_site	families_any_top
+BC4783_SRR21641112_wgs	anchor_52	PDE	172	6	1.0	unique	IV-R.1	unique	IV-R.1			FAM11
+BC4783_SRR21641112_wgs	anchor_33	PDE	102	148	0.9207	multi_copy		multi_copy				
+BC4783_SRR21641112_wgs	anchor_46	PDE	535	25	1.0	unique	III-R.1	unique	III-R.1			FAM08
+BC4783_SRR21641112_wgs	anchor_17	PDE	186	4	0.8667	unplaced		unique	I-L.1			FAM01
+BC4783_SRR21641112_wgs	anchor_12	PDE	188	6	1.0	unique	X-R.1	unique	X-R.1			FAM14
+BC4783_SRR21641112_wgs	anchor_25	PDE	500	12	0.8196	unplaced		unplaced				
+BC4783_SRR21641112_wgs	anchor_5	PDE	204	8	0.8723	unique	V-R.1	unique	V-R.1			FAM13
+BC4783_SRR21641112_wgs	anchor_10	PDE	91	2	0.8182	unique	IV-L.1	unique	IV-L.1			FAM09
+BC4783_SRR21641112_wgs	anchor_27	PDE	45	1	1.0	unique		unique				
+BC4783_SRR21641112_wgs	anchor_7	PDE	84	1	1.0	unique	II-L.1	unique	II-L.1			FAM05
+BC4783_SRR21641112_wgs	anchor_99	PDE	252	3	1.0	unplaced		unique	II-L.1			FAM05
+BC4783_SRR21641112_wgs	anchor_9	PDE	172	134	0.9851	multi_copy		multi_copy				
+BC4783_SRR21641112_wgs	anchor_11	PDE	166	6	0.9788	unique	I-R.1	unique	I-R.1			FAM04
+BC4783_SRR21641112_wgs	anchor_4	PDE	87	4	1.0	multi_copy		multi_copy				FAM12
+BC4783_SRR21641112_wgs	anchor_6	PDE	74	6	0.9144	unique	X-L.1	multi_copy				FAM02
+BC4783_SRR21641112_wgs	anchor_8	PDE	188	2	1.0	unique	II-R.1	unique	II-R.1			FAM06
+CEW1_SRR21641100_wgs	anchor_4	PDE	1404	61	0.936	unique	II-L.1	unique	II-L.1			FAM05
+CEW1_SRR21641100_wgs	anchor_59	PDE	1335	145	0.97	multi_copy		multi_copy				FAM12
+CEW1_SRR21641100_wgs	anchor_43	PDE	1229	54	0.9922	unique	I-L.1	unique	I-L.1			FAM01
+CEW1_SRR21641100_wgs	anchor_39	PDE	697	41	1.0	unique	IV-L.1	unique	IV-L.1			FAM09
+CEW1_SRR21641100_wgs	anchor_89	PDE	56	48	0.9812	unique		unique				
+CEW1_SRR21641100_wgs	anchor_90	PDE	54	94	0.9985	multi_copy		multi_copy				
+CEW1_SRR21641100_wgs	anchor_20	PDE	1885	130	0.9857	unique	III-L.1	unique	III-L.1			FAM07
+CEW1_SRR21641100_wgs	anchor_16	PDE	1872	66	1.0	unique	V-R.1	unique	V-R.1			FAM13
+CEW1_SRR21641100_wgs	anchor_13	PDE	808	66	0.9797	unique	IV-R.1	unique	IV-R.1			FAM11
+CEW1_SRR21641100_wgs	anchor_104	PDE	27	23	0.9853	multi_copy		multi_copy				
+CEW1_SRR21641100_wgs	anchor_21	PDE	1328	108	0.9967	unique	II-R.1	unique	II-R.1			FAM06
+CEW1_SRR21641100_wgs	anchor_177	PDE	21	235	0.9972	multi_copy		multi_copy				FAM03
+CEW1_SRR21641100_wgs	anchor_261	PDE	31	49	0.9835	unique	II-R.2	unique	II-R.2			FAM06
+CEW1_SRR21641100_wgs	anchor_2	PDE	2161	120	0.999	unique	III-R.1	unique	III-R.1			FAM08
+CEW1_SRR21641100_wgs	anchor_7	PDE	1565	95	0.9252	unique	I-R.1	unique	I-R.1			FAM04
+CEW1_SRR21641100_wgs	anchor_103	PDE	21	61	0.9853	multi_copy		multi_copy				
+CEW1_SRR21641100_wgs	anchor_155	PDE	68	28	0.9619	unique	I-L.2	unique	I-L.2			FAM02
+CEW1_SRR21641100_wgs	anchor_74	PDE	25	167	0.9935	multi_copy		multi_copy				
+CEW1_SRR21641100_wgs	anchor_76	PDE	25	50	0.9986	multi_copy		multi_copy				
+CEW1_SRR21641100_wgs	anchor_3	PDE	829	63	0.9889	unique	X-L.1	unique	X-L.1			FAM02
+CEW1_SRR21641100_wgs	anchor_157	PDE	19	182	0.8756	unique		unique				
+CEW1_SRR21641100_wgs	anchor_151	PDE	32	160	0.992	multi_copy		multi_copy				
+CEW1_SRR21641100_wgs	anchor_77	PDE	40	79	0.9746	multi_copy		multi_copy				
+CEW1_SRR21641100_wgs	anchor_117	PDE	46	12	1.0	unique		unique				
+CEW1_SRR21641100_wgs	anchor_95	PDE	15	40	0.9847	multi_copy		multi_copy				
+CEW1_SRR21641100_wgs	anchor_115	LOWCOH	1710	78	0.5986	unique	X-R.1	unique	X-R.1			FAM14
+CEW1_SRR21641100_wgs	anchor_123	LOWCOH	25	13	0.6486	unique		unique				
+CEZ-010_SRR24686413_wgs	anchor_7	PDE	15	1	1.0	unplaced		unplaced		lifted_edge		
+CEZ-010_SRR24686413_wgs	anchor_17	PDE	13	3	0.7487	unique	I-R.1	unique	I-R.1	lifted	I-R.1	FAM04
+CEZ-010_SRR24686413_wgs	anchor_18	PDE	23	2	0.8372	unique		unique		own_unlifted		
+CEZ-010_SRR24686413_wgs	anchor_12	PDE	13	3	0.7046	unique	III-L.1	unique	III-L.1	lifted	III-L.1	FAM07
+CEZ-010_SRR24686413_wgs	anchor_1	PDE	21	1	1.0	unique	III-R.1	unique	III-R.1	lifted	III-R.1	FAM08
+CEZ-010_SRR24686413_wgs	anchor_20	PDE	24	6	0.6508	unique		unique		lifted		
+CEZ-010_SRR24686413_wgs	anchor_5	PDE	52	10	0.7439	unique	IV-R.1	unique	IV-R.1	lifted	IV-R.1	FAM11
+CEZ-010_SRR24686413_wgs	anchor_16	PDE	30	28	0.9172	unique		unique		multi_copy_own		
+CEZ-010_SRR24686413_wgs	anchor_3	PDE	26	2	0.75	unique		unique		lifted		
+CEZ-010_SRR24686413_wgs	anchor_10	PDE	17	3	0.7057	unique	IV-L.1	unique	IV-L.1	multi_copy_own		FAM09
+CEZ-010_SRR24686413_wgs	anchor_11	PDE	19	3	0.7256	unplaced		unplaced		own_unlifted		
+CEZ-010_SRR24686413_wgs	anchor_2	PDE	20	3	0.6959	unplaced		multi_copy		own_unlifted		FAM02
+CEZ-010_SRR24686413_wgs	anchor_8	PDE	20	5	0.8564	unique	II-R.1	unique	II-R.1	lifted	II-R.1	FAM06
+CEZ-047_SRR24686412_wgs	anchor_13	PDE	14	4	1.0	unique	X-R.1	unique	X-R.1	lifted	X-R.1	FAM14
+CEZ-047_SRR24686412_wgs	anchor_9	PDE	20	8	0.9071	unplaced		unplaced		multi_copy_own		
+CEZ-047_SRR24686412_wgs	anchor_10	PDE	7	4	1.0	unique	V-R.1	unique	V-R.1	lifted	V-R.1	FAM13
+CEZ-047_SRR24686412_wgs	anchor_16	PDE	7	5	0.9582	unique	III-R.1	unique	III-R.1	lifted	III-R.1	FAM08
+CEZ-047_SRR24686412_wgs	anchor_11	PDE	4	1	1.0	unique	IV-R.1	unique	IV-R.1	lifted	IV-R.1	FAM11
+CEZ-047_SRR24686412_wgs	anchor_1	PDE	18	17	0.9933	unplaced		unique		multi_copy_own		
+CEZ-047_SRR24686412_wgs	anchor_3	PDE	15	2	0.96	unplaced		multi_copy		own_unlifted		
+CEZ-047_SRR24686412_wgs	anchor_2	PDE	14	7	0.9174	unique	IV-L.1	unique	IV-L.1	lifted	IV-L.1	FAM09
+CEZ-047_SRR24686412_wgs	anchor_5	PDE	11	6	0.9909	unique	II-R.1	unique	II-R.1	lifted		FAM06
+CEZ-047_SRR24686412_wgs	anchor_4	PDE	16	2	0.8788	unplaced		multi_copy		own_unlifted		
+CEZ-047_SRR24686412_wgs	anchor_7	PDE	7	4	1.0	unique	II-L.1	unique	II-L.1	lifted	II-L.1	FAM05
+CEZ-047_SRR24686412_wgs	anchor_17	LOWCOH	17	4	0.6188	unique		unique		lifted		
+CEZ-061_SRR24686411_wgs	anchor_12	PDE	7	2	0.8667	unique	I-R.1	unique	I-R.1	lifted	I-R.1	FAM04
+CEZ-061_SRR24686411_wgs	anchor_2	PDE	9	2	0.7788	unplaced		unplaced		lifted_edge		
+CEZ-061_SRR24686411_wgs	anchor_5	PDE	40	2	1.0	unplaced		unplaced		own_unlifted		
+CEZ-061_SRR24686411_wgs	anchor_7	PDE	32	6	0.663	unique	V-R.1	unique	V-R.1	lifted	V-R.1	FAM13
+CEZ-061_SRR24686411_wgs	anchor_6	PDE	9	6	0.7029	unplaced		unique	II-R.1	lifted	II-R.1	FAM06
+CEZ-061_SRR24686411_wgs	anchor_15	PDE	9	2	0.8462	unplaced		unique	X-L.1	own_unlifted		FAM02
+CEZ-061_SRR24686411_wgs	anchor_10	PDE	10	7	0.6732	unplaced		unique	IV-L.1	lifted	IV-L.1	FAM09
+CEZ-061_SRR24686411_wgs	anchor_4	LOWCOH	12	4	0.6466	unplaced		unique	IV-L.2	multi_copy_own		FAM06
+CEZ-077_SRR24686410_wgs	anchor_14	PDE	20	4	0.9417	unique	X-R.1	unique	X-R.1	lifted_edge		FAM14
+CEZ-077_SRR24686410_wgs	anchor_19	PDE	8	4	0.7932	unique	II-L.1	unique	II-L.1	lifted	II-L.1	FAM05
+CEZ-077_SRR24686410_wgs	anchor_20	PDE	48	8	0.8476	unplaced		unique		lifted		
+CEZ-077_SRR24686410_wgs	anchor_9	PDE	17	25	0.9131	multi_copy		multi_copy		own_unlifted		
+CEZ-077_SRR24686410_wgs	anchor_2	PDE	30	2	0.9744	unique		unique		lifted		
+CEZ-077_SRR24686410_wgs	anchor_5	PDE	54	4	0.8125	unplaced		unplaced		own_unlifted		
+CEZ-077_SRR24686410_wgs	anchor_7	PDE	18	4	0.666	unique	III-L.1	unique	III-L.1	lifted	III-L.1	FAM07
+CEZ-077_SRR24686410_wgs	anchor_13	PDE	28	10	0.725	unique	I-R.1	unique	I-R.1	lifted	I-R.1	FAM04
+CEZ-077_SRR24686410_wgs	anchor_18	PDE	22	14	0.8184	unique	III-R.1	unique	III-R.1	lifted	III-R.1	FAM08
+CEZ-077_SRR24686410_wgs	anchor_4	PDE	16	3	0.8667	unique	V-R.1	unique	V-R.1	lifted	V-R.1	FAM13
+CEZ-077_SRR24686410_wgs	anchor_8	PDE	8	4	0.6974	unplaced		unique	IV-L.1	lifted_edge		FAM09
+CEZ-077_SRR24686410_wgs	anchor_10	PDE	12	4	0.7938	unique	I-L.1	unique	I-L.1	lifted_edge		FAM01
+CEZ-077_SRR24686410_wgs	anchor_3	PDE	16	8	0.825	unique	II-R.1	unique	II-R.1	lifted	II-R.1	FAM06
+CEZ-077_SRR24686410_wgs	anchor_12	PDE	12	9	0.8093	unique	IV-R.1	unique	IV-R.1	lifted	IV-R.1	FAM11
+CEZ-077_SRR24686410_wgs	anchor_16	PDE	5	1	1.0	unplaced		unplaced		own_unlifted		
+CEZ-077_SRR24686410_wgs	anchor_6	LOWCOH	21	3	0.6276	unique		unique		lifted		
+CEZ-083_SRR24686409_wgs	anchor_15	PDE	11	2	1.0	unique		unique		lifted		
+CEZ-083_SRR24686409_wgs	anchor_16	PDE	7	1	1.0	unique	II-L.1	unique	II-L.1	lifted	II-L.1	FAM05
+CEZ-083_SRR24686409_wgs	anchor_9	PDE	28	2	1.0	unplaced		multi_copy		own_unlifted		
+CEZ-083_SRR24686409_wgs	anchor_11	PDE	22	4	0.8011	unique	X-R.1	unique	X-R.1	multi_copy_own		FAM14
+CEZ-083_SRR24686409_wgs	anchor_4	PDE	34	4	0.825	unique	V-R.1	unique	V-R.1	lifted	V-R.1	FAM13
+CEZ-083_SRR24686409_wgs	anchor_8	PDE	17	1	1.0	unplaced		unique		lifted		
+CEZ-083_SRR24686409_wgs	anchor_12	PDE	9	4	0.6944	unique	IV-R.1	unique	IV-R.1	lifted	IV-R.1	FAM11
+CEZ-083_SRR24686409_wgs	anchor_3	PDE	16	3	0.8592	unique		unique		own_unlifted		
+CEZ-083_SRR24686409_wgs	anchor_21	PDE	22	4	1.0	unique	IV-L.1	unique	IV-L.1	lifted_edge		FAM09
+CEZ-083_SRR24686409_wgs	anchor_5	PDE	14	1	1.0	unique	III-R.1	unique	III-R.1	lifted	III-R.1	FAM08
+CEZ-083_SRR24686409_wgs	anchor_1	PDE	28	2	1.0	unique	I-R.1	unique	I-R.1	lifted	I-R.1	FAM04
+CEZ-083_SRR24686409_wgs	anchor_7	PDE	7	1	1.0	unplaced		multi_copy		multi_copy_own		FAM10
+CEZ-083_SRR24686409_wgs	anchor_25	PDE	5	3	1.0	unique	III-L.1	unique	III-L.1	lifted	III-L.1	FAM07
+CEZ-083_SRR24686409_wgs	anchor_2	PDE	26	2	0.8043	unplaced		unique	II-R.1	lifted		FAM06
+CEZ-107_SRR24686408_wgs	anchor_21	PDE	44	6	0.8516	unique	I-R.1	unique	I-R.1	lifted	I-R.1	FAM04
+CEZ-107_SRR24686408_wgs	anchor_9	PDE	29	2	0.8113	unique		unique		own_unlifted		
+CEZ-107_SRR24686408_wgs	anchor_15	PDE	12	1	1.0	unplaced		multi_copy		multi_copy_own		
+CEZ-107_SRR24686408_wgs	anchor_18	PDE	18	17	0.9644	unique		unique		lifted		
+CEZ-107_SRR24686408_wgs	anchor_1	PDE	26	3	0.7044	unplaced		unplaced		own_unlifted		
+CEZ-107_SRR24686408_wgs	anchor_5	PDE	16	2	0.7917	unique	IV-L.1	unique	IV-L.1			FAM09
+CEZ-107_SRR24686408_wgs	anchor_3	PDE	19	9	0.9889	multi_copy		multi_copy		lifted		FAM10
+CEZ-107_SRR24686408_wgs	anchor_19	PDE	42	10	0.9231	unique	II-L.1	unique	II-L.1	lifted	II-L.1	FAM05
+CEZ-107_SRR24686408_wgs	anchor_14	PDE	42	10	0.931	unique	III-R.1	unique	III-R.1	lifted	III-R.1	FAM08
+CEZ-107_SRR24686408_wgs	anchor_16	PDE	34	2	1.0	unique	IV-R.1	unique	IV-R.1	lifted	IV-R.1	FAM11
+CEZ-107_SRR24686408_wgs	anchor_4	PDE	16	7	0.8776	unique	X-R.1	unique	X-R.1	lifted_edge		FAM14
+CEZ-107_SRR24686408_wgs	anchor_11	PDE	9	4	0.8885	unique	I-L.1	unique	I-L.1	lifted_edge		FAM01
+CEZ-107_SRR24686408_wgs	anchor_24	PDE	4	2	0.9455	unplaced		unplaced		own_unlifted		
+CEZ-107_SRR24686408_wgs	anchor_10	PDE	17	1	1.0	unplaced		unplaced		lifted	II-R.1	
+CEZ-119_SRR24686407_wgs	anchor_17	PDE	30	6	0.7581	unique	V-R.1	unique	V-R.1	lifted	V-R.1	FAM13
+CEZ-119_SRR24686407_wgs	anchor_10	PDE	15	2	0.83	unique	X-R.1	unique	X-R.1	lifted	X-R.1	FAM14
+CEZ-119_SRR24686407_wgs	anchor_7	PDE	44	4	0.7571	unique	I-R.1	unique	I-R.1	lifted	I-R.1	FAM04
+CEZ-119_SRR24686407_wgs	anchor_15	PDE	5	2	0.8472	unique	III-L.1	unique	III-L.1	lifted	III-L.1	FAM07
+CEZ-119_SRR24686407_wgs	anchor_5	PDE	15	1	1.0	unplaced		unplaced		lifted_edge		
+CEZ-119_SRR24686407_wgs	anchor_13	PDE	14	2	0.7674	unplaced		unique	III-R.1	lifted	III-R.1	FAM08
+CEZ-144_SRR24686405_wgs	anchor_15	PDE	19	2	0.8362	unique		unique		lifted		
+CEZ-144_SRR24686405_wgs	anchor_16	PDE	32	12	0.8008	unique	V-R.1	unique	V-R.1	lifted	V-R.1	FAM13
+CEZ-144_SRR24686405_wgs	anchor_17	PDE	28	3	0.8194	unique		unique		own_unlifted		
+CEZ-144_SRR24686405_wgs	anchor_13	PDE	10	3	0.9877	unique	X-R.1	unique	X-R.1	lifted	X-R.1	FAM14
+CEZ-144_SRR24686405_wgs	anchor_2	PDE	64	2	1.0	unplaced		unplaced		own_unlifted		
+CEZ-144_SRR24686405_wgs	anchor_8	PDE	40	4	0.943	unique	III-R.1	unique	III-R.1	lifted	III-R.1	FAM08
+CEZ-144_SRR24686405_wgs	anchor_19	PDE	4	24	0.7639	unique		unique		multi_copy_own		
+CEZ-144_SRR24686405_wgs	anchor_12	PDE	8	1	1.0	unique	X-L.1	unique	X-L.1	own_unlifted		FAM02
+CEZ-144_SRR24686405_wgs	anchor_27	PDE	13	2	0.9623	unique	III-L.1	unique	III-L.1	lifted	III-L.1	FAM07
+CEZ-144_SRR24686405_wgs	anchor_7	PDE	12	2	0.7807	unique	II-L.1	unique	II-L.1	lifted	II-L.1	FAM05
+CEZ-144_SRR24686405_wgs	anchor_9	PDE	10	1	1.0	unique	IV-R.1	unique	IV-R.1	lifted	IV-R.1	FAM11
+CEZ-144_SRR24686405_wgs	anchor_11	PDE	16	2	0.7976	unique	I-R.1	unique	I-R.1	lifted	I-R.1	FAM04
+CEZ-144_SRR24686405_wgs	anchor_4	PDE	38	8	0.8965	unplaced		unplaced		own_unlifted		
+CEZ-144_SRR24686405_wgs	anchor_24	PDE	28	6	0.8725	unique	II-R.1	unique	II-R.1	lifted		FAM06
+CEZ-144_SRR24686405_wgs	anchor_10	PDE	14	2	0.7717	unique	IV-L.1	unique	IV-L.1	lifted_edge		FAM09
+CEZ-144_SRR24686405_wgs	anchor_14	PDE	9	2	1.0	unique	V-L.4	unique	V-L.4	lifted	V-L.2	FAM10
+CEZ-144_SRR24686405_wgs	anchor_25	PDE	5	1	1.0	multi_copy		multi_copy				
+CEZ-144_SRR24686405_wgs	anchor_5	LOWCOH	29	28	0.6049	unique		unique		lifted		
+CEZ-156_SRR24686403_wgs	anchor_23	PDE	40	16	0.7109	unique	V-R.1	unique	V-R.1	lifted	V-R.1	FAM13
+CEZ-156_SRR24686403_wgs	anchor_3	PDE	20	11	0.7845	unique	III-R.1	unique	III-R.1	lifted	III-R.1	FAM08
+CEZ-156_SRR24686403_wgs	anchor_27	PDE	20	3	1.0	multi_copy		multi_copy		own_unlifted		
+CEZ-156_SRR24686403_wgs	anchor_24	PDE	93	9	0.6851	unique		unique		lifted		
+CEZ-156_SRR24686403_wgs	anchor_2	PDE	56	10	0.7809	unplaced		unplaced		own_unlifted		
+CEZ-156_SRR24686403_wgs	anchor_29	PDE	28	12	0.815	unique	III-L.1	unique	III-L.1	lifted	III-L.1	FAM07
+CEZ-156_SRR24686403_wgs	anchor_4	PDE	42	12	0.9128	unique	X-L.1	unique	X-L.1	lifted	I-L.2	FAM02
+CEZ-156_SRR24686403_wgs	anchor_13	PDE	12	3	0.7287	unique	IV-L.1	unique	IV-L.1	multi_copy_own		FAM09
+CEZ-156_SRR24686403_wgs	anchor_16	PDE	28	18	0.7721	unique	IV-R.1	unique	IV-R.1	lifted	IV-R.1	FAM11
+CEZ-156_SRR24686403_wgs	anchor_6	PDE	13	5	0.9538	unplaced		unplaced		own_unlifted		
+CEZ-156_SRR24686403_wgs	anchor_1	PDE	41	6	0.764	unique		unique		own_unlifted		
+CEZ-156_SRR24686403_wgs	anchor_10	PDE	11	13	0.8143	unique	X-R.1	unique	X-R.1	lifted		FAM14
+CEZ-156_SRR24686403_wgs	anchor_14	PDE	15	7	0.7334	multi_copy		multi_copy		lifted	V-L.1	FAM12
+CEZ-156_SRR24686403_wgs	anchor_32	PDE	17	6	0.8164	unique	II-R.1	unique	II-R.1	lifted	II-R.1	FAM06
+CEZ-156_SRR24686403_wgs	anchor_33	PDE	8	2	0.9847	unique		unique		lifted		
+CEZ-156_SRR24686403_wgs	anchor_11	PDE	16	8	0.6622	unplaced		unique	I-R.1	lifted	I-R.1	FAM04
+CEZ-156_SRR24686403_wgs	anchor_22	LOWCOH	46	58	0.5703	unplaced		unique		multi_copy_own		
+CEZ-166_SRR24686402_wgs	anchor_26	PDE	144	36	0.8442	unique	V-R.1	unique	V-R.1	lifted	V-R.1	FAM13
+CEZ-166_SRR24686402_wgs	anchor_29	PDE	126	24	0.9238	unique	I-R.1	unique	I-R.1	lifted	I-R.1	FAM04
+CEZ-166_SRR24686402_wgs	anchor_30	PDE	168	24	0.8302	unique	X-R.1	unique	X-R.1	lifted		FAM14
+CEZ-166_SRR24686402_wgs	anchor_17	PDE	153	39	0.8442	unique	IV-R.1	unique	IV-R.1	lifted	IV-R.1	FAM11
+CEZ-166_SRR24686402_wgs	anchor_19	PDE	110	10	0.9	unique	III-L.1	unique	III-L.1	lifted	III-L.1	FAM07
+CEZ-166_SRR24686402_wgs	anchor_14	PDE	154	140	0.9467	unique		unique		multi_copy_own		
+CEZ-166_SRR24686402_wgs	anchor_21	PDE	94	12	0.864	unique	I-L.1	unique	I-L.1	lifted_edge		FAM01
+CEZ-166_SRR24686402_wgs	anchor_3	PDE	52	10	0.9049	unique	IV-L.1	unique	IV-L.1	lifted	IV-L.1	FAM09
+CEZ-166_SRR24686402_wgs	anchor_8	PDE	118	26	0.8305	unique	II-L.1	unique	II-L.1	lifted	II-L.1	FAM05
+CEZ-166_SRR24686402_wgs	anchor_6	PDE	98	12	0.9949	unique	III-R.1	unique	III-R.1	lifted	III-R.1	FAM08
+CEZ-166_SRR24686402_wgs	anchor_13	PDE	72	10	0.7772	multi_copy		multi_copy		lifted	V-L.1	FAM12
+CEZ-166_SRR24686402_wgs	anchor_10	PDE	37	10	0.8422	unique	X-L.1	unique	X-L.1	own_unlifted		FAM02
+CEZ-166_SRR24686402_wgs	anchor_5	PDE	58	3	0.8417	unique	II-R.1	unique	II-R.1	lifted	II-R.1	FAM06
+CEZ-224_SRR24686401_wgs	anchor_1	PDE	19	1	1.0	unique		unique		lifted		
+CEZ-224_SRR24686401_wgs	anchor_10	PDE	26	4	1.0	unique	I-L.1	unique	I-L.1	lifted_edge		FAM01
+CEZ-224_SRR24686401_wgs	anchor_2	PDE	24	18	0.9235	multi_copy		multi_copy		multi_copy_own		
+CEZ-224_SRR24686401_wgs	anchor_17	PDE	30	2	1.0	unique	II-R.1	unique	II-R.1	lifted	II-R.1	FAM06
+CEZ-224_SRR24686401_wgs	anchor_4	PDE	16	1	1.0	unique	V-R.1	unique	V-R.1			FAM13
+CEZ-224_SRR24686401_wgs	anchor_15	PDE	44	2	1.0	unique		unique		lifted		
+CEZ-224_SRR24686401_wgs	anchor_12	PDE	11	1	1.0	unique	II-L.1	unique	II-L.1	lifted	II-L.1	FAM05
+CEZ-224_SRR24686401_wgs	anchor_7	PDE	8	1	1.0	unplaced		unique	IV-L.1	own_unlifted		FAM09
+CEZ-224_SRR24686401_wgs	anchor_5	LOWCOH	12	4	0.5903	unique	I-R.1	unique	I-R.1	lifted	I-R.1	FAM04
+CEZ-253_SRR24686400_wgs	anchor_19	PDE	34	6	0.7091	unique	V-R.1	unique	V-R.1	lifted	V-R.1	FAM13
+CEZ-253_SRR24686400_wgs	anchor_12	PDE	21	2	0.9342	unique		unique		own_unlifted		
+CEZ-253_SRR24686400_wgs	anchor_20	PDE	60	4	0.7576	unplaced		unique		lifted		
+CEZ-253_SRR24686400_wgs	anchor_4	PDE	38	10	0.7555	unplaced		unplaced		lifted_edge		
+CEZ-253_SRR24686400_wgs	anchor_8	PDE	24	16	0.8914	multi_copy		multi_copy		own_unlifted		
+CEZ-253_SRR24686400_wgs	anchor_5	PDE	60	2	1.0	unique		unique		lifted		
+CEZ-253_SRR24686400_wgs	anchor_11	PDE	38	8	0.9051	unique	II-R.1	unique	II-R.1	lifted	II-R.1	FAM06
+CEZ-253_SRR24686400_wgs	anchor_24	PDE	28	8	0.6979	unique	IV-L.1	unique	IV-L.1	lifted_edge		FAM09
+CEZ-253_SRR24686400_wgs	anchor_6	PDE	19	5	0.6681	unique	I-R.1	unique	I-R.1	lifted	I-R.1	FAM04
+CEZ-253_SRR24686400_wgs	anchor_10	PDE	18	1	1.0	unplaced		unplaced		own_unlifted		
+CEZ-253_SRR24686400_wgs	anchor_15	PDE	38	8	0.6717	unplaced		multi_copy		lifted	V-L.1	FAM12
+CEZ-263_SRR24686399_wgs	anchor_24	PDE	66	9	0.7531	unique	III-R.1	unique	III-R.1	lifted	III-R.1	FAM08
+CEZ-263_SRR24686399_wgs	anchor_14	PDE	50	6	0.8407	unique	II-R.1	unique	II-R.1	lifted	II-R.1	FAM06
+CEZ-263_SRR24686399_wgs	anchor_4	PDE	46	2	1.0	unique	IV-R.1	unique	IV-R.1	lifted	IV-R.1	FAM11
+CEZ-263_SRR24686399_wgs	anchor_2	PDE	54	8	0.7619	unplaced		unplaced		own_unlifted		
+CEZ-263_SRR24686399_wgs	anchor_20	PDE	14	6	0.782	unique	X-L.1	unique	X-L.1	lifted_edge		FAM02
+CEZ-263_SRR24686399_wgs	anchor_10	PDE	32	5	0.8174	multi_copy		multi_copy		multi_copy_own		
+CEZ-263_SRR24686399_wgs	anchor_9	PDE	23	5	0.7472	unique	V-R.1	unique	V-R.1	lifted	V-R.1	FAM13
+CEZ-263_SRR24686399_wgs	anchor_12	PDE	22	5	0.7319	unique	X-R.1	unique	X-R.1	lifted_edge		FAM14
+CEZ-263_SRR24686399_wgs	anchor_8	PDE	16	3	0.7353	unplaced		unplaced		own_unlifted		
+CEZ-263_SRR24686399_wgs	anchor_16	PDE	10	3	0.7519	multi_copy		multi_copy		lifted	V-L.1	FAM12
+CEZ-263_SRR24686399_wgs	anchor_22	PDE	12	1	1.0	unplaced		unique	IV-L.1	lifted_edge		FAM09
+CEZ-263_SRR24686399_wgs	anchor_6	PDE	15	5	0.6859	unplaced		unique	I-R.1	lifted	I-R.1	FAM04
+CEZ-263_SRR24686399_wgs	anchor_18	PDE	12	3	1.0	unique	III-L.1	unique	III-L.1	lifted	III-L.1	FAM07
+CEZ-263_SRR24686399_wgs	anchor_1	LOWCOH	42	7	0.6388	unplaced		unique		lifted		
+CEZ-274_SRR24686398_wgs	anchor_16	PDE	8	5	0.9878	multi_copy		multi_copy		lifted	V-L.4	FAM10
+CEZ-274_SRR24686398_wgs	anchor_17	PDE	18	1	1.0	unplaced		unplaced		own_unlifted		
+CEZ-274_SRR24686398_wgs	anchor_18	PDE	38	6	0.7586	unique	II-L.1	unique	II-L.1	lifted	II-L.1	FAM05
+CEZ-274_SRR24686398_wgs	anchor_19	PDE	56	2	1.0	unique		unique		lifted		
+CEZ-274_SRR24686398_wgs	anchor_10	PDE	40	8	0.7719	unique	II-R.1	unique	II-R.1	lifted		FAM06
+CEZ-274_SRR24686398_wgs	anchor_11	PDE	40	6	0.6577	unique	IV-L.1	unique	IV-L.1	lifted	IV-L.1	FAM09
+CEZ-274_SRR24686398_wgs	anchor_3	PDE	64	4	0.7286	unique	I-R.1	unique	I-R.1	lifted	I-R.1	FAM04
+CEZ-274_SRR24686398_wgs	anchor_4	PDE	17	2	0.7174	unique	X-R.1	unique	X-R.1	lifted	X-R.1	FAM14
+CEZ-274_SRR24686398_wgs	anchor_9	PDE	42	2	1.0	unplaced		unplaced		own_unlifted		
+CEZ-274_SRR24686398_wgs	anchor_6	PDE	16	2	0.7432	unique	III-R.1	unique	III-R.1	lifted	III-R.1	FAM08
+CEZ-274_SRR24686398_wgs	anchor_7	PDE	14	7	0.9343	unique	IV-R.1	unique	IV-R.1	multi_copy_own		FAM11
+CEZ-274_SRR24686398_wgs	anchor_23	PDE	8	1	1.0	unique	III-L.1	unique	III-L.1	lifted	III-L.1	FAM07
+CEZ-274_SRR24686398_wgs	anchor_21	PDE	14	2	0.7683	unique	I-L.1	unique	I-L.1	own_unlifted		FAM01
+DF5062_SRR21641108_wgs	anchor_30	PDE	16	36	0.9956	multi_copy		multi_copy		own_unlifted		
+DF5062_SRR21641108_wgs	anchor_7	PDE	23	2	1.0	multi_copy		multi_copy		lifted	X-L.2	FAM03
+DF5062_SRR21641108_wgs	anchor_22	PDE	17	6	0.957	multi_copy		multi_copy		lifted	V-L.2	FAM10
+DF5062_SRR21641108_wgs	anchor_8	PDE	20	1	1.0	multi_copy		multi_copy		lifted	V-L.1	FAM12
+DF5062_SRR21641108_wgs	anchor_6	PDE	29	2	0.8148	unique	X-R.1	unique	X-R.1	lifted	X-R.1	FAM14
+DF5062_SRR21641108_wgs	anchor_9	PDE	19	2	1.0	unique	X-L.1	unique	X-L.1	multi_copy_own		FAM02
+DF5062_SRR24686397_wgs	anchor_36	PDE	180	9	0.8826	unique	I-R.1	unique	I-R.1	lifted	I-R.1	FAM04
+DF5062_SRR24686397_wgs	anchor_24	PDE	108	14	0.7808	unique	III-R.1	unique	III-R.1	lifted	III-R.1	FAM08
+DF5062_SRR24686397_wgs	anchor_17	PDE	73	4	0.8291	unique		unique		lifted		
+DF5062_SRR24686397_wgs	anchor_4	PDE	108	6	0.9241	unplaced		unique		lifted		
+DF5062_SRR24686397_wgs	anchor_40	PDE	284	44	0.6761	multi_copy		multi_copy		multi_copy_own		FAM03
+DF5062_SRR24686397_wgs	anchor_9	PDE	186	24	0.6833	unique	V-R.1	unique	V-R.1	lifted	V-R.1	FAM13
+DF5062_SRR24686397_wgs	anchor_5	PDE	120	6	0.8222	unique	II-L.1	unique	II-L.1	lifted	II-L.1	FAM05
+DF5062_SRR24686397_wgs	anchor_3	PDE	207	21	0.9059	unique	IV-R.1	unique	IV-R.1	lifted	IV-R.1	FAM11
+DF5062_SRR24686397_wgs	anchor_8	PDE	54	10	0.892	unplaced		unique		lifted		
+DF5062_SRR24686397_wgs	anchor_2	PDE	71	5	0.93	unique	X-L.1	unique	X-L.1	lifted	I-L.2	FAM02
+DF5062_SRR24686397_wgs	anchor_7	PDE	92	213	0.989	multi_copy		multi_copy		multi_copy_own		
+DF5062_SRR24686397_wgs	anchor_10	PDE	261	24	0.7999	unique	II-R.1	unique	II-R.1	lifted		FAM06
+DF5062_SRR24686397_wgs	anchor_1	PDE	225	24	1.0	unique	IV-L.1	unique	IV-L.1	lifted_edge		FAM09
+DF5062_SRR24686397_wgs	anchor_19	PDE	18	77	0.9406	multi_copy		multi_copy		lifted	V-L.2	FAM10
+DF5062_SRR24686397_wgs	anchor_16	PDE	35	16	0.9408	unique	IV-L.3	unique	IV-L.3	lifted	IV-L.3	FAM10
+DF5062_SRR24686397_wgs	anchor_25	LOWCOH	328	28	0.6392	unique	X-R.1	unique	X-R.1	lifted	X-R.1	FAM14
+DF5103_SRR24686396_wgs	anchor_37	PDE	144	6	0.77	multi_copy		multi_copy		lifted		FAM10
+DF5103_SRR24686396_wgs	anchor_10	PDE	67	69	0.6987	unique		unique		lifted		
+DF5103_SRR24686396_wgs	anchor_14	PDE	183	12	0.7715	unplaced		unique	X-L.1	own_unlifted		FAM02
+DF5103_SRR24686396_wgs	anchor_23	PDE	106	8	0.9715	unique	X-R.1	unique	X-R.1	lifted	X-R.1	FAM14
+DF5103_SRR24686396_wgs	anchor_25	PDE	177	6	0.8617	unique	III-R.1	unique	III-R.1	lifted	III-R.1	FAM08
+DF5103_SRR24686396_wgs	anchor_4	PDE	154	4	0.9545	unplaced		unplaced		own_unlifted		
+DF5103_SRR24686396_wgs	anchor_18	PDE	123	6	0.9891	unique	I-R.1	unique	I-R.1	lifted	I-R.1	FAM04
+DF5103_SRR24686396_wgs	anchor_17	PDE	114	18	0.6642	unique	III-L.1	unique	III-L.1	lifted	III-L.1	FAM07
+DF5103_SRR24686396_wgs	anchor_16	PDE	140	6	0.9851	unplaced		unique		lifted		
+DF5103_SRR24686396_wgs	anchor_7	PDE	120	8	0.9035	unique	IV-L.1	unique	IV-L.1	lifted_edge		FAM09
+DF5103_SRR24686396_wgs	anchor_9	PDE	256	24	0.8245	unique	V-R.1	unique	V-R.1	lifted	V-R.1	FAM13
+DF5103_SRR24686396_wgs	anchor_15	PDE	284	16	0.8917	unique	II-R.1	unique	II-R.1	lifted	II-R.1	FAM06
+DF5103_SRR24686396_wgs	anchor_1	PDE	58	4	1.0	unique	II-L.1	unique	II-L.1	lifted	II-L.1	FAM05
+DF5103_SRR24686396_wgs	anchor_2	PDE	140	10	0.7131	unique	IV-R.1	unique	IV-R.1	lifted	IV-R.1	FAM11
+DF5103_SRR24686396_wgs	anchor_26	PDE	27	36	0.9517	multi_copy		multi_copy		lifted		
+DF5110_SRR24686395_wgs	anchor_26	PDE	102	6	1.0	multi_copy		multi_copy		lifted		
+DF5110_SRR24686395_wgs	anchor_8	PDE	225	21	0.9179	unique	V-R.1	unique	V-R.1	lifted	V-R.1	FAM13
+DF5110_SRR24686395_wgs	anchor_16	PDE	210	16	0.8306	unique	I-L.2	unique	I-L.2	multi_copy_own		FAM02
+DF5110_SRR24686395_wgs	anchor_19	PDE	68	64	0.9591	multi_copy		multi_copy		multi_copy_own		
+DF5110_SRR24686395_wgs	anchor_15	PDE	138	6	0.8295	unique	I-L.1	unique	I-L.1	lifted_edge		FAM01
+DF5110_SRR24686395_wgs	anchor_6	PDE	154	18	0.7882	unique	II-L.1	unique	II-L.1	lifted	II-L.1	FAM05
+DF5110_SRR24686395_wgs	anchor_18	PDE	136	4	0.9259	unique		unique		lifted		
+DF5110_SRR24686395_wgs	anchor_12	PDE	332	20	0.7387	unique	II-R.1	unique	II-R.1	lifted	II-R.1	FAM06
+DF5110_SRR24686395_wgs	anchor_1	PDE	74	3	0.7515	unique	I-R.1	unique	I-R.1			FAM04
+DF5110_SRR24686395_wgs	anchor_4	PDE	230	14	0.7161	unplaced		unique	X-L.1	own_unlifted		FAM02
+DF5110_SRR24686395_wgs	anchor_3	PDE	144	16	0.8855	unique	X-R.1	unique	X-R.1	lifted	X-R.1	FAM14
+DF5110_SRR24686395_wgs	anchor_2	PDE	73	7	0.837	unique	IV-R.1	unique	IV-R.1	lifted	IV-R.1	FAM11
+DF5111_SRR24686394_wgs	anchor_29	PDE	152	16	0.9032	unique	X-R.1	unique	X-R.1	lifted	X-R.1	FAM14
+DF5111_SRR24686394_wgs	anchor_10	PDE	64	8	0.8309	unique		unique		lifted		
+DF5111_SRR24686394_wgs	anchor_4	PDE	78	3	0.8242	unplaced		unique		lifted		
+DF5111_SRR24686394_wgs	anchor_3	PDE	79	7	0.8868	unplaced		unplaced		lifted		
+DF5111_SRR24686394_wgs	anchor_12	PDE	72	2	0.9828	unique		unique		lifted		
+DF5111_SRR24686394_wgs	anchor_8	PDE	63	3	0.9283	unique		unique		lifted		
+DF5111_SRR24686394_wgs	anchor_13	PDE	33	3	0.7156	multi_copy		multi_copy		multi_copy_own		FAM12
+DF5111_SRR24686394_wgs	anchor_1	PDE	52	6	0.6567	unique	V-R.1	multi_copy		multi_copy_own		FAM13
+DF5111_SRR24686394_wgs	anchor_9	PDE	37	3	0.924	unique	I-R.1	unique	I-R.1	lifted	I-R.1	FAM04
+DF5111_SRR24686394_wgs	anchor_11	PDE	36	23	0.9735	multi_copy		multi_copy		lifted	X-L.3	FAM03
+DF5123_SRR24686392_wgs	anchor_19	PDE	204	27	0.6573	unique	III-R.1	unique	III-R.1	lifted	III-R.1	FAM08
+DF5123_SRR24686392_wgs	anchor_22	PDE	108	10	0.7082	unplaced		unique	X-L.1	own_unlifted		FAM02
+DF5123_SRR24686392_wgs	anchor_21	PDE	78	10	0.7033	unique	III-L.1	unique	III-L.1	lifted	III-L.1	FAM07
+DF5123_SRR24686392_wgs	anchor_10	PDE	292	36	0.8166	unique	II-R.1	unique	II-R.1	lifted	II-R.1	FAM06
+DF5123_SRR24686392_wgs	anchor_13	PDE	146	6	0.7055	unique	IV-R.1	unique	IV-R.1	lifted	IV-R.1	FAM11
+DF5123_SRR24686392_wgs	anchor_14	PDE	192	15	0.6947	unique	V-R.1	unique	V-R.1	lifted	V-R.1	FAM13
+DF5123_SRR24686392_wgs	anchor_1	PDE	56	4	0.8977	unique	II-L.1	unique	II-L.1	lifted	II-L.1	FAM05
+DF5123_SRR24686392_wgs	anchor_2	PDE	168	132	0.9771	multi_copy		multi_copy		lifted	II-R.2	FAM06
+DF5123_SRR24686392_wgs	anchor_6	PDE	53	24	0.9309	unique	IV-L.3	unique	IV-L.3	lifted	IV-L.3	FAM10
+DF5123_SRR24686392_wgs	anchor_12	LOWCOH	39	8	0.613	multi_copy		multi_copy		lifted	V-L.1	FAM12
+DF5123_SRR24686392_wgs	anchor_20	LOWCOH	102	14	0.6388	unique	I-R.1	unique	I-R.1	lifted	I-R.1	FAM04
+JU1005_SRR21641107_wgs	anchor_21	PDE	32	3	0.8409	unique		unique				
+JU1005_SRR21641107_wgs	anchor_34	PDE	120	6	1.0	unique	V-R.1	unique	V-R.1			FAM13
+JU1005_SRR21641107_wgs	anchor_14	PDE	51	2	0.7727	unique		unique				
+JU1005_SRR21641107_wgs	anchor_10	PDE	33	2	1.0	unique	X-L.1	unique	X-L.1			FAM02
+JU1005_SRR21641107_wgs	anchor_4	PDE	118	4	0.8125	unique	I-R.1	unique	I-R.1			FAM04
+JU1005_SRR21641107_wgs	anchor_13	PDE	66	2	1.0	unique	IV-L.1	unique	IV-L.1			FAM09
+JU1005_SRR21641107_wgs	anchor_7	PDE	94	8	1.0	unique	III-R.1	unique	III-R.1			FAM08
+JU1005_SRR21641107_wgs	anchor_6	PDE	159	3	1.0	unique	I-L.1	unique	I-L.1			FAM01
+JU1005_SRR21641107_wgs	anchor_9	PDE	37	1	1.0	multi_copy		multi_copy				FAM12
+JU1094_SRR21641125_wgs	anchor_26	PDE	26	1	1.0	unplaced		unique				
+JU1094_SRR21641125_wgs	anchor_22	PDE	38	1	1.0	unique		unique				
+JU1094_SRR21641125_wgs	anchor_11	PDE	57	1	1.0	unique	X-R.1	unique	X-R.1			FAM14
+JU1094_SRR21641125_wgs	anchor_14	PDE	186	3	1.0	unique	III-R.1	unique	III-R.1			FAM08
+JU1094_SRR21641125_wgs	anchor_23	PDE	21	3	0.9843	unplaced		unique				
+JU1094_SRR21641125_wgs	anchor_6	PDE	52	1	1.0	unplaced		unique	I-R.1			FAM04
+JU1094_SRR21641125_wgs	anchor_7	PDE	128	2	1.0	unique	II-R.1	unique	II-R.1			FAM06
+JU1094_SRR21641125_wgs	anchor_15	PDE	31	1	1.0	unique	IV-L.1	unique	IV-L.1			FAM09
+JU1355_SRR21641109_wgs	anchor_42	PDE	72	4	1.0	unplaced		unique	IV-L.1			FAM09
+JU1355_SRR21641109_wgs	anchor_12	PDE	64	4	0.8125	unique	X-R.1	unique	X-R.1			FAM14
+JU1355_SRR21641109_wgs	anchor_23	PDE	23	2	0.8529	multi_copy		multi_copy				
+JU1355_SRR21641109_wgs	anchor_22	PDE	44	2	1.0	unique	IV-R.1	unique	IV-R.1			FAM11
+JU1355_SRR21641109_wgs	anchor_16	PDE	114	6	0.7857	unique	III-R.1	unique	III-R.1			FAM08
+JU1355_SRR21641109_wgs	anchor_19	PDE	93	3	1.0	unique	X-L.1	unique	X-L.1			FAM02
+JU1355_SRR21641109_wgs	anchor_31	PDE	17	1	1.0	unplaced		unique				
+JU1355_SRR21641109_wgs	anchor_5	PDE	36	2	0.7923	unique	II-L.1	unique	II-L.1			FAM05
+JU1355_SRR21641109_wgs	anchor_13	PDE	60	4	0.8243	unique	II-R.1	unique	II-R.1			FAM06
+JU1355_SRR21641109_wgs	anchor_3	PDE	30	2	0.7927	unplaced		unique	V-R.1			FAM13
+JU136_SRR21641120_wgs	anchor_24	PDE	44	1	1.0	unique		unique				
+JU136_SRR21641120_wgs	anchor_48	PDE	35	2	0.95	unique		unique				
+JU136_SRR21641120_wgs	anchor_15	PDE	255	3	1.0	unique	I-L.1	unique	I-L.1			FAM01
+JU136_SRR21641120_wgs	anchor_10	PDE	240	12	1.0	unique	IV-R.1	unique	IV-R.1			FAM11
+JU136_SRR21641120_wgs	anchor_32	PDE	68	3	1.0	multi_copy		multi_copy				
+JU136_SRR21641120_wgs	anchor_4	PDE	188	4	0.9946	unique	III-R.1	unique	III-R.1			FAM08
+JU136_SRR21641120_wgs	anchor_9	PDE	64	6	0.9333	unique	I-R.1	unique	I-R.1			FAM04
+JU136_SRR21641120_wgs	anchor_14	PDE	164	4	1.0	multi_copy		multi_copy				FAM12
+JU136_SRR21641120_wgs	anchor_7	PDE	162	10	1.0	unique	II-L.1	unique	II-L.1			FAM05
+JU136_SRR21641120_wgs	anchor_8	PDE	72	1	1.0	unique	IV-L.1	unique	IV-L.1			FAM09
+JU136_SRR21641120_wgs	anchor_5	PDE	72	7	0.9485	multi_copy		multi_copy				FAM02
+JU136_SRR21641120_wgs	anchor_21	PDE	284	12	0.7594	unique	X-R.1	unique	X-R.1			FAM14
+JU136_SRR21641120_wgs	anchor_3	PDE	186	18	1.0	unique	III-L.1	unique	III-L.1			FAM07
+JU136_SRR21641120_wgs	anchor_2	PDE	154	8	1.0	unique	V-R.1	unique	V-R.1			FAM13
+JU136_SRR21641120_wgs	anchor_6	PDE	249	12	0.8873	unique	II-R.1	unique	II-R.1			FAM06
+JU136_SRR21641120_wgs	anchor_82	PDE	10	4	0.9864	multi_copy		multi_copy				FAM06
+JU136_SRR21641120_wgs	anchor_88	PDE	11	36	0.9829	multi_copy		multi_copy				FAM03
+JU1425_SRR21641104_wgs	anchor_51	PDE	47	4	0.9168	unplaced		unique				
+JU1425_SRR21641104_wgs	anchor_17	PDE	243	3	1.0	unique	II-L.1	unique	II-L.1			FAM05
+JU1425_SRR21641104_wgs	anchor_6	PDE	184	10	0.7704	unique	X-R.1	unique	X-R.1			FAM14
+JU1425_SRR21641104_wgs	anchor_46	PDE	141	10	0.8827	unique	III-L.1	unique	III-L.1			FAM07
+JU1425_SRR21641104_wgs	anchor_21	PDE	58	2	0.973	unique		unique				
+JU1425_SRR21641104_wgs	anchor_35	PDE	33	1	1.0	unique		unique				
+JU1425_SRR21641104_wgs	anchor_66	PDE	15	2	0.7586	unplaced		unplaced				
+JU1425_SRR21641104_wgs	anchor_42	PDE	249	12	0.8919	unique	III-R.1	unique	III-R.1			FAM08
+JU1425_SRR21641104_wgs	anchor_26	PDE	204	4	1.0	unique	V-R.1	unique	V-R.1			FAM13
+JU1425_SRR21641104_wgs	anchor_11	PDE	148	6	0.8851	unique	IV-L.1	unique	IV-L.1			FAM09
+JU1425_SRR21641104_wgs	anchor_24	PDE	43	5	0.7856	unplaced		unique				
+JU1425_SRR21641104_wgs	anchor_1	PDE	71	2	1.0	unique	I-R.1	unique	I-R.1			FAM04
+JU1425_SRR21641104_wgs	anchor_3	PDE	140	4	0.7561	unique	IV-R.1	unique	IV-R.1			FAM11
+JU1425_SRR21641104_wgs	anchor_12	PDE	195	6	1.0	multi_copy		multi_copy				FAM12
+JU1425_SRR21641104_wgs	anchor_14	PDE	158	6	0.9938	unique	II-R.1	unique	II-R.1			FAM06
+JU1425_SRR21641104_wgs	anchor_4	PDE	234	3	1.0	unplaced		unique	X-L.1			FAM02
+JU1425_SRR21641104_wgs	anchor_60	PDE	9	4	0.9842	unique		multi_copy				
+JU1431_SRR21641123_wgs	anchor_21	PDE	82	2	1.0	unique	V-R.1	unique	V-R.1			FAM13
+JU1431_SRR21641123_wgs	anchor_24	PDE	46	4	0.9773	unique	IV-L.1	unique	IV-L.1			FAM09
+JU1431_SRR21641123_wgs	anchor_17	PDE	105	9	1.0	unique	III-L.1	unique	III-L.1			FAM07
+JU1431_SRR21641123_wgs	anchor_23	PDE	30	2	1.0	multi_copy		multi_copy				FAM12
+JU1431_SRR21641123_wgs	anchor_5	PDE	29	1	1.0	unique	I-L.1	unique	I-L.1			FAM01
+JU1431_SRR21641123_wgs	anchor_2	PDE	42	2	0.8333	unique	I-R.1	unique	I-R.1			FAM04
+JU1431_SRR21641123_wgs	anchor_3	PDE	110	2	1.0	unique	II-R.1	unique	II-R.1			FAM06
+JU1431_SRR21641123_wgs	anchor_9	PDE	75	4	1.0	unique	III-R.1	unique	III-R.1			FAM08
+JU1431_SRR21641123_wgs	anchor_7	PDE	29	4	1.0	unique	IV-R.1	unique	IV-R.1			FAM11
+JU1431_SRR21641123_wgs	anchor_12	PDE	28	1	1.0	unique	X-R.1	unique	X-R.1			FAM14
+JU149_SRR21641124_wgs	anchor_30	PDE	35	1	1.0	unique		unique				
+JU149_SRR21641124_wgs	anchor_16	PDE	33	1	1.0	unique		unique				
+JU149_SRR21641124_wgs	anchor_27	PDE	10	5	0.9945	multi_copy		multi_copy				
+JU149_SRR21641124_wgs	anchor_50	PDE	8	7	1.0	multi_copy		multi_copy				
+JU149_SRR21641124_wgs	anchor_33	PDE	36	1	1.0	unique		unique				
+JU149_SRR21641124_wgs	anchor_25	PDE	68	6	0.7014	unique	II-L.1	unique	II-L.1			FAM05
+JU149_SRR21641124_wgs	anchor_18	PDE	45	1	1.0	unplaced		unique				
+JU149_SRR21641124_wgs	anchor_60	PDE	80	18	1.0	multi_copy		multi_copy				FAM12
+JU149_SRR21641124_wgs	anchor_4	PDE	39	6	0.9946	unique	I-R.1	unique	I-R.1			FAM04
+JU149_SRR21641124_wgs	anchor_10	PDE	46	8	1.0	unique	III-L.1	unique	III-L.1			FAM07
+JU149_SRR21641124_wgs	anchor_3	PDE	88	6	0.9915	unique	I-L.1	unique	I-L.1			FAM01
+JU149_SRR21641124_wgs	anchor_5	PDE	72	8	0.8981	unique	III-R.1	unique	III-R.1			FAM08
+JU149_SRR21641124_wgs	anchor_20	PDE	50	4	1.0	unique	IV-R.1	unique	IV-R.1			FAM11
+JU149_SRR21641124_wgs	anchor_48	PDE	6	13	0.9679	multi_copy		multi_copy				
+JU149_SRR21641124_wgs	anchor_9	PDE	48	5	0.9176	unique	X-R.1	unique	X-R.1			FAM14
+JU149_SRR21641124_wgs	anchor_2	PDE	41	4	0.9048	unique	V-R.1	unique	V-R.1			FAM13
+JU149_SRR21641124_wgs	anchor_11	PDE	38	10	0.9246	unique	IV-L.1	unique	IV-L.1			FAM09
+JU149_SRR21641124_wgs	anchor_35	PDE	9	14	0.9655	unplaced		unplaced				
+JU149_SRR21641124_wgs	anchor_6	PDE	98	12	0.9254	unique	II-R.1	unique	II-R.1			FAM06
+JU149_SRR21641124_wgs	anchor_49	PDE	6	7	1.0	multi_copy		multi_copy				
+JU149_SRR21641124_wgs	anchor_29	PDE	8	9	0.9986	unplaced		unplaced				
+JU149_SRR21641124_wgs	anchor_7	PDE	38	7	0.9936	unique	X-L.1	unique	X-L.1			FAM02
+JU149_SRR21641124_wgs	anchor_44	PDE	6	33	0.9975	multi_copy		multi_copy				
+JU1642_SRR21641121_wgs	anchor_19	PDE	31	1	1.0	unique		unique				
+JU1642_SRR21641121_wgs	anchor_39	PDE	9	26	0.9804	multi_copy		multi_copy				
+JU1642_SRR21641121_wgs	anchor_25	PDE	114	3	1.0	unique	IV-L.1	unique	IV-L.1			FAM09
+JU1642_SRR21641121_wgs	anchor_18	PDE	82	8	1.0	unique	II-L.1	unique	II-L.1			FAM05
+JU1642_SRR21641121_wgs	anchor_27	PDE	8	43	0.9952	multi_copy		multi_copy				
+JU1642_SRR21641121_wgs	anchor_12	PDE	117	9	0.7198	unique	I-R.1	unique	I-R.1			FAM04
+JU1642_SRR21641121_wgs	anchor_37	PDE	29	1	1.0	unplaced		unique				
+JU1642_SRR21641121_wgs	anchor_14	PDE	44	1	1.0	multi_copy		multi_copy				
+JU1642_SRR21641121_wgs	anchor_13	PDE	23	5	0.9021	unique	IV-R.1	unique	IV-R.1			FAM11
+JU1642_SRR21641121_wgs	anchor_5	PDE	78	8	1.0	unique	V-R.1	unique	V-R.1			FAM13
+JU1642_SRR21641121_wgs	anchor_4	PDE	49	12	0.9964	unique	I-L.1	unique	I-L.1			FAM01
+JU1642_SRR21641121_wgs	anchor_26	PDE	99	9	0.9823	unique	X-R.1	unique	X-R.1			FAM14
+JU1642_SRR21641121_wgs	anchor_15	PDE	56	10	1.0	unique	X-L.1	unique	X-L.1			FAM02
+JU1642_SRR21641121_wgs	anchor_3	PDE	51	2	1.0	unique	III-R.1	unique	III-R.1			FAM08
+JU1642_SRR21641121_wgs	anchor_42	PDE	7	42	0.966	multi_copy		multi_copy				
+JU1642_SRR21641121_wgs	anchor_7	PDE	90	8	0.996	unique	II-R.1	unique	II-R.1			FAM06
+JU1642_SRR21641121_wgs	anchor_6	PDE	40	9	0.9739	unique	III-L.1	unique	III-L.1			FAM07
+JU1642_SRR21641121_wgs	anchor_10	PDE	32	2	1.0	multi_copy		multi_copy				FAM12
+JU1642_SRR21641121_wgs	anchor_32	PDE	8	10	0.9476	multi_copy		multi_copy				
+JU1642_SRR21641121_wgs	anchor_53	PDE	7	2	1.0	multi_copy		multi_copy				
+JU170_SRR21641127_wgs	anchor_6	PDE	23	1	1.0	unique		unique				
+JU170_SRR21641127_wgs	anchor_9	PDE	23	2	0.9286	unique		multi_copy				
+JU170_SRR21641127_wgs	anchor_20	PDE	7	2	1.0	unique	I-R.1	unique	I-R.1			FAM04
+JU170_SRR21641127_wgs	anchor_2	PDE	27	2	0.9667	unplaced		unique				
+JU170_SRR21641127_wgs	anchor_15	PDE	7	1	1.0	unique	V-R.1	unique	V-R.1			FAM13
+JU170_SRR21641127_wgs	anchor_4	PDE	38	4	0.8793	unique	II-R.1	unique	II-R.1			FAM06
+JU170_SRR21641127_wgs	anchor_3	PDE	13	1	1.0	unplaced		unique	III-L.1			FAM07
+JU1768_SRR21641126_wgs	anchor_12	PDE	21	1	1.0	unique		unique				
+JU1768_SRR21641126_wgs	anchor_2	PDE	60	2	0.8173	unplaced		unplaced				
+JU1768_SRR21641126_wgs	anchor_22	PDE	31	4	0.9393	unique		unique				
+JU1768_SRR21641126_wgs	anchor_23	PDE	22	1	1.0	unique		unique				
+JU1768_SRR21641126_wgs	anchor_19	PDE	9	1	1.0	unique	I-R.1	unique	I-R.1			FAM04
+JU1768_SRR21641126_wgs	anchor_18	PDE	9	5	1.0	unique	V-R.1	unique	V-R.1			FAM13
+JU1768_SRR21641126_wgs	anchor_17	PDE	12	3	1.0	unique	III-R.1	unique	III-R.1			FAM08
+JU1768_SRR21641126_wgs	anchor_9	PDE	15	4	0.8795	unique	X-L.1	unique	X-L.1			FAM02
+JU1768_SRR21641126_wgs	anchor_6	PDE	56	1	1.0	multi_copy		multi_copy				
+JU1768_SRR21641126_wgs	anchor_31	PDE	9	1	1.0	unique	III-L.1	unique	III-L.1			FAM07
+JU1768_SRR21641126_wgs	anchor_33	PDE	5	4	1.0	multi_copy		multi_copy				
+JU1768_SRR21641126_wgs	anchor_41	PDE	3	12	0.9949	unique	V-L.4	unique	V-L.4			FAM10
+JU1768_SRR21641126_wgs	anchor_20	PDE	8	3	0.9695	unplaced		unplaced				
+JU1768_SRR21641126_wgs	anchor_13	PDE	15	4	1.0	unique	X-R.1	unique	X-R.1			FAM14
+JU1768_SRR21641126_wgs	anchor_14	PDE	11	1	1.0	unique	II-L.1	unique	II-L.1			FAM05
+JU1768_SRR21641126_wgs	anchor_10	PDE	10	4	1.0	multi_copy		multi_copy				FAM12
+JU1768_SRR21641126_wgs	anchor_27	PDE	12	1	1.0	unique	IV-R.1	unique	IV-R.1			FAM11
+JU1768_SRR21641126_wgs	anchor_16	PDE	30	14	0.9892	unique	IV-L.1	unique	IV-L.1			FAM09
+JU1768_SRR21641126_wgs	anchor_40	PDE	5	14	0.9654	multi_copy		unique				
+JU1768_SRR21641126_wgs	anchor_5	PDE	21	2	1.0	unique	I-L.1	unique	I-L.1			FAM01
+JU1768_SRR21641126_wgs	anchor_44	PDE	3	8	1.0	unique		unique				
+JU1768_SRR21641126_wgs	anchor_4	PDE	27	8	0.67	unique	II-R.1	unique	II-R.1			FAM06
+JU1768_SRR21641126_wgs	anchor_42	PDE	5	30	0.9896	multi_copy		multi_copy				
+JU1768_SRR21641126_wgs	anchor_29	PDE	7	1	1.0	unplaced		multi_copy				
+JU1768_SRR21641126_wgs	anchor_28	PDE	8	8	1.0	multi_copy		multi_copy				
+JU177_SRR21641105_wgs	anchor_20	PDE	46	17	0.9594	multi_copy		multi_copy				
+JU177_SRR21641105_wgs	anchor_48	PDE	300	8	1.0	multi_copy		multi_copy				FAM12
+JU177_SRR21641105_wgs	anchor_12	PDE	240	15	1.0	unique	I-R.1	unique	I-R.1			FAM04
+JU177_SRR21641105_wgs	anchor_61	PDE	332	4	1.0	unique	III-L.1	unique	III-L.1			FAM07
+JU177_SRR21641105_wgs	anchor_5	PDE	324	18	0.8079	unique	X-R.1	unique	X-R.1			FAM14
+JU177_SRR21641105_wgs	anchor_39	PDE	30	1	1.0	unique		unique				
+JU177_SRR21641105_wgs	anchor_16	PDE	100	2	1.0	unique		unique				
+JU177_SRR21641105_wgs	anchor_9	PDE	132	6	0.9966	unique	II-L.1	unique	II-L.1			FAM05
+JU177_SRR21641105_wgs	anchor_3	PDE	85	4	0.94	unique	V-R.1	unique	V-R.1			FAM13
+JU177_SRR21641105_wgs	anchor_7	PDE	78	8	0.9414	unique	X-L.1	unique	X-L.1			FAM02
+JU177_SRR21641105_wgs	anchor_4	LOWCOH	273	18	0.6113	unique	III-R.1	unique	III-R.1			FAM08
+JU177_SRR21641105_wgs	anchor_14	LOWCOH	130	30	0.5813	unplaced		multi_copy				
+JU178_SRR21641103_wgs	anchor_29	PDE	22	2	0.9405	unplaced		unique				
+JU178_SRR21641103_wgs	anchor_12	PDE	30	13	0.9962	unique		multi_copy				
+JU178_SRR21641103_wgs	anchor_28	PDE	22	1	1.0	unique		unique				
+JU178_SRR21641103_wgs	anchor_30	PDE	108	3	1.0	unique	II-L.1	unique	II-L.1			FAM05
+JU178_SRR21641103_wgs	anchor_17	PDE	60	2	1.0	unique	III-L.1	unique	III-L.1			FAM07
+JU178_SRR21641103_wgs	anchor_15	PDE	60	2	1.0	multi_copy		multi_copy				FAM12
+JU178_SRR21641103_wgs	anchor_9	PDE	80	4	1.0	unique	II-R.1	unique	II-R.1			FAM06
+JU178_SRR21641103_wgs	anchor_1	PDE	55	4	0.6897	unique	I-L.1	unique	I-L.1			FAM01
+JU1796_SRR21641122_wgs	anchor_36	PDE	31	1	1.0	unique		unique				
+JU1796_SRR21641122_wgs	anchor_27	PDE	42	1	1.0	unique		multi_copy				
+JU1796_SRR21641122_wgs	anchor_37	PDE	78	2	1.0	unplaced		unplaced				
+JU1796_SRR21641122_wgs	anchor_14	PDE	25	3	0.7277	unplaced		unique				
+JU1796_SRR21641122_wgs	anchor_16	PDE	38	2	0.9062	unique		unique				
+JU1796_SRR21641122_wgs	anchor_29	PDE	104	6	1.0	unique	IV-R.1	unique	IV-R.1			FAM11
+JU1796_SRR21641122_wgs	anchor_20	PDE	94	2	1.0	unplaced		unplaced				
+JU1796_SRR21641122_wgs	anchor_7	PDE	98	2	1.0	unique	IV-L.1	unique	IV-L.1			FAM09
+JU1796_SRR21641122_wgs	anchor_22	PDE	42	1	1.0	unique		unique				
+JU1796_SRR21641122_wgs	anchor_8	PDE	192	6	0.8088	unique	III-R.1	unique	III-R.1			FAM08
+JU1796_SRR21641122_wgs	anchor_9	PDE	102	8	0.7242	multi_copy		multi_copy				FAM12
+JU1796_SRR21641122_wgs	anchor_6	PDE	94	6	0.9955	multi_copy		multi_copy				FAM06
+JU1796_SRR21641122_wgs	anchor_4	PDE	44	2	1.0	unique	II-R.1	unique	II-R.1			FAM06
+JU1881_SRR21641116_wgs	anchor_21	PDE	48	2	1.0	multi_copy		multi_copy				FAM02
+JU1881_SRR21641116_wgs	anchor_3	PDE	58	2	1.0	unplaced		unplaced				
+JU1881_SRR21641116_wgs	anchor_13	PDE	12	2	0.7733	unique	X-R.1	unique	X-R.1			FAM14
+JU1881_SRR21641116_wgs	anchor_15	PDE	32	4	1.0	unique	IV-R.1	unique	IV-R.1			FAM11
+JU1881_SRR21641116_wgs	anchor_9	PDE	23	1	1.0	unique	I-R.1	unique	I-R.1			FAM04
+JU1881_SRR21641116_wgs	anchor_7	PDE	50	2	1.0	unique	II-L.1	unique	II-L.1			FAM05
+JU1881_SRR21641116_wgs	anchor_11	PDE	13	1	1.0	unique	IV-L.1	unique	IV-L.1			FAM09
+JU1881_SRR21641116_wgs	anchor_5	PDE	21	2	0.8171	unique	V-R.1	unique	V-R.1			FAM13
+JU1881_SRR21641116_wgs	anchor_2	PDE	78	10	0.824	unique	III-R.1	unique	III-R.1			FAM08
+JU1881_SRR21641116_wgs	anchor_12	PDE	64	2	1.0	multi_copy		multi_copy				FAM12
+JU1916_SRR21641115_wgs	anchor_70	PDE	16	2	0.9333	unique		unique				
+JU1916_SRR21641115_wgs	anchor_24	PDE	26	2	0.9643	unplaced		unique				
+JU1916_SRR21641115_wgs	anchor_55	PDE	176	12	0.7958	unique	IV-L.1	unique	IV-L.1			FAM09
+JU1916_SRR21641115_wgs	anchor_73	PDE	68	124	0.9754	multi_copy		multi_copy				FAM10
+JU1916_SRR21641115_wgs	anchor_72	PDE	9	2	1.0	multi_copy		multi_copy				
+JU1916_SRR21641115_wgs	anchor_22	PDE	108	6	1.0	multi_copy		multi_copy				FAM12
+JU1916_SRR21641115_wgs	anchor_19	PDE	29	1	1.0	unique		unique				
+JU1916_SRR21641115_wgs	anchor_4	PDE	108	16	0.9977	unique	I-R.1	unique	I-R.1			FAM04
+JU1916_SRR21641115_wgs	anchor_36	PDE	34	19	1.0	unplaced		multi_copy				
+JU1916_SRR21641115_wgs	anchor_7	PDE	41	1	1.0	unique	X-R.1	unique	X-R.1			FAM14
+JU1916_SRR21641115_wgs	anchor_11	PDE	72	2	1.0	unique	V-R.1	unique	V-R.1			FAM13
+JU1916_SRR21641115_wgs	anchor_12	PDE	80	2	1.0	unique	IV-R.1	unique	IV-R.1			FAM11
+JU1916_SRR21641115_wgs	anchor_43	PDE	9	5	0.9855	unplaced		unplaced				
+JU1916_SRR21641115_wgs	anchor_10	PDE	80	8	0.9936	unique	II-L.1	unique	II-L.1			FAM05
+JU1916_SRR21641115_wgs	anchor_3	PDE	62	4	0.8836	unique	I-L.1	unique	I-L.1			FAM01
+JU1916_SRR21641115_wgs	anchor_9	PDE	38	5	0.9835	unique	III-R.1	unique	III-R.1			FAM08
+JU1916_SRR21641115_wgs	anchor_14	PDE	90	22	0.9399	unique	I-L.2	multi_copy				FAM02
+JU1916_SRR21641115_wgs	anchor_6	PDE	53	1	1.0	unique	III-L.1	unique	III-L.1			FAM07
+JU1916_SRR21641115_wgs	anchor_5	PDE	52	3	0.9257	unique	II-R.1	unique	II-R.1			FAM06
+JU1916_SRR21641115_wgs	anchor_38	PDE	91	91	0.9758	unique	IV-L.3	unique	IV-L.3			FAM10
+JU2551_SRR21641110_wgs	anchor_23	PDE	18	1	1.0	unique		unique				
+JU2551_SRR21641110_wgs	anchor_24	PDE	66	2	1.0	unique	IV-R.1	unique	IV-R.1			FAM11
+JU2551_SRR21641110_wgs	anchor_19	PDE	18	13	0.9978	unique		unique				
+JU2551_SRR21641110_wgs	anchor_12	PDE	150	9	0.6744	unique	I-L.1	unique	I-L.1			FAM01
+JU2551_SRR21641110_wgs	anchor_25	PDE	93	3	1.0	unique	V-R.1	unique	V-R.1			FAM13
+JU2551_SRR21641110_wgs	anchor_7	PDE	80	2	1.0	unique	III-R.1	unique	III-R.1			FAM08
+JU2551_SRR21641110_wgs	anchor_39	PDE	17	3	0.7691	unplaced		unique				
+JU2551_SRR21641110_wgs	anchor_16	PDE	62	6	0.8642	unique	X-R.1	unique	X-R.1			FAM14
+JU2551_SRR21641110_wgs	anchor_11	PDE	28	2	1.0	unique	X-L.1	unique	X-L.1			FAM02
+JU2551_SRR21641110_wgs	anchor_6	PDE	36	1	1.0	multi_copy		multi_copy				FAM12
+JU2551_SRR21641110_wgs	anchor_14	PDE	31	2	0.8333	unplaced		unique				
+JU2551_SRR21641110_wgs	anchor_2	PDE	43	3	1.0	unique	I-R.1	unique	I-R.1			FAM04
+JU2551_SRR21641110_wgs	anchor_13	PDE	23	4	0.95	unplaced		multi_copy				
+JU2551_SRR21641110_wgs	anchor_3	PDE	38	1	1.0	unique	II-R.1	unique	II-R.1			FAM06
+JU2551_SRR21641110_wgs	anchor_29	PDE	7	5	0.9971	unplaced		unplaced				
+JU2551_SRR21641110_wgs	anchor_27	PDE	5	7	1.0	unplaced		unique				
+JU495_SRR21641118_wgs	anchor_10	PDE	47	4	0.7893	unique		unique				
+JU495_SRR21641118_wgs	anchor_14	PDE	36	3	0.7546	unique		unique				
+JU495_SRR21641118_wgs	anchor_13	PDE	150	3	1.0	unique	II-L.1	unique	II-L.1			FAM05
+JU495_SRR21641118_wgs	anchor_25	PDE	87	6	0.8	unique	IV-R.1	unique	IV-R.1			FAM11
+JU495_SRR21641118_wgs	anchor_5	PDE	180	6	0.8667	unplaced		multi_copy				FAM03
+JU495_SRR21641118_wgs	anchor_9	PDE	28	1	1.0	unplaced		unique	X-L.1			FAM02
+JU495_SRR21641118_wgs	anchor_7	PDE	129	3	1.0	unique	V-R.1	unique	V-R.1			FAM13
+JU495_SRR21641118_wgs	anchor_11	PDE	190	20	0.7619	unique	II-R.1	unique	II-R.1			FAM06
+JU495_SRR21641118_wgs	anchor_22	PDE	112	8	0.8333	unique	X-R.1	unique	X-R.1			FAM14
+JU730_SRR21641114_wgs	anchor_70	PDE	25	4	0.8714	unplaced		multi_copy				
+JU730_SRR21641114_wgs	anchor_54	PDE	52	4	0.7833	unique		unique				
+JU730_SRR21641114_wgs	anchor_21	PDE	94	12	0.9318	unique	I-R.1	unique	I-R.1			FAM04
+JU730_SRR21641114_wgs	anchor_55	PDE	135	27	0.9985	unplaced		unique	III-R.1			FAM08
+JU730_SRR21641114_wgs	anchor_20	PDE	192	16	1.0	unique	V-R.1	unique	V-R.1			FAM13
+JU730_SRR21641114_wgs	anchor_61	PDE	6	11	0.985	multi_copy		multi_copy				
+JU730_SRR21641114_wgs	anchor_33	PDE	68	6	0.9625	multi_copy		multi_copy				FAM12
+JU730_SRR21641114_wgs	anchor_16	PDE	70	4	1.0	unique	III-L.1	unique	III-L.1			FAM07
+JU730_SRR21641114_wgs	anchor_47	PDE	14	40	0.9611	multi_copy		multi_copy				
+JU730_SRR21641114_wgs	anchor_36	PDE	22	6	0.9932	multi_copy		multi_copy				
+JU730_SRR21641114_wgs	anchor_10	PDE	82	6	1.0	unique	II-L.1	unique	II-L.1			FAM05
+JU730_SRR21641114_wgs	anchor_3	PDE	56	4	1.0	unique	IV-L.1	unique	IV-L.1			FAM09
+JU730_SRR21641114_wgs	anchor_9	PDE	66	22	1.0	unique	IV-R.1	unique	IV-R.1			FAM11
+JU730_SRR21641114_wgs	anchor_7	PDE	32	13	1.0	unique	X-L.1	unique	X-L.1			FAM02
+JU730_SRR21641114_wgs	anchor_13	PDE	232	28	1.0	unique	II-R.1	unique	II-R.1			FAM06
+JU730_SRR21641114_wgs	anchor_59	PDE	9	5	1.0	multi_copy		multi_copy				
+JU730_SRR21641114_wgs	anchor_64	PDE	8	30	0.9575	unique		multi_copy				
+JU730_SRR21641114_wgs	anchor_48	PDE	8	16	0.997	multi_copy		multi_copy				
+JU730_SRR21641114_wgs	anchor_6	PDE	84	14	0.9545	unplaced		unique	I-L.1			FAM01
+JU730_SRR21641114_wgs	anchor_40	PDE	11	14	0.9174	multi_copy		multi_copy				
+JU730_SRR21641114_wgs	anchor_4	PDE	112	20	0.9934	unique	X-R.1	unique	X-R.1			FAM14
+JU730_SRR21641114_wgs	anchor_82	PDE	8	13	0.9417	multi_copy		multi_copy				
+JU730_SRR21641114_wgs	anchor_84	PDE	9	14	0.9645	unplaced		multi_copy				
+JU730_SRR21641114_wgs	anchor_77	PDE	7	34	0.8935	multi_copy		unique				
+JU737_SRR21641111_wgs	anchor_42	PDE	18	7	1.0	multi_copy		multi_copy				
+JU737_SRR21641111_wgs	anchor_12	PDE	189	6	0.7955	unique	I-R.1	unique	I-R.1			FAM04
+JU737_SRR21641111_wgs	anchor_22	PDE	156	3	1.0	unique	I-L.1	unique	I-L.1			FAM01
+JU737_SRR21641111_wgs	anchor_10	PDE	90	2	1.0	unique	IV-L.1	unique	IV-L.1			FAM09
+JU737_SRR21641111_wgs	anchor_31	PDE	22	2	0.7969	unplaced		unplaced				
+JU737_SRR21641111_wgs	anchor_14	PDE	31	10	1.0	unique	II-L.1	unique	II-L.1			FAM05
+JU737_SRR21641111_wgs	anchor_7	PDE	102	8	0.8134	unique	III-L.1	unique	III-L.1			FAM07
+JU737_SRR21641111_wgs	anchor_9	PDE	186	3	1.0	unique	III-R.1	unique	III-R.1			FAM08
+JU737_SRR21641111_wgs	anchor_20	PDE	123	3	1.0	multi_copy		multi_copy				FAM12
+JU737_SRR21641111_wgs	anchor_11	PDE	98	2	1.0	unique	II-R.1	unique	II-R.1			FAM06
+JU993_SRR21641113_wgs	anchor_16	PDE	27	2	0.9512	unplaced		unique				
+JU993_SRR21641113_wgs	anchor_14	PDE	30	55	0.8998	unique		multi_copy				
+JU993_SRR21641113_wgs	anchor_26	PDE	21	2	0.9514	unique		unique				
+JU993_SRR21641113_wgs	anchor_4	PDE	68	2	1.0	unique	X-L.1	unique	X-L.1			FAM02
+JU993_SRR21641113_wgs	anchor_18	PDE	64	2	1.0	multi_copy		multi_copy				FAM12
+JU993_SRR21641113_wgs	anchor_20	PDE	126	6	0.8173	unique	V-R.1	unique	V-R.1			FAM13
+JU993_SRR21641113_wgs	anchor_19	PDE	42	2	1.0	unique	IV-L.1	unique	IV-L.1			FAM09
+JU993_SRR21641113_wgs	anchor_9	PDE	28	4	1.0	unique	I-R.1	unique	I-R.1			FAM04
+JU993_SRR21641113_wgs	anchor_2	PDE	38	3	0.9167	unique	II-L.1	unique	II-L.1			FAM05
+JU993_SRR21641113_wgs	anchor_3	PDE	46	1	1.0	unique	X-R.1	unique	X-R.1			FAM14
+JU993_SRR21641113_wgs	anchor_1	PDE	35	2	1.0	unique	III-R.1	unique	III-R.1			FAM08
+JU993_SRR21641113_wgs	anchor_33	PDE	23	1	1.0	unique		unique				
+JU993_SRR21641113_wgs	anchor_6	PDE	32	1	1.0	unique	I-L.1	unique	I-L.1			FAM01
+JU993_SRR21641113_wgs	anchor_37	PDE	5	8	0.9975	multi_copy		multi_copy				FAM03
+PS320_SRR21641119_wgs	anchor_18	PDE	14	1	1.0	unique		unique				
+PS320_SRR21641119_wgs	anchor_9	PDE	18	1	1.0	unique		unique				
+PS320_SRR21641119_wgs	anchor_5	PDE	24	2	1.0	multi_copy		multi_copy				FAM12
+PS320_SRR21641119_wgs	anchor_8	PDE	23	1	1.0	unique		unique				
+PS320_SRR21641119_wgs	anchor_19	PDE	5	1	1.0	unique	V-R.1	unique	V-R.1			FAM13
+PS320_SRR21641119_wgs	anchor_26	PDE	6	6	0.9105	unique	IV-L.3	unique	IV-L.3			FAM10

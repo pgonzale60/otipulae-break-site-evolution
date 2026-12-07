@@ -1,0 +1,52 @@
+window_pos	region	motif_pos	A	C	G	T	AT_fraction	ic_bits
+1	retained_flank		4	1	3	4	0.667	0.081
+2	retained_flank		4	2	4	2	0.500	0.078
+3	retained_flank		8	2	0	2	0.833	0.510
+4	retained_flank		3	1	5	3	0.500	0.155
+5	retained_flank		3	2	5	2	0.417	0.129
+6	retained_flank		3	8	0	1	0.333	0.706
+7	retained_flank		6	2	2	2	0.667	0.138
+8	retained_flank		2	4	2	4	0.500	0.078
+9	retained_flank		6	0	2	4	0.833	0.329
+10	motif	1	2	0	2	8	0.833	0.510
+11	motif	2	2	0	1	9	0.917	0.666
+12	motif	3	4	0	0	8	1.000	0.700
+13	motif	4	3	1	1	7	0.833	0.292
+14	motif	5	2	1	1	8	0.833	0.408
+15	motif	6	0	0	0	12	1.000	1.453
+16	motif	7	1	0	5	6	0.583	0.514
+17	motif	8	7	1	2	2	0.750	0.265
+18	motif	9	0	0	12	0	0.000	1.744
+19	motif	10	0	0	12	0	0.000	1.744
+20	motif	11	0	4	1	7	0.583	0.553
+21	motif	12	1	1	1	9	0.833	0.588
+22	motif	13	0	2	1	9	0.750	0.714
+23	motif	14	3	0	8	1	0.333	0.706
+24	motif	15	0	0	12	0	0.000	1.744
+25	motif	16	0	0	12	0	0.000	1.744
+26	motif	17	0	12	0	0	0.000	1.744
+27	motif	18	0	4	0	8	0.667	0.797
+28	motif	19	3	5	3	1	0.333	0.204
+29	motif	20	7	0	5	0	0.583	0.767
+30	motif	21	0	0	12	0	0.000	1.744
+31	motif	22	0	12	0	0	0.000	1.744
+32	motif	23	0	12	0	0	0.000	1.744
+33	motif	24	4	1	6	1	0.417	0.348
+34	motif	25	8	2	1	1	0.750	0.432
+35	motif	26	11	0	0	1	1.000	1.139
+36	motif	27	3	0	8	1	0.333	0.706
+37	motif	28	0	12	0	0	0.000	1.744
+38	motif	29	0	12	0	0	0.000	1.744
+39	motif	30	5	5	0	2	0.583	0.380
+40	motif	31	12	0	0	0	1.000	1.453
+41	motif	32	11	0	1	0	0.917	1.163
+42	motif	33	8	1	0	3	0.917	0.537
+43	eliminated_flank		1	4	3	4	0.417	0.153
+44	eliminated_flank		5	3	0	4	0.750	0.271
+45	eliminated_flank		4	4	1	3	0.583	0.105
+46	eliminated_flank		4	2	1	5	0.750	0.117
+47	eliminated_flank		5	2	3	2	0.583	0.080
+48	eliminated_flank		2	3	1	6	0.667	0.189
+49	eliminated_flank		2	5	2	3	0.417	0.129
+50	eliminated_flank		4	1	2	5	0.750	0.117
+51	eliminated_flank		1	4	3	4	0.417	0.153

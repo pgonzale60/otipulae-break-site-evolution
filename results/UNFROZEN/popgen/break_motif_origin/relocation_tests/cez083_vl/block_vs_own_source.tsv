@@ -1,0 +1,3 @@
+comparison	len_a	len_b	matches	mismatches	gap_columns	sub_divergence	identity_over_alignment
+block_vs_CEW1_IV-R	1022	1027	987	31	13	0.0305	0.9573
+NOTE	CEZ-083 own IV-R copy not assembled over the block interval: IV-R alignment ends at CEW1 IV:11180160 (block interval IV:11180770-11181796)						

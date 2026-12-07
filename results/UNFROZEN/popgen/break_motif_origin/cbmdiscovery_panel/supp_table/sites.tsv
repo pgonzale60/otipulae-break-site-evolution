@@ -1,0 +1,26 @@
+site_id	canonical	family	copies_in_25	pwm_score_1.2	cew1_status	cew1_anchor	cew1_class	cew1_c_telo	cew1_c_germ	panel_strict	panel_relaxed	panel_relaxed_lowcoh	panel_own_frame
+I-L.1	True	FAM01	1	49.55	unique	anchor_43	PDE	1229	54	18	20	20	0
+I-L.2	False	FAM02	2	42.32	unique	anchor_155	PDE	68	28	3	2	2	2
+I-L.3	False	FAM03	6	31.14	multi_copy	anchor_177	PDE	21	235	0	0	0	0
+I-R.1	True	FAM04	1	46.75	unique	anchor_7	PDE	1565	95	31	34	36	17
+II-L.1	True	FAM05	1	37.67	unique	anchor_4	PDE	1404	61	28	28	28	12
+II-R.1	True	FAM06	3	29.35	unique	anchor_21	PDE	1328	108	32	34	34	12
+II-R.2	False	FAM06	3	36.06	unique	anchor_261	PDE	31	49	1	1	1	1
+III-L.1	True	FAM07	1	35.62	unique	anchor_20	PDE	1885	130	23	24	24	11
+III-R.1	True	FAM08	1	50.17	unique	anchor_2	PDE	2161	120	30	32	33	14
+III-R.2	False	FAM03	6	28.0	multi_copy	anchor_177	PDE	21	235	0	0	0	0
+IV-L.1	True	FAM09	1	31.12	unique	anchor_39	PDE	697	41	27	32	32	4
+IV-L.2	False	FAM06	3	38.23	missed					0	0	1	0
+IV-L.3	False	FAM10	3	35.85	missed					4	4	4	2
+IV-R.1	True	FAM11	1	35.97	unique	anchor_13	PDE	808	66	29	29	29	13
+V-L.1	True	FAM12	2	46.88	multi_copy	anchor_59	PDE	1335	145	0	0	0	6
+V-L.2	False	FAM10	3	35.85	missed					0	0	0	3
+V-L.3	False	FAM12	2	46.88	multi_copy	anchor_59	PDE	1335	145	0	0	0	0
+V-L.4	False	FAM10	3	35.85	missed					2	2	2	1
+V-R.1	True	FAM13	1	48.28	unique	anchor_16	PDE	1872	66	34	34	34	14
+V-R.2	False	FAM03	6	28.0	multi_copy	anchor_177	PDE	21	235	0	0	0	0
+X-L.1	True	FAM02	2	42.32	unique	anchor_3	PDE	829	63	17	22	22	0
+X-L.2	False	FAM03	6	28.0	multi_copy	anchor_177	PDE	21	235	0	0	0	1
+X-L.3	False	FAM03	6	28.0	multi_copy	anchor_177	PDE	21	235	0	0	0	1
+X-R.1	True	FAM14	1	34.56	unique	anchor_115	LOWCOH	1710	78	30	30	32	9
+X-R.2	False	FAM03	6	28.0	multi_copy	anchor_177	PDE	21	235	0	0	0	0

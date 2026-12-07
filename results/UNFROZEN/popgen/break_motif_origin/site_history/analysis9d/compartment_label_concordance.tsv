@@ -1,0 +1,14 @@
+control_label	label_1p2	n_loci
+GRS	GRS	17
+GRS	arm_1Mb	39
+GRS	centre	10
+GRS	subtelo_200kb	17
+arm_1Mb	arm_1Mb	562
+arm_1Mb	centre	67
+arm_1Mb	subtelo_200kb	4
+centre	arm_1Mb	41
+centre	centre	2326
+centre	subtelo_200kb	10
+subtelo_200kb	arm_1Mb	20
+subtelo_200kb	centre	6
+subtelo_200kb	subtelo_200kb	125

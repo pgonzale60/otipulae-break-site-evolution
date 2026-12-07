@@ -1,0 +1,77 @@
+comparison	a	b	a_group	region	identity_pct	aligned_bp	note
+flank_vs_CEW1	CEZ-010	CEW1	non_carrier	I:28900-44318	98.14	12951	verified germline assembly
+flank_vs_CEW1	CEZ-047	CEW1	carrier	I:28900-44318	97.88	11785	clip contig (ONT, Flye/racon)
+flank_vs_CEW1	CEZ-061	CEW1	non_carrier	I:28900-44318	98.15	12948	verified germline assembly
+flank_vs_CEW1	CEZ-077	CEW1	non_carrier	I:28900-44318	98.15	12948	verified germline assembly
+flank_vs_CEW1	CEZ-083	CEW1	non_carrier	I:28900-44318	98.12	12948	verified germline assembly
+flank_vs_CEW1	CEZ-107	CEW1	non_carrier	I:28900-44318	98.14	12950	verified germline assembly
+flank_vs_CEW1	CEZ-119	CEW1	non_carrier	I:28900-44318	98.19	12938	verified germline assembly
+flank_vs_CEW1	CEZ-138	CEW1	carrier	I:28900-44318	97.90	11789	verified germline assembly
+flank_vs_CEW1	CEZ-144	CEW1	non_carrier	I:28900-44318	97.90	11789	verified germline assembly
+flank_vs_CEW1	CEZ-156	CEW1	carrier	I:28900-44318	97.92	11787	verified germline assembly
+flank_vs_CEW1	CEZ-166	CEW1	non_carrier	I:28900-44318	98.18	12938	verified germline assembly
+flank_vs_CEW1	CEZ-224	CEW1	non_carrier	I:28900-44318	97.81	12950	verified germline assembly
+flank_vs_CEW1	CEZ-253	CEW1	non_carrier	I:28900-44318	98.19	12938	verified germline assembly
+flank_vs_CEW1	CEZ-263	CEW1	carrier	I:28900-44318	97.90	11789	verified germline assembly
+flank_vs_CEW1	CEZ-274	CEW1	non_carrier	I:28900-44318	97.66	12963	verified germline assembly
+flank_vs_CEW1	DF5062	CEW1	carrier	I:28900-44318	98.32	13003	verified germline assembly
+flank_vs_CEW1	DF5103	CEW1	carrier	I:28900-44318	99.59	16468	verified germline assembly
+flank_vs_CEW1	DF5110	CEW1	non_carrier	I:28900-44318	99.47	16468	verified germline assembly
+flank_vs_CEW1	DF5111	CEW1	carrier	I:28900-44318	96.93	5444	clip contig (ONT, Flye/racon)
+flank_vs_CEW1	DF5123	CEW1	carrier	I:28900-44318	97.67	12765	verified germline assembly
+carriers_sharing_J32199	CEZ-047	CEZ-138		I:28900-44318	99.90	11721	assembly-assembly (clip contig for CEZ-047, DF5111)
+carriers_sharing_J32199	CEZ-047	CEZ-156		I:28900-44318	99.92	11719	assembly-assembly (clip contig for CEZ-047, DF5111)
+carriers_sharing_J32199	CEZ-047	CEZ-263		I:28900-44318	99.91	11721	assembly-assembly (clip contig for CEZ-047, DF5111)
+carriers_sharing_J32199	CEZ-047	DF5111		I:28900-44318	96.48	5570	assembly-assembly (clip contig for CEZ-047, DF5111)
+carriers_sharing_J32199	CEZ-047	DF5123		I:28900-44318	97.59	11766	assembly-assembly (clip contig for CEZ-047, DF5111)
+carriers_sharing_J32199	CEZ-138	CEZ-156		I:28900-44318	99.97	11721	assembly-assembly (clip contig for CEZ-047, DF5111)
+carriers_sharing_J32199	CEZ-138	CEZ-263		I:28900-44318	99.99	11721	assembly-assembly (clip contig for CEZ-047, DF5111)
+carriers_sharing_J32199	CEZ-138	DF5111		I:28900-44318	96.52	5570	assembly-assembly (clip contig for CEZ-047, DF5111)
+carriers_sharing_J32199	CEZ-138	DF5123		I:28900-44318	97.60	11771	assembly-assembly (clip contig for CEZ-047, DF5111)
+carriers_sharing_J32199	CEZ-156	CEZ-263		I:28900-44318	99.98	11721	assembly-assembly (clip contig for CEZ-047, DF5111)
+carriers_sharing_J32199	CEZ-156	DF5111		I:28900-44318	96.50	5570	assembly-assembly (clip contig for CEZ-047, DF5111)
+carriers_sharing_J32199	CEZ-156	DF5123		I:28900-44318	97.60	11770	assembly-assembly (clip contig for CEZ-047, DF5111)
+carriers_sharing_J32199	CEZ-263	DF5111		I:28900-44318	96.52	5570	assembly-assembly (clip contig for CEZ-047, DF5111)
+carriers_sharing_J32199	CEZ-263	DF5123		I:28900-44318	97.60	11771	assembly-assembly (clip contig for CEZ-047, DF5111)
+carriers_sharing_J32199	DF5111	DF5123		I:28900-44318	99.14	5934	assembly-assembly (clip contig for CEZ-047, DF5111)
+carrier_vs_noncarrier	CEZ-138	CEZ-010		I:28900-44318	97.95	11815	assembly-assembly (clip contig for CEZ-047, DF5111)
+carrier_vs_noncarrier	CEZ-138	CEZ-077		I:28900-44318	97.95	11813	assembly-assembly (clip contig for CEZ-047, DF5111)
+carrier_vs_noncarrier	CEZ-138	CEZ-119		I:28900-44318	97.98	11805	assembly-assembly (clip contig for CEZ-047, DF5111)
+carrier_vs_noncarrier	CEZ-138	CEZ-166		I:28900-44318	97.98	11805	assembly-assembly (clip contig for CEZ-047, DF5111)
+carrier_vs_noncarrier	CEZ-138	DF5110		I:28900-44318	97.77	11782	assembly-assembly (clip contig for CEZ-047, DF5111)
+carrier_vs_noncarrier	CEZ-156	CEZ-010		I:28900-44318	97.94	11815	assembly-assembly (clip contig for CEZ-047, DF5111)
+carrier_vs_noncarrier	CEZ-156	CEZ-077		I:28900-44318	97.96	11812	assembly-assembly (clip contig for CEZ-047, DF5111)
+carrier_vs_noncarrier	CEZ-156	CEZ-119		I:28900-44318	97.98	11805	assembly-assembly (clip contig for CEZ-047, DF5111)
+carrier_vs_noncarrier	CEZ-156	CEZ-166		I:28900-44318	97.97	11805	assembly-assembly (clip contig for CEZ-047, DF5111)
+carrier_vs_noncarrier	CEZ-156	DF5110		I:28900-44318	97.79	11780	assembly-assembly (clip contig for CEZ-047, DF5111)
+carrier_vs_noncarrier	CEZ-263	CEZ-010		I:28900-44318	97.96	11815	assembly-assembly (clip contig for CEZ-047, DF5111)
+carrier_vs_noncarrier	CEZ-263	CEZ-077		I:28900-44318	97.96	11813	assembly-assembly (clip contig for CEZ-047, DF5111)
+carrier_vs_noncarrier	CEZ-263	CEZ-119		I:28900-44318	97.99	11805	assembly-assembly (clip contig for CEZ-047, DF5111)
+carrier_vs_noncarrier	CEZ-263	CEZ-166		I:28900-44318	97.98	11805	assembly-assembly (clip contig for CEZ-047, DF5111)
+carrier_vs_noncarrier	CEZ-263	DF5110		I:28900-44318	97.78	11782	assembly-assembly (clip contig for CEZ-047, DF5111)
+carrier_vs_noncarrier	DF5123	CEZ-010		I:28900-44318	98.13	12917	assembly-assembly (clip contig for CEZ-047, DF5111)
+carrier_vs_noncarrier	DF5123	CEZ-077		I:28900-44318	98.14	12914	assembly-assembly (clip contig for CEZ-047, DF5111)
+carrier_vs_noncarrier	DF5123	CEZ-119		I:28900-44318	98.16	12907	assembly-assembly (clip contig for CEZ-047, DF5111)
+carrier_vs_noncarrier	DF5123	CEZ-166		I:28900-44318	98.15	12907	assembly-assembly (clip contig for CEZ-047, DF5111)
+carrier_vs_noncarrier	DF5123	DF5110		I:28900-44318	97.55	12907	assembly-assembly (clip contig for CEZ-047, DF5111)
+pair_baseline	DF5103	DF5110		I:28900-44318	99.79	16455	assembly-assembly (clip contig for CEZ-047, DF5111)
+pair_baseline	CEZ-010	CEZ-077		I:28900-44318	99.97	13224	assembly-assembly (clip contig for CEZ-047, DF5111)
+pair_baseline	CEZ-010	CEZ-119		I:28900-44318	99.86	13224	assembly-assembly (clip contig for CEZ-047, DF5111)
+pair_baseline	CEZ-077	CEZ-166		I:28900-44318	99.84	13223	assembly-assembly (clip contig for CEZ-047, DF5111)
+pair_baseline	CEZ-138	DF5123		I:28900-44318	97.60	11771	assembly-assembly (clip contig for CEZ-047, DF5111)
+mosaic_V_IV_L_blocks_vs_CEW1_source	CEZ-047	CEW1 V:19-29kb/IV:25-29kb	carrier			0	clip contig; 0 blocks
+mosaic_V_IV_L_blocks_vs_own_assembly_other_contigs	CEZ-047	14 other-contig V/IV segments	carrier			0	
+mosaic_V_IV_L_blocks_vs_CEW1_source	CEZ-138	CEW1 V:19-29kb/IV:25-29kb	carrier	V:19140-21581;V:26488-26994;IV:26999-27875;IV:27876-27997	94.49	4012	asm contig; 4 blocks
+mosaic_V_IV_L_blocks_vs_own_assembly_other_contigs	CEZ-138	6 other-contig V/IV segments	carrier			0	
+mosaic_V_IV_L_blocks_vs_CEW1_source	CEZ-156	CEW1 V:19-29kb/IV:25-29kb	carrier	V:19140-21279;V:26324-26994;IV:27006-27875;IV:27876-28066	89.35	3970	asm contig; 4 blocks
+mosaic_V_IV_L_blocks_vs_own_assembly_other_contigs	CEZ-156	8 other-contig V/IV segments	carrier		94.82	3935	
+mosaic_V_IV_L_blocks_vs_CEW1_source	CEZ-263	CEW1 V:19-29kb/IV:25-29kb	carrier	V:19140-22101;IV:26999-27784;IV:27876-28066	91.10	4000	asm contig; 3 blocks
+mosaic_V_IV_L_blocks_vs_own_assembly_other_contigs	CEZ-263	6 other-contig V/IV segments	carrier		97.21	3945	
+mosaic_V_IV_L_blocks_vs_CEW1_source	DF5062	CEW1 V:19-29kb/IV:25-29kb	carrier	V:21257-22376;IV:26681-27747;IV:26256-26633;IV:26524-27875;IV:27997-28148;V:21138-22871;V:23056-23194;V:23194-23376	86.94	6227	clip contig; 8 blocks
+mosaic_V_IV_L_blocks_vs_own_assembly_other_contigs	DF5062	6 other-contig V/IV segments	carrier		86.77	5799	
+mosaic_V_IV_L_blocks_vs_CEW1_source	DF5103	CEW1 V:19-29kb/IV:25-29kb	carrier	IV:26256-27001;IV:26999-27875;IV:27876-28066	91.98	1846	clip contig; 3 blocks
+mosaic_V_IV_L_blocks_vs_own_assembly_other_contigs	DF5103	6 other-contig V/IV segments	carrier		90.68	1502	
+mosaic_V_IV_L_blocks_vs_CEW1_source	DF5111	CEW1 V:19-29kb/IV:25-29kb	carrier	V:26327-27740;V:22895-23133;IV:27876-28078	93.84	1883	clip contig; 3 blocks
+mosaic_V_IV_L_blocks_vs_own_assembly_other_contigs	DF5111	4 other-contig V/IV segments	carrier		98.83	1884	
+mosaic_V_IV_L_blocks_vs_CEW1_source	DF5123	CEW1 V:19-29kb/IV:25-29kb	carrier	V:19266-22406;IV:26524-28149	91.69	4848	asm contig; 2 blocks
+mosaic_V_IV_L_blocks_vs_own_assembly_other_contigs	DF5123	6 other-contig V/IV segments	carrier		89.91	2666	

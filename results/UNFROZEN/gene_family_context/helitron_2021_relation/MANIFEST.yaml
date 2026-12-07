@@ -1,0 +1,124 @@
+analysis: helitron_2021_relation
+issue: "#319"
+parent_issue: "#98"
+description: >
+  Tests presence of the 2021 telomere-associated helitron-like gene 9690_t (Gonzalez de la Rosa
+  et al. 2021, G3, Fig. 1 / Results) in the twelve GRS ends of nxOscTipu1.1 (CEW1), and relates
+  its locus to repo 11506_t / 12184_t and to rnd-4_family-516 and OG0000081 / OG0000007.
+  Local BLAST only; no LSF jobs. End unit A is dropped (no defining sequence in the repo).
+
+inputs:
+  zenodo_2021_archive: "/tmp/t5_src/zenodo.zip (Zenodo 4265461, pgonzale60/otipu_chrom_assem-relP); md5 893b91b7f2712f1465c832e40e08226b (zip md5 not recorded; this line records the window FASTA)"
+  gff3_2021_v3_3: "/tmp/t5_src/pgonzale60-otipu_chrom_assem-97f9f89/analyses/annotation/oscheius_tipulae.local.v3_3.proteinCoding.gff3.gz"
+  gff3_2021_v3_3_md5: "37264510a2f6c3059465981ba695fae6"
+  genbank_2021_assembly: "/tmp/t5_src/asm.fna.gz (GCA_013425905.1 / ASM1342590v1); used only to cross-check the 2021 CDS coordinates, not to call end presence"
+  genbank_2021_assembly_md5: "0344a39a080a536d1e3209e21576f6e4"
+  nxosctipu1_1_primary: "/lustre/scratch122/tol/teams/blaxter/users/pg17/tol_nematodes/Oscheius_tipulae/assembly/curated/nxOscTipu1.1/nxOscTipu1.1.primary.fa.gz"
+  grs_intervals_bed: "/lustre/scratch122/tol/teams/blaxter/users/pg17/tol_nematodes/Oscheius_tipulae/analysis/nxOscTipu1.1/small_rna/qc/grs_intervals.bed"
+  interproscan_nxosctipu1_1: "/lustre/scratch122/tol/teams/blaxter/users/pg17/tol_nematodes/Oscheius_tipulae/analysis/nxOscTipu1.1/functional_annotation/interproscan/nxOscTipu1.1.primary.iprscan.tsv (rows for 11506_t; copied to repo_11506_t_interpro_domains.tsv)"
+  end_windows_fasta_md5: "893b91b7f2712f1465c832e40e08226b (/tmp/t5_src/ends_windows.fa, 24 records)"
+  earlgrey_library: "/Users/pgonzale60/Documents/research/PDE_origin/results/UNFROZEN/popgen/break_motif_origin/grs_character/te/inputs/earlgrey_combined_library.fasta"
+  earlgrey_library_md5: "6df137f33bc2c3b7998ebe0e9b85c190"
+  cew1_proteome_repo: "/Users/pgonzale60/Documents/research/PDE_origin/results/UNFROZEN/popgen/break_motif_origin/grs_character/te/inputs/representative.aa"
+  cew1_proteome_repo_md5: "6c3ecd5c5a40ab42316bfc8a1c2e6a0b"
+  cew1_gene_te_scores: "/Users/pgonzale60/Documents/research/PDE_origin/results/UNFROZEN/popgen/break_motif_origin/grs_character/te/inputs/gene_te_scores.tsv"
+  cew1_gene_te_scores_md5: "539ef34d8cbbc40cd897962f6366336e"
+  cbm_repeat_copies: "results/UNFROZEN/popgen/break_motif_origin/t9_t4_sfe_blocks/inputs/cew1_endunitA_copies_flank100.tsv (3 CEW1 copies of the CBM-bearing repeat, nxOscTipu1.1 coordinates; 100-bp flanks stripped; coordinates verified against nxOscTipu1.1 by samtools faidx)"
+  og_members_faa: "/tmp/t5_src/og_members.faa (CEW1 proteins of OG0000081 and OG0000007; from Farm22 Orthogroups.tsv in .../mp6_nuclease_discovery/run_04_orthofinder_polished31/blast_working_dir/OrthoFinder/Results_Nov25/ and cohort22_polished/proteomes/nxOscTipu1.polished.canonical.faa)"
+  arcs_2021_figure_1a: "https://raw.githubusercontent.com/tolkit/otipu_chrom_assem/f5d237ec01ca6fa9c85eb9f7d706e07a2ac9b114/analyses/circos/data/Oscheius_tipulae_3.3_Pif_blast.circos.txt (blastn arcs of 2021 Figure 1A; query IV:10639-35254)"
+  nxosctipu1_1_primary_md5: "1b3bdf9438e554d72c23d85c22d179d6 (gz; chromosome lengths identical to the 2021 v3.3 karyotype, so 2021 coordinates apply unchanged)"
+  region_2021_fasta_md5: "753a2be5b88a27a83d7ee8f2b2b48172 (IV:10639-35254 from nxOscTipu1.1, samtools faidx)"
+
+end_windows:
+  definition: >
+    GRS interval from grs_intervals.bed (nxOscTipu1.1). Two windows per end:
+    (grs) the GRS interval; (grs_pad50kb) the GRS interval plus 50 kb of retained sequence on the
+    inner side (L ends extend rightward, R ends extend leftward), clipped to contig bounds.
+    [INFERENCE] "retained sequence" = inner assembly outside the GRS interval; the BED does not
+    define it. Coordinates 0-based, half-open. Full table: end_windows.tsv.
+  grs_pad50kb_identical_to_grs: >
+    The 50 kb pad added no blastn or tblastn hits in any end; all hits lie inside the GRS intervals.
+  coordinates: "see end_windows.tsv (end, chrom, grs_start0, grs_end, pad50kb_start0, pad50kb_end, contig_len)"
+
+parameters:
+  nt_search: "blastn -task blastn -evalue 1e-10 -max_target_seqs 5000 (query: 9690_t CDS 11688 nt, rnd-4_family-516)"
+  nt_hit_filter: "pident >= 70, aligned length >= 50 bp per HSP; end PRESENT if summed aligned bp >= 200 (nt_end_presence.tsv)"
+  aa_search_windows: "tblastn -db_gencode 1 -evalue 1e-10 (query: 9690_t protein, 3895 aa); no length floor"
+  domain_classes: >
+    Domain descriptions of CEW1 11506_t from InterProScan, classed by keyword: helicase (helicase, Pif1, DEAH),
+    Rep (replication, rep), other (all else, incl. generic P-loop NTPase).
+    9690_t aa positions mapped to 11506_t by blastp offset 0 (9690_t vs 11506_t: 98.9% id, 3920 aa aligned, starts both at residue 1; lengths 3895 vs 3908, so +/-13 aa ends).
+  aa_search_proteome: "blastp -evalue 1e-10 -max_target_seqs 5000; best hit = highest bitscore"
+  chromosome_ends: "GRS intervals from grs_intervals.bed; the canonical break table is not used for presence calls"
+
+lsf_job_ids: "none (local BLAST; Farm22 window extraction ran via f22 python3 stdin, no bsub)"
+
+scripts:
+  - scripts/gene_family_context/extract_2021_helitron_genes.py
+  - scripts/gene_family_context/extract_grs_end_windows.py
+  - scripts/gene_family_context/grs_end_presence_2021.py
+  - scripts/gene_family_context/helitron_2021_relation.py
+  - scripts/gene_family_context/helitron_2021_region_ends.py
+
+outputs:
+  - end_windows.tsv
+  - nt_end_presence.tsv
+  - tblastn_9690_windows.tsv
+  - tblastn_9690_per_end.tsv
+  - repo_11506_t_interpro_domains.tsv
+  - aa_hits_proteome.tsv
+  - aa_hits_OG.tsv
+  - helitron_2021_comparison.tsv
+  - region_2021_end_presence.tsv
+  - region_2021_non_grs_hits.tsv
+  - region_2021_cbm_repeat_hits.tsv
+
+results_summary:
+  presence_9690_CDS_blastn_ge200bp_ge70pct:
+    present: "6 of 12 ends: I-R (14,685 bp, 97.7%), II-L (4,496 bp, 96.1%), III-R (3,145 bp, 91.9%), IV-L (13,136 bp, 100.0%), V-R (12,808 bp, 98.3%), X-R (12,887 bp, 97.7%)"
+    absent: "I-L, II-R, III-L, IV-R, V-L, X-L"
+    source: "nt_end_presence.tsv, query 9690_t_CDS, window grs"
+  presence_9690_protein_tblastn_E1e-10:
+    present: "same 6 ends (I-R, II-L, III-R, IV-L, V-R, X-R); no hits on I-L, II-R, III-L, IV-R, V-L, X-L"
+    source: "tblastn_9690_per_end.tsv"
+  tblastn_domain_classes_per_end:
+    I-R: "aligned aa sum 4,668 over 30 HSPs; helicase + other"
+    II-L: "1,356 aa / 8 HSPs; helicase + other"
+    III-R: "891 aa / 6 HSPs; other only (no helicase or Rep domain overlapped)"
+    IV-L: "4,197 aa / 20 HSPs; helicase + other"
+    V-R: "4,302 aa / 23 HSPs; helicase + other"
+    X-R: "4,093 aa / 27 HSPs; helicase + other"
+    note: "aa sums double-count overlapping HSPs; they are not unique coverage"
+  rnd4_family_516_blastn_ge200bp_ge70pct:
+    present: "8 of 12 ends (I-R, II-L, II-R, III-L, III-R, IV-L, V-R, X-R); absent I-L, IV-R, V-L, X-L"
+    source: "nt_end_presence.tsv"
+  paper_claim_11_of_12:
+    text: "Sequences similar to this putative helitron-like gene are present on 11 of the 12 telomere extensions (it was absent from the Otip_I L extension; Figure 1A and Table 1)."
+    location: "Gonzalez de la Rosa et al. 2021, G3 11(1) jkaa020, journal p. 5, Results (subtelomeric helitron-like genes), PDF page 5"
+    comparison: "Reconciled (region_2021_end_presence.tsv). The 2021 Figure 1A arcs come from blastn of the whole 24.6-kb IV-L region IV:10639-35254 (the paper's 'helitron', 'spanning 26 kb'), not of the 9690_t ORF (IV:10638-24616). The region matches 10 other ends (all but I-L), i.e. 11 of 12 with IV-L itself, in both the 2021 arcs and a blastn rerun on nxOscTipu1.1 (HSP >= 50 bp at >= 70%, summed >= 200 bp). Only 5 other ends (I-R, II-L, III-R, V-R, X-R) match the ORF part, i.e. 6 of 12 with IV-L; II-R, III-L, IV-R, V-L and X-L match only the 10.6 kb downstream of the ORF (IV:24617-35254). I-L has 95 bp. Off the GRS, the 2021 arcs and the rerun share one locus of 2.1-2.5 kb at V:7.26 Mb (the paper's 'single additional match on Otip_V'); the rerun adds eight 81-484 bp hits at 73-84% identity and one 115 bp hit at 97% (region_2021_non_grs_hits.tsv)."
+  cbm_repeat_in_2021_region:
+    placement: "One copy of the CBM-bearing repeat lies in the 2021 region: IV:26101-26404 (304 bp, copy3, containing the IV-L.3 CBM at IV:26257), 1,485 bp downstream of the 9690_t ORF end (IV:24616). The two V-L copies match it at 94.1% (303/303 bp) and 93.9% (226/227 bp). No other part of the region matches the repeat (blastn E <= 1e-5). Source: region_2021_cbm_repeat_hits.tsv."
+    per_end: "Of the 10 other ends matched by the region, only V-L's matches cover the repeat span (531 bp: the V-L.4 and V-L.2 copies), in both the 2021 arcs and the nxOscTipu1.1 rerun. The matches at the five ORF-bearing ends and at II-R, III-L, IV-R and X-L do not reach IV:26101-26404. Source: region_2021_end_presence.tsv columns arcs_2021_cbm_repeat_bp, nx11_cbm_repeat_bp."
+    reading: "In CEW1 the repeat is not part of the gene-plus-flank unit shared with the other ORF-bearing ends; it co-occurs with the 2021 region only at IV-L and V-L, the only CEW1 ends that carry it (3 copies). Its presence at all 12 ends comes from the isolate assemblies (part_b_df_fix_rebuild/cassettes_summary.tsv: 53 placed copies in 21 assemblies)."
+  paper_gene_length:
+    text: "9690_t on Otip_IV left end (Otip_V L) (3985 amino acids)"
+    caption: "open reading frame of 3895 amino acids, Fig. 1A legend"
+    computed: "3895 aa (2021 GFF translation; probe.tsv)"
+  locus_identity:
+    - "repo 11506_t (IV:10638-24616, -, 3908 aa, OG0000081 member GMR_IV.IVG3.1) = 2021 9690_t (IV:10638-24616, -, 3895 aa); blastp 98.9% over 3920 aa"
+    - "repo 12184_t (X:11273691-11277806, +, 867 aa) = OG0000007 member GMR_X.XG3089.1 (100%); not the 2021 12184_t locus"
+    - "2021 12184_t (X:4606224-4607681, +, 370 aa) = repo 4877_t (100%)"
+    - "2021 11506_t (X:1730742-1731947, -, 290 aa) = repo 1497_t (100%)"
+  og_membership_2021_9690: "OG0000081 GMR_IV.IVG3.1 (98.9%); also GMR_III.IIIG2889.1 (97.7% over 429 aa, partial)"
+
+end_unit_A:
+  status: "dropped"
+  reason: "No defining sequence for end unit A found in the repo after three attempts (tracker #98 body/comments; results/UNFROZEN; non-.agent tree). The earlier GenBank coordinate proxy (V:21086-21388, from cassette_a_hits.tsv) is removed."
+
+caveats:
+  - "End presence now uses nxOscTipu1.1 windows. The earlier GCA_013425905.1 (GenBank) end calls are superseded and not reported here."
+  - "Paper text gives 11 of 12 ends for the whole 2021 IV-L region; the 9690_t ORF alone is at 6 of 12. Reconciled by region_2021_end_presence.tsv."
+  - "Paper text gives 3985 aa for 9690_t; caption and computed translation give 3895 aa."
+  - "Domain labels come from CEW1 11506_t (InterProScan), mapped by blastp offset 0; positions may be off by up to 13 aa at the C-terminal end."
+  - "Repo gene IDs and 2021 gene IDs use different numbering; compare by coordinates."
+  - "The 50 kb window adds no hits; the GRS-only and GRS+50 kb calls are identical."

@@ -1,0 +1,37 @@
+analysis: cbmdiscovery_panel (recovery of the 25 CEW1 break sites by cbmdiscovery across 43 Illumina samples)
+issue: "pgonzale60/PDE_origin#98 (tracker item: analysis 1)"
+scripts:
+  - {path: scripts/popgen/cbm_panel_map_windows.sh, role: "Farm22: collect the cbmdiscovery PDE_BREAK_SITE windows and LOW_COHERENCE_JUNCTION anchors of all samples; place them on nxOscTipu1.2 (strict and relaxed minimap2 2.28, --secondary=yes); own-frame placement for assembled isolates; per-sample run statistics"}
+  - {path: scripts/popgen/cbm_panel_ownframe.py, role: "Farm22: window -> isolate's own assembly -> region of +-2 kb lifted to CEW1 through the CIGAR"}
+  - {path: scripts/popgen/cbm_panel_fastq_depth.lsf.sh, role: "Farm22 LSF array: reads and bases of the FASTQ each sample used (genome depth)"}
+  - {path: scripts/popgen/cbm_panel_site_recovery.py, role: "tiers, site and family assignment, recovery tables, depth/divergence correlation, sensitivity"}
+command: "cbm_panel_site_recovery.py inputs ../site_ids/site_ids.tsv ."
+inputs:
+  cbmdiscovery_run: "$SCRATCH/Oscheius_tipulae/cbmdiscovery_stage1 (samplesheet.csv, 43 samples, --min_germ_reads 1 --min_telo_reads 1; 216 tasks, 0 failed; runs 2026-11-28/29 from the $WF clone at 3b6347a)"
+  pipeline: {repo: pgonzale60/cbmdiscovery, commit: 3b6347a, release: v1.0.0, doi: 10.5281/zenodo.24704959, note: "v1.0.0 (a8dcb19) differs from 3b6347a only in names, docs and metadata; pipeline logic identical"}
+  reference: "$SCRATCH/Oscheius_tipulae/popgen_6a/ref/nxOscTipu1.2.primary.fa"
+  assemblies: "cbm_hunt/inputs/genomes21.tsv (own-frame; 19 assembled isolates have Illumina in the panel; CEW1 is the reference, CEZ-138 has no panel sample)"
+  site_ids: "../site_ids/site_ids.tsv (#371)"
+  inputs/: "copies of site_map/{query.fa,query_vs_1.2.strict.paf,query_vs_1.2.relaxed.paf,ownframe.tsv,sample_stats.tsv} and depth.tsv (one line per sample from depth/<sample>.tsv)"
+placement:
+  query_length: "windows are ~200 bp (median); the '300bp' in the cbmdiscovery file name is the maximum"
+  strict: ">= 100 bp at >= 90% identity"
+  relaxed: ">= 80 bp at >= 75% identity"
+  top_set: "alignments with matching bases >= 0.8 x best and identity >= best - 0.02; one = unique, several = multi_copy, none = unplaced"
+  site_slack_bp: 150
+  minimap2: "-x sr --secondary=yes (the sr preset sets --secondary=no, which hides multi-copy windows)"
+  canonical_denominator: "11 (V-L.1 shares a 374 bp block with V-L.3 and cannot be recovered by unique placement)"
+outputs:
+  - queries.tsv: "one row per window/anchor: class, c_telo, c_germ, coherence, strict, relaxed and own-frame placement and site"
+  - isolate_recovery.tsv: "per sample: depth_x, canonical recovered of 11 under strict / relaxed / relaxed+low-coherence / own-frame, missing sites, median window divergence"
+  - site_recovery.tsv: "per site: samples recovering it under each tier, and family-level (any top alignment in the family)"
+  - sensitivity.tsv: "median canonical recovery against identity floor, slack and uniqueness ratio (strict placement)"
+  - summary.json
+notes:
+  - "relaxed_lowcoh: relaxed placement of PDE windows plus LOW_COHERENCE_JUNCTION anchors (candidate tier). Placement on a known site gives the identity; the tier is reported separately from strict recovery."
+  - "Depth = FASTQ bases / 61.0 Mb (nominal). Cross-check on the registered CEW1 Illumina BAM (#365): 92.5 M of 99.0 M reads mapped (93%), i.e. ~229x against 245x nominal. #365 registers alignments for CEW1 only, so per-sample depth for the panel comes from the FASTQ."
+  - "Own-frame placement shows same junction sequence at the same position. Of 219 (assembled isolate, canonical site) pairs: both frames agree 105; CEW1 frame only, own frame lifts the same windows elsewhere 25; own frame unavailable (multi-copy or no lift) 13; neither 76; own frame only 1. The 25 conflicts are candidate relocations or shifted breaks; they are not examined here."
+  - "lifted_edge: no alignment overlaps the window, so the alignment edge nearest the window (within 300 bp) is used as the break position; positions can be several kb off when that alignment is a paralogous piece."
+  - "Multi-copy windows are not assigned to a site; family_level_any_top counts samples with any top alignment in the family."
+  - "Choices of this analysis: 90% / 75% identity floors, 100 / 80 bp minimum, +-150 bp slack, 0.8 uniqueness ratio, 11-site denominator. sensitivity.tsv shows the headline is insensitive to slack and ratio and drops by one site at a 95% floor."
+  - "DF5062 appears twice (SRR21641108, SRR24686397) at 117x and 137x with 2 and 9 canonical sites recovered: library, not depth, differs."

@@ -1,0 +1,77 @@
+analysis: lineage_pi_dstat
+issue: 318
+tracker: 98
+reference: nxOscTipu1.1 (CEW1), primary assembly
+verdict:
+  P2e: not achievable with CEW1-only mapping. End-window D is undefined (no ABBA/BABA sites). Centre and arm D are not different from 0.
+  P2f: panel-wide pi flags only X-L (one 50 kb window). Panel pi cannot see carrier-specific blocks, so there is no tract-length result.
+inputs:
+  reference_fai: /lustre/scratch122/tol/teams/blaxter/users/pg17/tol_nematodes/Oscheius_tipulae/assembly/curated/nxOscTipu1.1/nxOscTipu1.1.primary.fa.gz.fai
+  isolate_samplesheet: registry/samplesheets/otipulae_popgen_panel.csv
+  isolate_lineage_table: results/UNFROZEN/popgen/lineage_pi_dstat/isolate_lineage.tsv (md5 33af4b37a8064debcebb605c5a9169a5)
+  reads_root: /lustre/scratch122/tol/teams/blaxter/users/pg17/tol_nematodes/genomic_data/<strain>/illumina (JU75 staged from ENA SRR24686391; md5 SRR24686391_1.fastq.gz=60fd412abb5e478af9fe554258d3064d, SRR24686391_2.fastq.gz=eed30135ee7b49c9b824b9ae54ff8117)
+  bams: /lustre/scratch122/tol/teams/blaxter/users/pg17/analyses/popgen_lineage_pi_dstat/run_20261126T005224Z/bam/ (43 BAMs)
+  break_coordinates: canonical CEW1 break sites (tracker #98)
+  sif_mapping: /lustre/scratch122/tol/teams/blaxter/users/pg17/singularity_cache/community.wave.seqera.io-library-hifiasm_abpoa_minimap2_samtools_python-7a9feac98901a9ac.img
+  sif_bcftools: /software/treeoflife/shpc/0.1.26/container_base/quay.io/biocontainers/bcftools/1.20--h8b25389_0/quay.io-biocontainers-bcftools-1.20--h8b25389_0-sha256:badc3a0c7af72a83e5761ab0e881aa84204694bdead003b47552cb283958f78d.sif
+run_dir: /lustre/scratch122/tol/teams/blaxter/users/pg17/analyses/popgen_lineage_pi_dstat/run_20261126T005224Z
+parameters:
+  mapping: minimap2 -ax sr to CEW1; samtools view -q 20 -F 0x904; sort; index (lineage_map_panel.sh)
+  calling: bcftools mpileup -q 20 -Q 20 -C 50 -a FORMAT/DP | bcftools call, per chromosome (I, II, III, IV, V, X), then concat (lineage_call_chr.sh, lineage_concat_chr.sh)
+  depth: samtools depth -r CHR -a -q 20 -Q 20 across all 43 BAMs; per-site minimum taken; callable if min depth >= 5 (lineage_depth_chr.sh)
+  ancestral_allele: fixed state in JU75 outgroup; sites where JU75 is not 0/0 or 1/1 skipped
+  windows: 50 kb pi windows; D block-jackknife with 1 Mb blocks
+  end_classes: end = windows distal to canonical break or within 50 kb; arm = within 1 Mb inward; centre = rest
+  p2f_rule: contiguous distal windows with panel pi > 3x median centre pi; relative age only
+  recombination_map: none found (only L1 Hi-C, germline-poor, excluded per H1)
+lsf_jobs:
+  map_panel: 225801-225873 (43 mapping jobs, all Successfully completed); stage JU75 ENA reads 225797
+  failed_or_killed: 225875 and 246021 (bcftools not on PATH); 241258 (bcftools pull, exit 255); 245925 (corrupt SIF, bad superblock); 246047 (call on corrupt SIF, exit 255); 246049, 225877, 252174 (stats, killed)
+  call_split_per_chrom: 309951 (I), 309954 (II), 309955 (III), 309957 (IV), 309961 (V), 309963 (X); VCF and tbi written; exit 1 at depth step (bug: samtools depth -f 0)
+  depth_per_chrom_rerun: 337457 (I), 337459 (II), 337461 (III), 337463 (IV), 337465 (V), 337466 (X); all DONE
+  concat: 337467 (DONE)
+  stats: 337468 (DONE)
+  fallback_joint_call: 252171 (killed after split validation)
+validation:
+  concat_contigs: 6 (I, II, III, IV, V, X)
+  samples: 43
+  records_concat: 2859110 = sum of per-chrom records
+  mindepth_rows: 60907845 = sum of contig lengths
+md5_outputs:
+  # Farm22 md5sum of $R/stats/<file> equals the local md5 for every file below
+  window_pi.tsv: 31f05a95999fe200eeb0ec6245ae48d6 (Farm22 = local)
+  window_dstat.tsv: 34e9a1d1183c663938c9e77478757ebf (Farm22 = local)
+  end_block_summary.tsv: d7c6ef30c4d4f05b735b19f82f367a48 (Farm22 = local)
+  block_jackknife.tsv: 0252460e3f7da0ade1396fdc1556154a (Farm22 = local; byte copy via base64)
+  block_jackknife.tsv_superseded_hand_typed: eddb1b0f1559348b7b9d0c0a10717653 (hand-typed, replaced; does not match Farm22)
+  run_summary.json: af9b7cf432094161e8b59e913b206271 (Farm22 = local)
+outputs:
+  window_pi.tsv: per 50 kb window pi (panel, NML, LL, SML), callable bp, class
+  window_dstat.tsv: per 50 kb window ABBA/BABA counts, D, class
+  end_block_summary.tsv: per end divergent-window summary (P2f)
+  block_jackknife.tsv: D block-jackknife SE per class (P2e); the f4 columns are invalid and not reported
+  run_summary.json: sample sets, P3, outgroup, jackknife values, site counts
+tests:
+  D:
+    P1 (lineage group label: former assembly-group carriers, not switch carriers): [CEZ-010, CEZ-061, CEZ-077, CEZ-119, CEZ-166, CEZ-253, CEZ-274]
+    P2 (lineage group label: former assembly-group carriers, not switch carriers): [CEZ-047, CEZ-083, CEZ-107, CEZ-144, CEZ-156, CEZ-224, CEZ-263]
+    P3: LL (14 isolates)
+    O: JU75
+    X: [DF5103, DF5110]
+  f4_ratio:
+    status: INVALID, not reported. Centre f4-ratio > 1 indicates topology misspecification (review).
+    X_choice: "[INFERENCE] X = DF5103+DF5110 chosen by me; rationale: non-Chornobyl NML reference sister to P1"
+results_summary:
+  sites_in_vcf: 2630952 (run_summary.json, sites_in_vcf)
+  sites_used_for_D: 10253 (run_summary.json, sites_used_for_D)
+  centre_D: -0.069514 (SE 0.106638, n_blocks 51) (block_jackknife.tsv, row centre, cols D, D_se)
+  arm_D: -0.056944 (SE 0.167699, n_blocks 19) (block_jackknife.tsv, row arm, cols D, D_se)
+  end_D: NaN (n_blocks 6); no end-class window in window_dstat.tsv has ABBA+BABA > 0 (block_jackknife.tsv, row end)
+  centre_pi_median_panel: 9.9e-05 (run_summary.json, centre_pi_median_panel)
+  pi_threshold_3x_median: 2.97e-04 (run_summary.json, pi_threshold_3x_median)
+  p2f_divergent_blocks: one block, X-L, 1 window, divergent_block_bp_lower_bound 50000 (end_block_summary.tsv, row X-L, cols divergent_windows_from_break, divergent_block_bp_lower_bound)
+caveats:
+  - end-class D undefined: zero informative sites in end windows (JU75 aligns poorly at ends; CEW1-only mapping underestimates divergence)
+  - no recombination map; P2f is relative age only
+  - JU993 excluded (Byeon >=40% contamination); CEZ-138 removed (no Illumina reads)
+  - md5 values are of the local copies in results/UNFROZEN/popgen/lineage_pi_dstat/ and equal Farm22 md5sum

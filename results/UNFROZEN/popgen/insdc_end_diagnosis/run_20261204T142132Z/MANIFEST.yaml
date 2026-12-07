@@ -1,0 +1,65 @@
+analysis: insdc_end_diagnosis (deposited PRJNA974388 assemblies, correctly paired)
+run_id: run_20261204T142132Z
+issue: "#98"
+supersedes: run_20261119T034205Z   # DF rows mis-paired; JU75 assembly included; GCA_037178855.1 missing
+description: >
+  Chromosome-end diagnosis of the 20 deposited O. tipulae isolate assemblies (15 CEZ + 5 DF) as deposited,
+  each paired with its own isolate's ONT (and Illumina where available) reads; CEW1 (nxOscTipu1.primary) positive control.
+inputs:
+  manifest: input_manifest.tsv   # output of diagnose_insdc_ends.py list-targets on $WF/PDE_origin registry (commit 6de135d)
+  registry: registry/taxa/Oscheius_tipulae.json (as deployed in $WF/PDE_origin @ 6de135d)
+  dev_commit_on_farm22: 6de135d
+  scripts_unmodified: [scripts/popgen/run_insdc_end_diagnosis.sh, scripts/popgen/diagnose_insdc_ends.py, scripts/popgen/summarize_insdc_diagnosis.py]
+  pairing:   # isolate: assembly | ONT run | Illumina run
+    DF5062: {assembly: GCA_037178855.1, ont: SRR24686420, illumina: SRR24686397}
+    DF5103: {assembly: GCA_037178875.1, ont: SRR24686419, illumina: SRR24686396}
+    DF5110: {assembly: GCA_037178805.1, ont: SRR24686418, illumina: SRR24686395}
+    DF5111: {assembly: GCA_037178765.1, ont: SRR24686417, illumina: SRR24686394}
+    DF5123: {assembly: GCA_037178795.1, ont: SRR24686416, illumina: SRR24686392}
+    CEZ: "15 isolates unchanged; see input_manifest.tsv (CEZ-138 ONT only, SRR24686388)"
+    CEW1: {assembly: nxOscTipu1.primary (GCA_013425905.1), ont: pre-existing BAM, illumina: SRR21641100}
+  excluded: "JU75 = GCA_037178755.1 (Oscheius sp. 3, staged at assembly/insdc/_excluded_JU75); not run, not in totals"
+  note_CEZ138: >
+    The worktree registry (dev 66f5633) lists CEZ-138 Illumina SRR24686406 (staged 2 Dec), but the deployed
+    clone used for the run (6de135d) does not, so CEZ-138 is ONT-only exactly as in the old run (keeps CEZ rows comparable).
+commands:
+  submit: >
+    cd $SCRATCH/Oscheius_tipulae/popgen_insdc_end_diagnosis/run_20261204T142132Z/logs &&
+    RUN_ID=run_20261204T142132Z bsub -J 'otip_insdc_diag_rep[1-21]%12' < $WF/PDE_origin/scripts/popgen/run_insdc_end_diagnosis.sh
+  collect: tar of $TOL/Oscheius_tipulae/analysis/popgen_insdc_end_diagnosis/run_20261204T142132Z/per_assembly -> raw/
+  summarize: python3 scripts/popgen/summarize_insdc_diagnosis.py --raw-dir <run>/raw --out-dir <run>
+  totals: derived from cohort_end_diagnosis.tsv (CEW1 excluded) into deposited_totals.tsv, per_isolate_table.tsv, old_vs_new_changed_rows.tsv
+lsf:
+  array_job_id: 721695   # otip_insdc_diag_rep[1-21]%12, 21/21 DONE, "Successfully completed" x21, 0 "Exited"
+  queue: >
+    Submitted to normal; switched to yesterday by orchestrator (bswitch) because normal was congested, then switched
+    back to normal; ran on normal.
+farm22_outputs: /lustre/scratch122/tol/teams/blaxter/users/pg17/tol_nematodes/Oscheius_tipulae/analysis/popgen_insdc_end_diagnosis/run_20261204T142132Z/{per_assembly,bam,paf}
+outputs:
+  - deposited_totals.tsv
+  - per_isolate_table.tsv
+  - old_vs_new_changed_rows.tsv
+  - cohort_end_diagnosis.tsv
+  - isolate_summary.tsv
+  - class_by_end_matrix.tsv
+  - telomere_tracts_summary.tsv
+  - detached_grs_candidates.tsv
+  - insdc_end_diagnosis_matrix.png
+  - prototype_end_profiles_*.png
+  - raw/   # per-assembly outputs + provenance sidecars
+results_summary:
+  assemblies: 20
+  ends: 240
+  any_GRS: 54            # GRS_COMPLETE 10 + GRS_PARTIAL 44
+  stop_at_somatic_break: 104   # SOMATIC_TELO_IN_ASM 90 (telomere-capped) + SOMATIC_BREAK_NO_TELO 14
+  internal_telo_artifact: 73   # PALINDROMIC_FOLDBACK 45, LARGE_INTERNAL_TELO 16, BREAK_OR_PILEUP_INTERNAL_TELO 12
+  truncated_before_break: 9
+  other: 0
+  CEW1_control: 12/12 GRS_COMPLETE_IN_ASM
+notes:
+  - >
+    Old-vs-new: all 60 DF rows differ in assembly_id (old run paired DF5062->GCA_037178875.1, DF5103->..805.1,
+    DF5110->..765.1, DF5111->..795.1, DF5123->..755.1 [JU75]); 50 of 60 DF rows also changed class (DF5062 11, DF5103 9,
+    DF5110 11, DF5111 9, DF5123 10). All 15 CEZ rows (180 ends) and CEW1 (12) are identical in diagnosis_class.
+    Old run totals over its 20 isolate assemblies (incl. JU75): SOMATIC_TELO 86, INTERNAL_TELO 67, GRS_PARTIAL 44,
+    TRUNCATED 17, GRS_COMPLETE 14, SOMATIC_BREAK_NO_TELO 12.

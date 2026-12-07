@@ -1,0 +1,2 @@
+read	contig	aligned_start	aligned_end	mapq	telomeric_left_clip	telomeric_right_clip
+SRR24686393.21816	ENA|JASJZN010000005|JASJZN010000005.1	7240	17427	60	False	False

@@ -1,0 +1,23 @@
+analysis: min_substitutions (#98 analysis 3; minimum base substitutions from CEW1 sequence to a cut-strength CBM, nxOscTipu1.2)
+issue: "pgonzale60/PDE_origin#98"
+scripts:
+  - {path: scripts/popgen/cbm_min_substitutions.py, role: "Farm22: genome-wide 33-mer scan, both strands, exact minimum substitutions per window to three thresholds; site rescoring; optional allele table"}
+  - {path: scripts/popgen/cbm_min_substitutions.lsf.sh, role: "Farm22 LSF wrapper (job 940568, 2026-12-01)"}
+inputs:
+  motif: {path: configs/motifs/nxOscTipu1.2.cbm_hit_r25.meme, sha256: 64241287ab720417b0e7654cbb8cb612120b0d4a02b6fc84046fc43d57fb1dee, note: "matrix and background of $SCRATCH/Oscheius_tipulae/popgen_6a/motif/hit_meme_1.2/out/best_motif.meme (sha256 964256de...6799), the PWM behind rank25_retrained.txt"}
+  genome: {path: "$SCRATCH/Oscheius_tipulae/popgen_6a/ref/nxOscTipu1.2.primary.fa", sha256: 7bbc821bde65e346c533361382d3a2c56b316f23beb7e6a363bf37758c1a2f09}
+  sites: {path: results/UNFROZEN/popgen/break_motif_origin/site_ids/site_ids.tsv, sha256: ef33168662172284f66f78957fe7405a2e86afff5643c6cc788d5b82c18ac0b5}
+  iv_2018770_regions: {path: inputs/iv_2018770_regions.tsv, sha256: 6f68619fcc0a4521bc5bcd7d2f0565db28b082d74c8f30e1069e55b62df8cd3a, note: "the IV:2,018,770 family in ../cbm_hunt/locus_x_isolate.tsv (21 genomes), +-50 bp, genome paths from ../cbm_hunt/inputs/genomes21.tsv (CEW1 row is nxOscTipu1.1)"}
+  iv_2018770_alleles: {path: inputs/iv_2018770_alleles.tsv, sha256: bb1423f032c4ef44aa4506419e5d22c63a84346f7b38c32f4996261c55c89219, note: "samtools 1.20 faidx of each region (/software/sciops/pkgg/samtools/1.20/bin/samtools faidx FASTA CONTIG:START-END)"}
+outputs:
+  site_scores.tsv: "25 sites rescored by this scorer next to the FIMO score of site_ids.tsv (FIMO integer scaling: differences up to ~0.2)"
+  thresholds.tsv: "weakest_site, weakest_canonical, median_canonical, from site_scores.tsv"
+  kmin_distribution.tsv: "window starts by class (retained / grs / site), telo flag, threshold and minimum k (99 = unreachable); strand-minimum per start"
+  nearest_loci.tsv: "non-site windows with k <= 3 for any threshold, merged within 50 bp"
+  top_scores.tsv: "best raw-score non-site loci (score > 8); rank 1 reproduces the best non-curated locus of rank25_retrained.txt"
+  score_histogram.tsv: "window starts per 1-bit bin of the best-strand score (floor), by class (retained / grs / site); added by LSF job 965642 (2026-12-05), whose other outputs are byte-identical to job 940568"
+  single_mutations.tsv: "distinct point mutations creating a window >= threshold outside the 25 sites (header only = none)"
+  extra_sequences.tsv: "IV:2,018,770 alleles of 21 genomes at their best offset and strand"
+notes:
+  - "Score is a proxy for cutting; k is exact for this PWM only. The 12-site PWM penalises unseen bases heavily, and the 1.1 foci model ranks loci differently (IV:2,018,770 scored 23.27 in DF5062/DF5110 on 1.1 and scores near 0 here)."
+  - "Substitutions only; indels and register shifts are not counted. CEW1 genome only, plus the allele table."

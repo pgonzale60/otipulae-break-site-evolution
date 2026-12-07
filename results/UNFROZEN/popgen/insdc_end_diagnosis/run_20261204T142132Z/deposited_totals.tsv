@@ -1,0 +1,22 @@
+metric	count
+n_assemblies	20
+n_ends	240
+class:GRS_COMPLETE_IN_ASM	10
+class:GRS_PARTIAL_IN_ASM	44
+class:SOMATIC_TELO_IN_ASM	90
+class:SOMATIC_BREAK_NO_TELO	14
+class:TRUNCATED_BEFORE_BREAK	9
+class:INTERNAL_TELO_ARTIFACT	73
+class:RDNA_OR_REPEAT_COMPLEX	0
+class:UNASSIGNED_OR_BROKEN	0
+any_GRS	54
+stop_at_somatic_break	104
+  of_which_telomere_capped	90
+  of_which_no_telo	14
+internal_telo_artifact	73
+  subtype:BREAK_OR_PILEUP_INTERNAL_TELO	12
+  subtype:LARGE_INTERNAL_TELO	16
+  subtype:PALINDROMIC_FOLDBACK	45
+truncated_before_break	9
+other(rDNA/unassigned)	0
+CEW1_control:GRS_COMPLETE_IN_ASM	12

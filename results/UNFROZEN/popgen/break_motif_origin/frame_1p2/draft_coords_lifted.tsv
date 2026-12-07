@@ -1,0 +1,10 @@
+label	contig	pos_1p1	pos_1p2	edits_within_200bp
+IV-L.2 junction bin (draft §3)	IV	33039	33044	0
+IV-L.3 (Dockendorff 2022; draft §3/§4)	IV	26257	26259	0
+JU1094 IV-L assembled junction	IV	26261	26263	0
+CEZ-138 V-L derived junction bin	V	26100	26100	0
+V-L.4 (Dockendorff 2022)	V	21239	21239	0
+V-L.2 (Dockendorff 2022)	V	26130	26130	0
+retained-core control IV:2,018,770	IV	2018770	2018825	0
+best retained match (1.1 benchmark)	I	8315113	8315240	0
+V-L canonical healed junction	V	30664	30665	3

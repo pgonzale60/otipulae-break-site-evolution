@@ -1,0 +1,85 @@
+analysis: analysis9d per-copy turnover of TEs and CBM sites vs CEW1, nxOscTipu1.2 frame (#98)
+issue: "pgonzale60/PDE_origin#98"
+scripts:
+  - {path: scripts/popgen/cbm_te_per_copy_turnover.py, role: 'paf (Farm22) and analyse (local) subcommands; imports Lifter from cbm_frame_1p2.py'}
+  - {path: scripts/popgen/cbm_te_per_copy_turnover.lsf.sh, role: 'minimap2 array, Farm22 job 549764 (queue yesterday, 1 thread, array limit 7)'}
+farm22_work_dir: "$SCRATCH/Oscheius_tipulae/te_per_copy_9d"
+farm22_job_id: 549764   # 548294 (normal queue, 8 threads) was killed while pending and resubmitted as 549764
+alignment_step: >
+  minimap2 2.28 (shpc container quay.io/biocontainers/minimap2/2.28--he4a0461_1) -x asm20 -c --eqx --secondary=no, each of the 20
+  isolate assemblies against nxOscTipu1.2; kept primary, MAPQ >= 20, aligned_len >= 5 kb (aln/<isolate>.aln.tsv, aln/<isolate>.gaps.tsv on Farm22).
+  Tabulation (analyse) ran locally on copies of those files (not committed); sha256 of each below.
+inputs:
+  edits: {path: "results/UNFROZEN/popgen/break_motif_origin/frame_1p2/inputs/edits_nxOscTipu1.1_to_1.2.tsv", sha256: c98af2161e45f1575a601b6c598246557cd6bfa4a20c1aa8b91664f54891623a}
+  fai: {path: "$SCRATCH/Oscheius_tipulae/popgen_6a/ref/nxOscTipu1.2.primary.fa.fai (copy: inputs/nxOscTipu1.2.primary.fa.fai)", sha256: ff6ee75b06d6035ca420730c1b4b54aa1a671ce3affa69e3b4b6edf1ed04b51a}
+  genomes: {path: "results/UNFROZEN/popgen/break_motif_origin/cbm_hunt/inputs/genomes21.tsv", sha256: ecf817ddab0b4c0f65a3f2ff0b57bd6aa82f0fe02c4afb9a9ff256b956c50123}
+  earlgrey: {path: "$TOL/Oscheius_tipulae/analysis/popgen_break_motif_origin/grs_character/te/inputs/earlgrey.filteredRepeats.gff3", sha256: 2085e3064e5a97b89ab8e45ec0f1e0b69598050ac583b9796f5b7f38042a2510}
+  te_loci: {path: "results/UNFROZEN/popgen/te_polymorphism_control/polymorphic_te_loci.tsv", sha256: 0af8d7c55976aa6ae4db41abf52e4cc06c6e12a1c7188e1dfab4b4fa79e495c6}
+  site_ids: {path: "results/UNFROZEN/popgen/break_motif_origin/site_ids/site_ids.tsv", sha256: ef33168662172284f66f78957fe7405a2e86afff5643c6cc788d5b82c18ac0b5}
+  site_x_isolate: {path: "results/UNFROZEN/popgen/break_motif_origin/cbm_isolate_sites/site_x_isolate.tsv", sha256: 860b7f3c1892a34122607e774035772082730236b26780c0a56cfeeb4453bef8}
+  site_events: {path: "results/UNFROZEN/popgen/break_motif_origin/cbm_isolate_sites/site_events.tsv", sha256: 691be552d9af2a5e5d8bcedb40df0b48877c4bcf0075e7685b070b8e5351e410}
+  grs: {path: "results/UNFROZEN/popgen/break_motif_origin/frame_1p2/grs_intervals_1p2.bed", sha256: faf8ba9a8455d63ad9e5c129f08593f590211b7601a1ada9a2ffae980fc2bd7c}
+  tree: {path: "results/UNFROZEN/popgen/break_motif_origin/site_history/analysis9/core.nwk", sha256: 770a87d12cb194b31c189f770330f1b3a588ac020381b1574df1452c68477ae5}
+  genome_1p2: {path: "$SCRATCH/Oscheius_tipulae/popgen_6a/ref/nxOscTipu1.2.primary.fa", sha256: 7bbc821bde65e346c533361382d3a2c56b316f23beb7e6a363bf37758c1a2f09}
+alignment_files_sha256:
+  CEZ-010.aln.tsv: e63b78eb260f5cfb64c8c8000853f40ed545882cc64d78f59832a9394d713b0f
+  CEZ-010.gaps.tsv: 75e4372f864ba002ef457ff88bd4a455deddf7a863d52ad1e813f0fe4519b1d0
+  CEZ-047.aln.tsv: dd11413911e1193203c9036214e91668e33db02a1c25a6c8f57ef2c14e0d34dd
+  CEZ-047.gaps.tsv: 8cf4cb809f3eec218f85a4b99f299d681d69fcd25b89d833cf01f25687a7c8fa
+  CEZ-061.aln.tsv: 97eea397f647bffadab197a4c873e747da326b3b9a5fe96010d706bd19baa032
+  CEZ-061.gaps.tsv: 125c1ca3458a59c6af6588989593a253ee6cdf46515106b5c08ab088065d6d23
+  CEZ-077.aln.tsv: 2b51364a84afe2507f5d4f742a0fb9045ec68a5faf5e4906a697cf95b93d7611
+  CEZ-077.gaps.tsv: 4c372bc9fb0d537f368ce0ce857a6d68900f6d46d828d30d94d3a13be6c284c4
+  CEZ-083.aln.tsv: ed7a9a61bdfcab3525e9d2a51dca36c879ed62f6ca49070c3e7dbbc627010234
+  CEZ-083.gaps.tsv: 0bd3c6c517993583475fcc2f389bb8792a244734aff5661a87a452c8b8949ae7
+  CEZ-107.aln.tsv: 2b7a72bb90cf942773ef824b3b90c1965263b0ae98ff4e9537c990a8be5a7d34
+  CEZ-107.gaps.tsv: 1c77146b0a2210efd8f3a32d1c59ac526c94b7dd728f067a8f01ce3c24f8c2de
+  CEZ-119.aln.tsv: 758d06af40e74520c276a7f14e7c748bcf0be1cde62a9b77b54628d91af832e5
+  CEZ-119.gaps.tsv: 91a44a95462524e7d4cdad2de85d83cffd636fdddd7ec4056ed9ccab78252ba3
+  CEZ-138.aln.tsv: 96e9d9df86bc5299a217bd8992e904ee928610f18dae302cecd6ddd4e1dfa780
+  CEZ-138.gaps.tsv: abddfbf468ad2784c8bdc824e0ac72a07d043bf2d2f32a4d4dbb725b3c8f13ef
+  CEZ-144.aln.tsv: e42594464d4d9fcef3bcaf6c9e52bd4d03f17efd27fd451bf0d6f4b81cec684f
+  CEZ-144.gaps.tsv: 3e580b71a389b6891c03b4ec0707fddba3bf080c1c6fce2f7ada6d3af2a811be
+  CEZ-156.aln.tsv: bd682cc932338a514515958804b812054cc3912ee52268cc7a2970ffeb961d27
+  CEZ-156.gaps.tsv: 8cc4f8045cac7881ebc5f93f91e73910961a4bd898ed57d89dccf8fa24f65971
+  CEZ-166.aln.tsv: 0550b72d4e6dc23b50674a46b3ec1ee2093065fe8099d5595acaa773c35a6026
+  CEZ-166.gaps.tsv: 38f97f725620869bd8ee53bf6a7c195cf24b03042e9eabf314a4407135660f52
+  CEZ-224.aln.tsv: e096f5b5b814919c8f242d3989137952a48c5fa55a40385c352f8a29b9caeab5
+  CEZ-224.gaps.tsv: cbcbee8314e8542fd13ac4677fc6a4b9e97446dcd7ce41bedf76c8112ba79917
+  CEZ-253.aln.tsv: 320caded86dd45534551f92c92d6c4b08881916d991df8bb133e2dd0047721bf
+  CEZ-253.gaps.tsv: c863535b6c545edad6b0df1a36f172ea1233bf9219101c0f25c6fdd38a333526
+  CEZ-263.aln.tsv: 367ec3bfda5441010a512b0a5b75949f10ec116369d5af0acc2e3a6a8815fc49
+  CEZ-263.gaps.tsv: a790058bda69934e518e461a9f39e5b656f72bbb65432f07e0bef401bcf4d364
+  CEZ-274.aln.tsv: 1e6cc7dfb9d9189c8855e2971608d72f98b9ffb33b5415178db168e8ccdd2335
+  CEZ-274.gaps.tsv: 1d936f29b2d28ef512e92afb2e6d12aac82ec81a4411ce48caba7ac75098b2f1
+  DF5062.aln.tsv: 298124736a36e2779adbdcc1033a69de6f8b3db011957b0cda82ac34a74253ae
+  DF5062.gaps.tsv: 873fa4a381f4f2982a32ae4d220649a45e917dfb0d72bcd85aa25b2d1c32b16d
+  DF5103.aln.tsv: 32f3d47b9fc2ac8138cf955b8226bc15281984c90a222241da9a77f4d8654910
+  DF5103.gaps.tsv: 3ce1d707a0c463dc53c303b8be154fb84f2e178817ac019d6c700dad3158fd83
+  DF5110.aln.tsv: 763c38c8f91956eb3717cc278d75ad6699b6cbe6383d28bc2016889ae9561934
+  DF5110.gaps.tsv: 88abd2e5e54ae72eba759d9f412161a42148649571fc304647fd3d7328842f8b
+  DF5111.aln.tsv: 26966457e162b6264b8ea822b84b75de9b015f63b323b634fbc5a337907f2ea3
+  DF5111.gaps.tsv: fbeef048b1a655940c1f28e2b63f343dee895a26b4f5a8d917a053a0bcc2ef43
+  DF5123.aln.tsv: fb00d0077ffe89cc0daa1d37cf75ae3910885d5589cdad3a417da33c3a3eee47
+  DF5123.gaps.tsv: 214f12e6ffb4c8989ef8c5da1908b3f821bef0a72cb3bac61a526f54adf08e9d
+parameters:
+  callability: 'one kept 1.2 alignment covers locus +- 1000 bp, or called deletion (TE DEL call; CBM deleted cell with both 1000 bp flanks anchored on one isolate contig)'
+  te_copy_size: '200-20000 bp (1.1 length)'
+  te_absent: 'same-family DEL locus (TE control) overlapping >= 50% of the copy'
+  merge_sensitivity: 'same contig + family fragments <= 200 bp apart (TEGROUP values are unique per row in the filtered GFF3, so TEGROUP merging changes nothing)'
+  near_end: 'GRS + <= 200 kb inward of the GRS boundary (compartment labels of te_polymorphism_control), recomputed on 1.2 from grs_intervals_1p2.bed'
+  bootstrap: 'B=2000, seed 9; isolates and copies/sites resampled with replacement; percentile CI'
+  ci: 'exact Poisson (Garwood) per rate; rate ratio by exact conditional binomial (Clopper-Pearson)'
+  python: 'tabulation run locally with .venv python (numpy, scipy 1.18.1); script is Python 3.8 compatible'
+results_summary:
+  te_copies_200bp_20kb: 7278   # {'GRS': 100, 'subtelo_200kb': 398, 'arm_1Mb': 1637, 'centre': 5143}; tip200 435
+  te_units_merged_gap200: 7316
+  primary_minimal_per_pair: 'TE 325+650 diff over 7074 callable pairs (498 copies); CBM 2+1.00 over 46 pairs (25 sites); ratio 0.473 (exact 95% CI 0.0974-1.39; bootstrap 0-1.67)'
+  primary_maximal_per_pair: 'TE 325+650 diff over 7074 callable pairs (498 copies); CBM 2+1.00 over 46 pairs (25 sites); ratio 0.473 (exact 95% CI 0.0974-1.39; bootstrap 0-1.67)'
+  primary_minimal_per_pair_x_dist: 'TE 325+650 diff over 7074 callable pairs (498 copies); CBM 2+1.00 over 46 pairs (25 sites); ratio 0.52 (exact 95% CI 0.107-1.52; bootstrap 0-2.01)'
+outputs:
+  - summary_results.tsv   # every scenario: counts, rates with Poisson CIs, CBM/TE ratio with exact and bootstrap CIs
+  - callability_pairs.tsv.gz   # per isolate x copy (TE) / site (CBM) callability, basis, absent
+  - te_copies.tsv, cbm_sites_turnover.tsv, te_loss_by_stratum.tsv, isolate_summary.tsv, cbm_gains.tsv
+  - te_loci_1p2.tsv, compartment_label_concordance.tsv, structural_edit_flags.tsv, locus_level_counts.tsv
+  - REPORT.md

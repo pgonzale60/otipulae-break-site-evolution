@@ -1,0 +1,27 @@
+hits 2634; merged loci 1436
+chrIII-R_ref canonical   III:  9596455 | rank     1 score  50.17 offset +0 +
+chrI-L_ref   canonical   I:    27188 | rank     2 score  49.55 offset +0 -
+chrV-R_ref   canonical   V: 10783696 | rank     3 score  48.28 offset +0 +
+common_01    other_GRS   V:    25767 | rank     4 score  46.88 offset +2 -
+chrV-L_ref   canonical   V:    30670 | rank     5 score  46.88 offset +0 -
+chrI-R_ref   canonical   I:  8861021 | rank     6 score  46.75 offset -2 +
+chrI-L-a1    alternative I:    20976 | rank     7 score  42.32 offset +0 -
+chrX-L_ref   canonical   X:    51848 | rank     8 score  42.32 offset +0 -
+chrIV-L-a1   alternative IV:    33041 | rank     9 score  38.23 offset +0 +
+chrII-L_ref  canonical   II:    25183 | rank    10 score  37.67 offset +2 -
+chrII-R-a1   alternative II:  9006315 | rank    11 score  36.06 offset +2 -
+chrIV-R_ref  canonical   IV: 11180053 | rank    12 score  35.97 offset -2 +
+chrIV-L-a2   alternative IV:    26256 | rank    13 score  35.85 offset +0 +
+chrV-L-a2    alternative V:    21236 | rank    14 score  35.85 offset +0 +
+chrV-L-a1    alternative V:    26127 | rank    15 score  35.85 offset +0 +
+chrIII-L_ref canonical   III:    16304 | rank    16 score  35.62 offset +0 -
+chrX-R_ref   canonical   X: 11175781 | rank    17 score  34.56 offset +0 +
+chrI-L-a2    alternative I:    15131 | rank    18 score  31.14 offset -2 +
+chrIV-L_ref  canonical   IV:    39790 | rank    19 score  31.12 offset +0 -
+chrII-R_ref  canonical   II:  8999880 | rank    20 score  29.35 offset +0 +
+chrIII-R-a1  alternative III:  9618094 | rank    21 score  28.00 offset +2 -
+chrV-R-a1    alternative V: 10790669 | rank    22 score  28.00 offset +2 -
+chrX-L-a2    alternative X:    25122 | rank    23 score  28.00 offset -2 +
+chrX-L-a1    alternative X:    46700 | rank    24 score  28.00 offset -2 +
+chrX-R-a1    alternative X: 11282658 | rank    25 score  28.00 offset +2 -
+best non-curated loci: [(26, 'I', 8315236, 12.8), (27, 'V', 3610673, 12.6), (28, 'IV', 8542348, 10.5), (29, 'I', 4952197, 9.9), (30, 'I', 8202276, 8.4), (31, 'II', 8336572, 8.2)]

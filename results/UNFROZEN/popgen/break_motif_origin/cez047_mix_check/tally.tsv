@@ -1,0 +1,13 @@
+set	sample	platform	sites_selected	sites_ge5_reads	ref_reads	donor_allele_reads	pooled_fraction	median_site_fraction	sites_with_donor_reads
+CEZ-061_private	CEZ-047	illumina	1241	1241	28944	28	0.0010	0.0000	24
+CEZ-061_private	CEZ-061	illumina	1241	1241	103	26736	0.9962	1.0000	1241
+CEZ-061_private	CEZ-274	illumina	1241	1241	41567	47	0.0011	0.0000	46
+CEZ-061_private	CEZ-047	ont	1241	1240	51612	481	0.0092	0.0000	398
+CEZ-061_private	CEZ-061	ont	1241	1196	540	12228	0.9577	1.0000	1195
+CEZ-061_private	CEZ-274	ont	1241	1240	54896	203	0.0037	0.0000	168
+CEZ-274_private	CEZ-047	illumina	1968	1968	45738	80	0.0017	0.0000	69
+CEZ-274_private	CEZ-061	illumina	1968	1967	41798	67	0.0016	0.0000	57
+CEZ-274_private	CEZ-274	illumina	1968	1968	267	64379	0.9959	1.0000	1968
+CEZ-274_private	CEZ-047	ont	1968	1968	82302	444	0.0054	0.0000	367
+CEZ-274_private	CEZ-061	ont	1968	1927	21226	60	0.0028	0.0000	55
+CEZ-274_private	CEZ-274	ont	1968	1965	2870	81720	0.9661	0.9783	1965

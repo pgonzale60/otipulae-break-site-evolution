@@ -1,0 +1,351 @@
+tree	evidence	site	present	deleted	unresolved	minimum_changes	root_states	forced_edges
+core	read	I-L.1	6	0	37			0
+core	read	I-L.2	1	0	42			0
+core	read	I-L.3	1	0	42			0
+core	read	I-R.1	13	0	30			0
+core	read	II-L.1	13	0	30			0
+core	read	II-R.1	1	0	42			0
+core	read	II-R.2	1	0	42			0
+core	read	III-L.1	12	0	31			0
+core	read	III-R.1	17	0	26			0
+core	read	III-R.2	1	0	42			0
+core	read	IV-L.1	9	1	33	1	1	1
+core	read	IV-L.2	1	0	42			0
+core	read	IV-L.3	1	4	38	1	0/1	0
+core	read	IV-R.1	12	0	31			0
+core	read	V-L.1	1	1	41	1	0/1	0
+core	read	V-L.2	1	0	42			0
+core	read	V-L.3	1	3	39	1	0/1	0
+core	read	V-L.4	1	0	42			0
+core	read	V-R.1	16	0	27			0
+core	read	V-R.2	1	0	42			0
+core	read	X-L.1	1	0	42			0
+core	read	X-L.2	1	0	42			0
+core	read	X-L.3	1	0	42			0
+core	read	X-R.1	14	0	29			0
+core	read	X-R.2	1	0	42			0
+core	expanded	I-L.1	22	0	21			0
+core	expanded	I-L.2	1	0	42			0
+core	expanded	I-L.3	1	0	42			0
+core	expanded	I-R.1	28	0	15			0
+core	expanded	II-L.1	25	0	18			0
+core	expanded	II-R.1	1	0	42			0
+core	expanded	II-R.2	1	0	42			0
+core	expanded	III-L.1	22	0	21			0
+core	expanded	III-R.1	29	0	14			0
+core	expanded	III-R.2	1	0	42			0
+core	expanded	IV-L.1	24	1	18	1	1	1
+core	expanded	IV-L.2	1	0	42			0
+core	expanded	IV-L.3	1	4	38	1	0/1	0
+core	expanded	IV-R.1	25	0	18			0
+core	expanded	V-L.1	1	1	41	1	0/1	0
+core	expanded	V-L.2	1	0	42			0
+core	expanded	V-L.3	1	3	39	1	0/1	0
+core	expanded	V-L.4	1	0	42			0
+core	expanded	V-R.1	30	0	13			0
+core	expanded	V-R.2	1	0	42			0
+core	expanded	X-L.1	1	0	42			0
+core	expanded	X-L.2	1	0	42			0
+core	expanded	X-L.3	1	0	42			0
+core	expanded	X-R.1	29	0	14			0
+core	expanded	X-R.2	1	0	42			0
+without_I	read	I-L.1	6	0	37			0
+without_I	read	I-L.2	1	0	42			0
+without_I	read	I-L.3	1	0	42			0
+without_I	read	I-R.1	13	0	30			0
+without_I	read	II-L.1	13	0	30			0
+without_I	read	II-R.1	1	0	42			0
+without_I	read	II-R.2	1	0	42			0
+without_I	read	III-L.1	12	0	31			0
+without_I	read	III-R.1	17	0	26			0
+without_I	read	III-R.2	1	0	42			0
+without_I	read	IV-L.1	9	1	33	1	1	1
+without_I	read	IV-L.2	1	0	42			0
+without_I	read	IV-L.3	1	4	38	1	0/1	0
+without_I	read	IV-R.1	12	0	31			0
+without_I	read	V-L.1	1	1	41	1	0/1	0
+without_I	read	V-L.2	1	0	42			0
+without_I	read	V-L.3	1	3	39	1	0/1	0
+without_I	read	V-L.4	1	0	42			0
+without_I	read	V-R.1	16	0	27			0
+without_I	read	V-R.2	1	0	42			0
+without_I	read	X-L.1	1	0	42			0
+without_I	read	X-L.2	1	0	42			0
+without_I	read	X-L.3	1	0	42			0
+without_I	read	X-R.1	14	0	29			0
+without_I	read	X-R.2	1	0	42			0
+without_I	expanded	I-L.1	22	0	21			0
+without_I	expanded	I-L.2	1	0	42			0
+without_I	expanded	I-L.3	1	0	42			0
+without_I	expanded	I-R.1	28	0	15			0
+without_I	expanded	II-L.1	25	0	18			0
+without_I	expanded	II-R.1	1	0	42			0
+without_I	expanded	II-R.2	1	0	42			0
+without_I	expanded	III-L.1	22	0	21			0
+without_I	expanded	III-R.1	29	0	14			0
+without_I	expanded	III-R.2	1	0	42			0
+without_I	expanded	IV-L.1	24	1	18	1	1	1
+without_I	expanded	IV-L.2	1	0	42			0
+without_I	expanded	IV-L.3	1	4	38	1	0/1	0
+without_I	expanded	IV-R.1	25	0	18			0
+without_I	expanded	V-L.1	1	1	41	1	0/1	0
+without_I	expanded	V-L.2	1	0	42			0
+without_I	expanded	V-L.3	1	3	39	1	0/1	0
+without_I	expanded	V-L.4	1	0	42			0
+without_I	expanded	V-R.1	30	0	13			0
+without_I	expanded	V-R.2	1	0	42			0
+without_I	expanded	X-L.1	1	0	42			0
+without_I	expanded	X-L.2	1	0	42			0
+without_I	expanded	X-L.3	1	0	42			0
+without_I	expanded	X-R.1	29	0	14			0
+without_I	expanded	X-R.2	1	0	42			0
+without_II	read	I-L.1	6	0	37			0
+without_II	read	I-L.2	1	0	42			0
+without_II	read	I-L.3	1	0	42			0
+without_II	read	I-R.1	13	0	30			0
+without_II	read	II-L.1	13	0	30			0
+without_II	read	II-R.1	1	0	42			0
+without_II	read	II-R.2	1	0	42			0
+without_II	read	III-L.1	12	0	31			0
+without_II	read	III-R.1	17	0	26			0
+without_II	read	III-R.2	1	0	42			0
+without_II	read	IV-L.1	9	1	33	1	1	1
+without_II	read	IV-L.2	1	0	42			0
+without_II	read	IV-L.3	1	4	38	1	0/1	0
+without_II	read	IV-R.1	12	0	31			0
+without_II	read	V-L.1	1	1	41	1	0/1	0
+without_II	read	V-L.2	1	0	42			0
+without_II	read	V-L.3	1	3	39	1	0/1	0
+without_II	read	V-L.4	1	0	42			0
+without_II	read	V-R.1	16	0	27			0
+without_II	read	V-R.2	1	0	42			0
+without_II	read	X-L.1	1	0	42			0
+without_II	read	X-L.2	1	0	42			0
+without_II	read	X-L.3	1	0	42			0
+without_II	read	X-R.1	14	0	29			0
+without_II	read	X-R.2	1	0	42			0
+without_II	expanded	I-L.1	22	0	21			0
+without_II	expanded	I-L.2	1	0	42			0
+without_II	expanded	I-L.3	1	0	42			0
+without_II	expanded	I-R.1	28	0	15			0
+without_II	expanded	II-L.1	25	0	18			0
+without_II	expanded	II-R.1	1	0	42			0
+without_II	expanded	II-R.2	1	0	42			0
+without_II	expanded	III-L.1	22	0	21			0
+without_II	expanded	III-R.1	29	0	14			0
+without_II	expanded	III-R.2	1	0	42			0
+without_II	expanded	IV-L.1	24	1	18	1	1	1
+without_II	expanded	IV-L.2	1	0	42			0
+without_II	expanded	IV-L.3	1	4	38	1	0/1	0
+without_II	expanded	IV-R.1	25	0	18			0
+without_II	expanded	V-L.1	1	1	41	1	0/1	0
+without_II	expanded	V-L.2	1	0	42			0
+without_II	expanded	V-L.3	1	3	39	1	0/1	0
+without_II	expanded	V-L.4	1	0	42			0
+without_II	expanded	V-R.1	30	0	13			0
+without_II	expanded	V-R.2	1	0	42			0
+without_II	expanded	X-L.1	1	0	42			0
+without_II	expanded	X-L.2	1	0	42			0
+without_II	expanded	X-L.3	1	0	42			0
+without_II	expanded	X-R.1	29	0	14			0
+without_II	expanded	X-R.2	1	0	42			0
+without_III	read	I-L.1	6	0	37			0
+without_III	read	I-L.2	1	0	42			0
+without_III	read	I-L.3	1	0	42			0
+without_III	read	I-R.1	13	0	30			0
+without_III	read	II-L.1	13	0	30			0
+without_III	read	II-R.1	1	0	42			0
+without_III	read	II-R.2	1	0	42			0
+without_III	read	III-L.1	12	0	31			0
+without_III	read	III-R.1	17	0	26			0
+without_III	read	III-R.2	1	0	42			0
+without_III	read	IV-L.1	9	1	33	1	1	1
+without_III	read	IV-L.2	1	0	42			0
+without_III	read	IV-L.3	1	4	38	1	0/1	0
+without_III	read	IV-R.1	12	0	31			0
+without_III	read	V-L.1	1	1	41	1	0/1	0
+without_III	read	V-L.2	1	0	42			0
+without_III	read	V-L.3	1	3	39	1	0	0
+without_III	read	V-L.4	1	0	42			0
+without_III	read	V-R.1	16	0	27			0
+without_III	read	V-R.2	1	0	42			0
+without_III	read	X-L.1	1	0	42			0
+without_III	read	X-L.2	1	0	42			0
+without_III	read	X-L.3	1	0	42			0
+without_III	read	X-R.1	14	0	29			0
+without_III	read	X-R.2	1	0	42			0
+without_III	expanded	I-L.1	22	0	21			0
+without_III	expanded	I-L.2	1	0	42			0
+without_III	expanded	I-L.3	1	0	42			0
+without_III	expanded	I-R.1	28	0	15			0
+without_III	expanded	II-L.1	25	0	18			0
+without_III	expanded	II-R.1	1	0	42			0
+without_III	expanded	II-R.2	1	0	42			0
+without_III	expanded	III-L.1	22	0	21			0
+without_III	expanded	III-R.1	29	0	14			0
+without_III	expanded	III-R.2	1	0	42			0
+without_III	expanded	IV-L.1	24	1	18	1	1	1
+without_III	expanded	IV-L.2	1	0	42			0
+without_III	expanded	IV-L.3	1	4	38	1	0/1	0
+without_III	expanded	IV-R.1	25	0	18			0
+without_III	expanded	V-L.1	1	1	41	1	0/1	0
+without_III	expanded	V-L.2	1	0	42			0
+without_III	expanded	V-L.3	1	3	39	1	0	0
+without_III	expanded	V-L.4	1	0	42			0
+without_III	expanded	V-R.1	30	0	13			0
+without_III	expanded	V-R.2	1	0	42			0
+without_III	expanded	X-L.1	1	0	42			0
+without_III	expanded	X-L.2	1	0	42			0
+without_III	expanded	X-L.3	1	0	42			0
+without_III	expanded	X-R.1	29	0	14			0
+without_III	expanded	X-R.2	1	0	42			0
+without_IV	read	I-L.1	6	0	37			0
+without_IV	read	I-L.2	1	0	42			0
+without_IV	read	I-L.3	1	0	42			0
+without_IV	read	I-R.1	13	0	30			0
+without_IV	read	II-L.1	13	0	30			0
+without_IV	read	II-R.1	1	0	42			0
+without_IV	read	II-R.2	1	0	42			0
+without_IV	read	III-L.1	12	0	31			0
+without_IV	read	III-R.1	17	0	26			0
+without_IV	read	III-R.2	1	0	42			0
+without_IV	read	IV-L.1	9	1	33	1	1	1
+without_IV	read	IV-L.2	1	0	42			0
+without_IV	read	IV-L.3	1	4	38	1	0/1	0
+without_IV	read	IV-R.1	12	0	31			0
+without_IV	read	V-L.1	1	1	41	1	0/1	0
+without_IV	read	V-L.2	1	0	42			0
+without_IV	read	V-L.3	1	3	39	1	0	0
+without_IV	read	V-L.4	1	0	42			0
+without_IV	read	V-R.1	16	0	27			0
+without_IV	read	V-R.2	1	0	42			0
+without_IV	read	X-L.1	1	0	42			0
+without_IV	read	X-L.2	1	0	42			0
+without_IV	read	X-L.3	1	0	42			0
+without_IV	read	X-R.1	14	0	29			0
+without_IV	read	X-R.2	1	0	42			0
+without_IV	expanded	I-L.1	22	0	21			0
+without_IV	expanded	I-L.2	1	0	42			0
+without_IV	expanded	I-L.3	1	0	42			0
+without_IV	expanded	I-R.1	28	0	15			0
+without_IV	expanded	II-L.1	25	0	18			0
+without_IV	expanded	II-R.1	1	0	42			0
+without_IV	expanded	II-R.2	1	0	42			0
+without_IV	expanded	III-L.1	22	0	21			0
+without_IV	expanded	III-R.1	29	0	14			0
+without_IV	expanded	III-R.2	1	0	42			0
+without_IV	expanded	IV-L.1	24	1	18	1	1	1
+without_IV	expanded	IV-L.2	1	0	42			0
+without_IV	expanded	IV-L.3	1	4	38	1	0/1	0
+without_IV	expanded	IV-R.1	25	0	18			0
+without_IV	expanded	V-L.1	1	1	41	1	0/1	0
+without_IV	expanded	V-L.2	1	0	42			0
+without_IV	expanded	V-L.3	1	3	39	1	0	0
+without_IV	expanded	V-L.4	1	0	42			0
+without_IV	expanded	V-R.1	30	0	13			0
+without_IV	expanded	V-R.2	1	0	42			0
+without_IV	expanded	X-L.1	1	0	42			0
+without_IV	expanded	X-L.2	1	0	42			0
+without_IV	expanded	X-L.3	1	0	42			0
+without_IV	expanded	X-R.1	29	0	14			0
+without_IV	expanded	X-R.2	1	0	42			0
+without_V	read	I-L.1	6	0	37			0
+without_V	read	I-L.2	1	0	42			0
+without_V	read	I-L.3	1	0	42			0
+without_V	read	I-R.1	13	0	30			0
+without_V	read	II-L.1	13	0	30			0
+without_V	read	II-R.1	1	0	42			0
+without_V	read	II-R.2	1	0	42			0
+without_V	read	III-L.1	12	0	31			0
+without_V	read	III-R.1	17	0	26			0
+without_V	read	III-R.2	1	0	42			0
+without_V	read	IV-L.1	9	1	33	1	1	1
+without_V	read	IV-L.2	1	0	42			0
+without_V	read	IV-L.3	1	4	38	1	0/1	0
+without_V	read	IV-R.1	12	0	31			0
+without_V	read	V-L.1	1	1	41	1	0/1	0
+without_V	read	V-L.2	1	0	42			0
+without_V	read	V-L.3	1	3	39	1	0/1	0
+without_V	read	V-L.4	1	0	42			0
+without_V	read	V-R.1	16	0	27			0
+without_V	read	V-R.2	1	0	42			0
+without_V	read	X-L.1	1	0	42			0
+without_V	read	X-L.2	1	0	42			0
+without_V	read	X-L.3	1	0	42			0
+without_V	read	X-R.1	14	0	29			0
+without_V	read	X-R.2	1	0	42			0
+without_V	expanded	I-L.1	22	0	21			0
+without_V	expanded	I-L.2	1	0	42			0
+without_V	expanded	I-L.3	1	0	42			0
+without_V	expanded	I-R.1	28	0	15			0
+without_V	expanded	II-L.1	25	0	18			0
+without_V	expanded	II-R.1	1	0	42			0
+without_V	expanded	II-R.2	1	0	42			0
+without_V	expanded	III-L.1	22	0	21			0
+without_V	expanded	III-R.1	29	0	14			0
+without_V	expanded	III-R.2	1	0	42			0
+without_V	expanded	IV-L.1	24	1	18	1	1	1
+without_V	expanded	IV-L.2	1	0	42			0
+without_V	expanded	IV-L.3	1	4	38	1	0/1	0
+without_V	expanded	IV-R.1	25	0	18			0
+without_V	expanded	V-L.1	1	1	41	1	0/1	0
+without_V	expanded	V-L.2	1	0	42			0
+without_V	expanded	V-L.3	1	3	39	1	0/1	0
+without_V	expanded	V-L.4	1	0	42			0
+without_V	expanded	V-R.1	30	0	13			0
+without_V	expanded	V-R.2	1	0	42			0
+without_V	expanded	X-L.1	1	0	42			0
+without_V	expanded	X-L.2	1	0	42			0
+without_V	expanded	X-L.3	1	0	42			0
+without_V	expanded	X-R.1	29	0	14			0
+without_V	expanded	X-R.2	1	0	42			0
+ingroup_midpoint	read	I-L.1	6	0	37			0
+ingroup_midpoint	read	I-L.2	1	0	42			0
+ingroup_midpoint	read	I-L.3	1	0	42			0
+ingroup_midpoint	read	I-R.1	13	0	30			0
+ingroup_midpoint	read	II-L.1	13	0	30			0
+ingroup_midpoint	read	II-R.1	1	0	42			0
+ingroup_midpoint	read	II-R.2	1	0	42			0
+ingroup_midpoint	read	III-L.1	12	0	31			0
+ingroup_midpoint	read	III-R.1	17	0	26			0
+ingroup_midpoint	read	III-R.2	1	0	42			0
+ingroup_midpoint	read	IV-L.1	9	1	33	1	1	1
+ingroup_midpoint	read	IV-L.2	1	0	42			0
+ingroup_midpoint	read	IV-L.3	1	4	38	1	0/1	0
+ingroup_midpoint	read	IV-R.1	12	0	31			0
+ingroup_midpoint	read	V-L.1	1	1	41	1	0/1	0
+ingroup_midpoint	read	V-L.2	1	0	42			0
+ingroup_midpoint	read	V-L.3	1	3	39	1	0	0
+ingroup_midpoint	read	V-L.4	1	0	42			0
+ingroup_midpoint	read	V-R.1	16	0	27			0
+ingroup_midpoint	read	V-R.2	1	0	42			0
+ingroup_midpoint	read	X-L.1	1	0	42			0
+ingroup_midpoint	read	X-L.2	1	0	42			0
+ingroup_midpoint	read	X-L.3	1	0	42			0
+ingroup_midpoint	read	X-R.1	14	0	29			0
+ingroup_midpoint	read	X-R.2	1	0	42			0
+ingroup_midpoint	expanded	I-L.1	22	0	21			0
+ingroup_midpoint	expanded	I-L.2	1	0	42			0
+ingroup_midpoint	expanded	I-L.3	1	0	42			0
+ingroup_midpoint	expanded	I-R.1	28	0	15			0
+ingroup_midpoint	expanded	II-L.1	25	0	18			0
+ingroup_midpoint	expanded	II-R.1	1	0	42			0
+ingroup_midpoint	expanded	II-R.2	1	0	42			0
+ingroup_midpoint	expanded	III-L.1	22	0	21			0
+ingroup_midpoint	expanded	III-R.1	29	0	14			0
+ingroup_midpoint	expanded	III-R.2	1	0	42			0
+ingroup_midpoint	expanded	IV-L.1	24	1	18	1	1	1
+ingroup_midpoint	expanded	IV-L.2	1	0	42			0
+ingroup_midpoint	expanded	IV-L.3	1	4	38	1	0/1	0
+ingroup_midpoint	expanded	IV-R.1	25	0	18			0
+ingroup_midpoint	expanded	V-L.1	1	1	41	1	0/1	0
+ingroup_midpoint	expanded	V-L.2	1	0	42			0
+ingroup_midpoint	expanded	V-L.3	1	3	39	1	0	0
+ingroup_midpoint	expanded	V-L.4	1	0	42			0
+ingroup_midpoint	expanded	V-R.1	30	0	13			0
+ingroup_midpoint	expanded	V-R.2	1	0	42			0
+ingroup_midpoint	expanded	X-L.1	1	0	42			0
+ingroup_midpoint	expanded	X-L.2	1	0	42			0
+ingroup_midpoint	expanded	X-L.3	1	0	42			0
+ingroup_midpoint	expanded	X-R.1	29	0	14			0
+ingroup_midpoint	expanded	X-R.2	1	0	42			0

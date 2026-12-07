@@ -1,0 +1,16 @@
+rank	contig	start1	strand	class	telo	score
+1	I	8315239	+	retained	False	21.03
+2	IV	8542352	-	retained	True	14.19
+3	X	11005693	-	retained	False	11.37
+4	IV	1178	-	grs	True	11.28
+5	I	4952200	+	retained	False	11.07
+6	II	4461123	-	retained	False	10.00
+7	X	1941985	-	retained	False	9.75
+8	IV	10443078	+	retained	False	9.73
+9	V	3610676	+	retained	False	9.71
+10	V	10753450	+	retained	False	8.76
+11	V	2600650	-	retained	False	8.41
+12	III	92	-	grs	True	8.10
+13	III	263	-	grs	True	8.10
+14	II	9021774	+	grs	True	8.04
+15	III	9634511	-	grs	True	8.02

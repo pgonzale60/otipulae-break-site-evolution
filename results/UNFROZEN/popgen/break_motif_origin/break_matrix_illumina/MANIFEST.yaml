@@ -1,0 +1,56 @@
+analysis: break_matrix_illumina
+issue: 337 (parent 98; Fig. 5A)
+purpose: >
+  Break calls for all 42 Illumina-WGS O. tipulae isolates x 12 chromosome ends (CEW1 = nxOscTipu1.1),
+  for Fig. 5A. Same full-CEW1 caller and call rule as the 252-row table (#333, PR #307 rule).
+panel:
+  source: registry/taxa/Oscheius_tipulae.json (isolates with an ILLUMINA_* WGS dataset), 42 isolates
+  list: scripts/popgen/break_matrix_strains42.txt
+  has_assembly: 20 true (CEW1, 14 CEZ-*, DF5062, DF5103, DF5110, DF5111, DF5123); 22 false
+  excluded: "CEZ-138 (ONT-only in the registry at the time; in the 21-isolate audit, not in this panel). Its Illumina dataset (CEZ-138_SRR24686406_wgs) was registered later: per_strain/CEZ-138.{calls,depth}.tsv were produced by array element 43 (LSF 945091[43], same script and parameters; scripts/popgen/break_matrix_strains42.txt now has 43 lines) for the #98 site-usage panel. The matrix_42x12 / consistency / summary tables below are the frozen 42-isolate #337 tables and were not regenerated."
+  lineage: not in the registry; not included
+inputs:
+  - path: <Farm22>/tol_nematodes/Oscheius_tipulae/genomic_data/<ISO>/illumina/*_{1,2}.fastq.gz
+    note: all Illumina WGS datasets; DF5062 has two datasets (SRR24686397, SRR21641108), mapped and merged
+  - path: <Farm22>/nf_scratch/Oscheius_tipulae/p2c_flank_trees/cew1.fa
+    note: CEW1 reference (nxOscTipu1.1)
+  - path: <Farm22>/nf_scratch/Oscheius_tipulae/t6_t7b_rerun/work/<ISO>/<ISO>.cew1.bam
+    note: telomere-read BAMs reused for 20 isolates with an existing run (#333); 22 isolates mapped here
+  - path: scripts/popgen/cew1_itr_blacklist_pm200bp.bed
+    md5: 51da9f47bcfdcab8e0c21e5bbce16fad
+code:
+  - path: scripts/popgen/run_break_matrix_illumina.sh
+  - path: scripts/popgen/p2d_full_cew1_break_caller.py
+    md5: cd22c4fd62f95e6c63cfdea180065410
+    note: unchanged; identical to the #333 run
+  - path: scripts/popgen/break_matrix.py
+    note: depth and summarise subcommands
+parameters:
+  telomere_read_filter: sequence matches (TTAGGC|GCCTAA){2,} (case-insensitive)
+  telomere_mapping: minimap2 -ax sr vs CEW1; samtools view -F 0x904
+  caller: min_mapq 20, n_min 5, canon_window 100 bp, sep_bp 150, min_clip_bp 12, blacklist pm200 bp
+  local_depth: samtools depth -a -Q 20 over canonical +/-100 bp (201 positions); all reads mapped with minimap2 -ax sr
+  chrom_mean_depth: samtools coverage -q 20 meandepth per chromosome
+farm22_run:
+  dir: /lustre/scratch122/tol/teams/blaxter/users/pg17/nf_scratch/Oscheius_tipulae/break_matrix_illumina
+  lsf_array_job_ids: [240808]
+  lsf_status: 42/42 DONE (array 240808[1-42]); no error text in logs
+  bams: work/<ISO>/ (telomere BAMs; full-read BAMs deleted after depth), not committed
+outputs:
+  - matrix_42x12.tsv: 504 rows (isolate x end); call, at_canon_mq20, at_canon_all, top_nc_pos, top_nc_cnt, wrong_side_mq20, masked_hits_mq20, local_depth_mean, chrom_mean_depth, local_to_chrom_depth, has_assembly
+  - consistency_vs_audit252.tsv: 240 rows (20 assembly isolates with Illumina x 12 ends) vs part_b_df_fix_rebuild/audit252_full_cew1_masked.tsv
+  - summary.tsv: call-class counts (all; by has_assembly), consistency counts, non-canonical list
+  - per_strain/<ISO>.calls.tsv: raw caller output (12 ends)
+  - per_strain/<ISO>.depth.tsv: local and chromosome depth per end
+results_summary:
+  calls_504: {canonical: 363, canonical_plus_alt: 14, canonical_low_mapq: 82, non_canonical: 3, unresolved: 42}
+  consistency: "240/240 call, at_canon_mq20, at_canon_all, top_nc_pos and top_nc_cnt agree with audit252"
+  non_canonical:
+    - "DF5123 IV-L: derived 33,000; 38 reads; 0 canonical reads"
+    - "JU1094 III-L: derived 16,900; 53 reads; 0 canonical reads"
+    - "JU1094 IV-L: derived 26,250; 31 reads; 0 canonical reads (canonical 39,782)"
+caveats:
+  - "CEZ-138 (ONT-only at the time) is excluded from the 42-isolate matrix; it is the 21st assembly isolate in the audit. Its Illumina break calls were added later in per_strain/ only (see panel.excluded)."
+  - "Non-canonical: the 252-row audit (21 assembly isolates, incl. CEZ-138) has 2 (DF5123 IV-L; CEZ-138 V-L, ONT-only, not in this panel). The 3 here add JU1094 III-L and JU1094 IV-L from no-assembly isolates."
+  - "Local depth is a raw-read depth at MAPQ >= 20 within +/-100 bp; not copy-number normalised."
+  - "Lineage is not in the registry and is not included."

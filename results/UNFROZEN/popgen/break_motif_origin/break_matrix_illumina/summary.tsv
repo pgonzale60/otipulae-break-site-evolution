@@ -1,0 +1,22 @@
+section	key	value
+call_counts_all_504	canonical	363
+call_counts_all_504	canonical_plus_alt	14
+call_counts_all_504	canonical_low_mapq	82
+call_counts_all_504	non_canonical	3
+call_counts_all_504	unresolved	42
+call_counts_has_assembly_true	canonical	167
+call_counts_has_assembly_true	canonical_plus_alt	6
+call_counts_has_assembly_true	canonical_low_mapq	39
+call_counts_has_assembly_true	non_canonical	1
+call_counts_has_assembly_true	unresolved	27
+call_counts_has_assembly_false	canonical	196
+call_counts_has_assembly_false	canonical_plus_alt	8
+call_counts_has_assembly_false	canonical_low_mapq	43
+call_counts_has_assembly_false	non_canonical	2
+call_counts_has_assembly_false	unresolved	15
+consistency	pairs_compared	240
+consistency	call_agree	240
+consistency	all_fields_agree	240
+non_canonical	DF5123:IV-L	pos=33000 reads=38 canon_reads=0
+non_canonical	JU1094:III-L	pos=16900 reads=53 canon_reads=0
+non_canonical	JU1094:IV-L	pos=26250 reads=31 canon_reads=0

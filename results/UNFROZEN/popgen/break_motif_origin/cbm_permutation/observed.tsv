@@ -1,0 +1,2 @@
+replicate	consensus	meme_evalue	width	information_bits	weakest_site	weakest_fit_site	weakest_unfit_site	best_non_site	margin_bits	best_non_site_contig	best_non_site_start_0based	best_non_site_strand	separates_all_windows
+0	TTWTTTKAGGYTTGGGCYVRGCCRAAGCCMAAA	4.9e-072	33	39.65724097538458	28.059520101214883	29.446191765412834	28.059520101214883	12.977813100967827	15.081707000247055	I	8315235	+	True

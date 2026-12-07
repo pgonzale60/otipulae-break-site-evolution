@@ -1,0 +1,177 @@
+end	isolate	lineage	state
+I-L	BC4783	NML	canonical
+I-L	CEW1	SML	canonical
+I-L	CEZ-010	NML	canonical
+I-L	CEZ-047	NML	FAM10 arr.1 (I:32,199)
+I-L	CEZ-061	NML	canonical
+I-L	CEZ-077	NML	canonical
+I-L	CEZ-083	NML	canonical
+I-L	CEZ-107	NML	canonical
+I-L	CEZ-119	NML	canonical
+I-L	CEZ-138	NML	FAM10 arr.1 (I:32,199)
+I-L	CEZ-144	NML	FAM10 arr.1 (I:32,199)
+I-L	CEZ-156	NML	FAM10 arr.1 (I:32,199)
+I-L	CEZ-166	NML	canonical
+I-L	CEZ-224	NML	canonical
+I-L	CEZ-253	NML	canonical
+I-L	CEZ-263	NML	FAM10 arr.1 (I:32,199)
+I-L	CEZ-274	NML	canonical
+I-L	DF5062	LL	FAM10 arr.2 (I:31,293)
+I-L	DF5103	NML	FAM10 arr.3 (I:28,205)
+I-L	DF5110	NML	canonical
+I-L	DF5111	SML	FAM10 arr.1 (I:32,199)
+I-L	DF5123	SML	FAM10 arr.1 (I:32,199)
+I-L	JU1005	SML	canonical
+I-L	JU1094	NML	other-unplaced
+I-L	JU1355	LL	other-unplaced
+I-L	JU136	SML	canonical
+I-L	JU1425	LL	canonical
+I-L	JU1431	SML	canonical
+I-L	JU149	LL	canonical
+I-L	JU1642	LL	canonical
+I-L	JU170	LL	canonical
+I-L	JU1768	LL	canonical
+I-L	JU177	NML	canonical
+I-L	JU178	NML	canonical
+I-L	JU1796	LL	other-unplaced
+I-L	JU1881	LL	canonical
+I-L	JU1916	LL	canonical
+I-L	JU2551	NML	canonical
+I-L	JU495	LL	FAM10 arr.2 (I:31,293)
+I-L	JU730	LL	canonical
+I-L	JU737	LL	canonical
+I-L	JU75	outgroup	missing
+I-L	JU993	LL	canonical
+I-L	PS320	LL	canonical
+III-L	BC4783	NML	unresolved
+III-L	CEW1	SML	canonical
+III-L	CEZ-010	NML	canonical
+III-L	CEZ-047	NML	canonical
+III-L	CEZ-061	NML	canonical
+III-L	CEZ-077	NML	canonical
+III-L	CEZ-083	NML	canonical
+III-L	CEZ-107	NML	type A (FAM10 copy)
+III-L	CEZ-119	NML	canonical
+III-L	CEZ-138	NML	missing
+III-L	CEZ-144	NML	canonical
+III-L	CEZ-156	NML	canonical
+III-L	CEZ-166	NML	canonical
+III-L	CEZ-224	NML	canonical
+III-L	CEZ-253	NML	canonical
+III-L	CEZ-263	NML	canonical
+III-L	CEZ-274	NML	canonical
+III-L	DF5062	LL	type B (FAM03 X-L)
+III-L	DF5103	NML	canonical
+III-L	DF5110	NML	canonical
+III-L	DF5111	SML	type C (X-L block)
+III-L	DF5123	SML	canonical
+III-L	JU1005	SML	canonical
+III-L	JU1094	NML	no-site telomere (JU1094)
+III-L	JU1355	LL	unresolved
+III-L	JU136	SML	canonical
+III-L	JU1425	LL	canonical
+III-L	JU1431	SML	canonical
+III-L	JU149	LL	canonical
+III-L	JU1642	LL	canonical
+III-L	JU170	LL	canonical
+III-L	JU1768	LL	canonical
+III-L	JU177	NML	canonical
+III-L	JU178	NML	canonical
+III-L	JU1796	LL	canonical
+III-L	JU1881	LL	unresolved
+III-L	JU1916	LL	canonical
+III-L	JU2551	NML	canonical
+III-L	JU495	LL	type A (FAM10 copy)
+III-L	JU730	LL	canonical
+III-L	JU737	LL	canonical
+III-L	JU75	outgroup	missing
+III-L	JU993	LL	canonical
+III-L	PS320	LL	unresolved
+IV-L	BC4783	NML	canonical
+IV-L	CEW1	SML	canonical
+IV-L	CEZ-010	NML	canonical
+IV-L	CEZ-047	NML	canonical
+IV-L	CEZ-061	NML	canonical
+IV-L	CEZ-077	NML	canonical
+IV-L	CEZ-083	NML	canonical
+IV-L	CEZ-107	NML	canonical
+IV-L	CEZ-119	NML	canonical
+IV-L	CEZ-138	NML	missing
+IV-L	CEZ-144	NML	missing
+IV-L	CEZ-156	NML	canonical
+IV-L	CEZ-166	NML	canonical
+IV-L	CEZ-224	NML	canonical
+IV-L	CEZ-253	NML	canonical
+IV-L	CEZ-263	NML	canonical
+IV-L	CEZ-274	NML	canonical
+IV-L	DF5062	LL	canonical
+IV-L	DF5103	NML	canonical
+IV-L	DF5110	NML	IV-L.1 rearranged allele
+IV-L	DF5111	SML	canonical
+IV-L	DF5123	SML	IV-L.1 deletion (DF5123)
+IV-L	JU1005	SML	canonical
+IV-L	JU1094	NML	IV-L.1 rearranged allele
+IV-L	JU1355	LL	canonical
+IV-L	JU136	SML	canonical
+IV-L	JU1425	LL	canonical
+IV-L	JU1431	SML	canonical
+IV-L	JU149	LL	canonical
+IV-L	JU1642	LL	canonical
+IV-L	JU170	LL	canonical
+IV-L	JU1768	LL	canonical
+IV-L	JU177	NML	IV-L.1 rearranged allele
+IV-L	JU178	NML	IV-L.1 rearranged allele
+IV-L	JU1796	LL	canonical
+IV-L	JU1881	LL	canonical
+IV-L	JU1916	LL	canonical
+IV-L	JU2551	NML	IV-L.1 rearranged allele
+IV-L	JU495	LL	canonical
+IV-L	JU730	LL	canonical
+IV-L	JU737	LL	canonical
+IV-L	JU75	outgroup	missing
+IV-L	JU993	LL	missing
+IV-L	PS320	LL	canonical
+V-L	BC4783	NML	canonical
+V-L	CEW1	SML	canonical
+V-L	CEZ-010	NML	canonical
+V-L	CEZ-047	NML	canonical
+V-L	CEZ-061	NML	CEZ-061 V-L.1 deletion
+V-L	CEZ-077	NML	canonical
+V-L	CEZ-083	NML	shared CEZ arrangement
+V-L	CEZ-107	NML	canonical
+V-L	CEZ-119	NML	canonical
+V-L	CEZ-138	NML	shared CEZ arrangement
+V-L	CEZ-144	NML	shared CEZ arrangement
+V-L	CEZ-156	NML	canonical
+V-L	CEZ-166	NML	canonical
+V-L	CEZ-224	NML	shared CEZ arrangement
+V-L	CEZ-253	NML	canonical
+V-L	CEZ-263	NML	canonical
+V-L	CEZ-274	NML	canonical
+V-L	DF5062	LL	canonical
+V-L	DF5103	NML	canonical
+V-L	DF5110	NML	DF5110 I-L segment
+V-L	DF5111	SML	canonical
+V-L	DF5123	SML	canonical
+V-L	JU1005	SML	canonical
+V-L	JU1094	NML	canonical
+V-L	JU1355	LL	canonical
+V-L	JU136	SML	canonical
+V-L	JU1425	LL	canonical
+V-L	JU1431	SML	canonical
+V-L	JU149	LL	canonical
+V-L	JU1642	LL	canonical
+V-L	JU170	LL	canonical
+V-L	JU1768	LL	canonical
+V-L	JU177	NML	canonical
+V-L	JU178	NML	canonical
+V-L	JU1796	LL	canonical
+V-L	JU1881	LL	canonical
+V-L	JU1916	LL	canonical
+V-L	JU2551	NML	canonical
+V-L	JU495	LL	canonical
+V-L	JU730	LL	canonical
+V-L	JU737	LL	canonical
+V-L	JU75	outgroup	missing
+V-L	JU993	LL	canonical
+V-L	PS320	LL	canonical

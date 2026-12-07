@@ -1,0 +1,41 @@
+{
+ "copy_A_V-L.3_side": [
+  21162,
+  26001
+ ],
+ "copy_B_V-L.1_side": [
+  26053,
+  30903
+ ],
+ "unit_offset_bp": 4891,
+ "identity": 0.9975262832405689,
+ "n_diffs": 12,
+ "diff_types": {
+  "deletion_in_A": 11,
+  "insertion_in_A": 1
+ },
+ "shared_block_downstream_of_V-L.1_bp": 233,
+ "shared_block_downstream_of_V-L.3_bp": 234,
+ "break_reads": {
+  "V-L.3": {
+   "n": 44,
+   "by_mate_class": {
+    "shared_block": 7,
+    "VL1_specific": 1,
+    "mate_unmapped": 33,
+    "mate_other_contig": 1,
+    "other": 2
+   }
+  },
+  "V-L.1": {
+   "n": 249,
+   "by_mate_class": {
+    "VL1_specific": 72,
+    "shared_block": 132,
+    "mate_unmapped": 35,
+    "mate_other_contig": 6,
+    "other": 4
+   }
+  }
+ }
+}

@@ -1,0 +1,4 @@
+cew1_chrom	t_start1	t_end	strand	blk_q_start0	blk_q_end0	mapq	sub_divergence_complement	aln_cols
+II	9004405	9005412	-	0	1022	0	0.9743	1057
+IV	11180770	11181796	-	0	1022	3	0.9666	1030
+III	13493	14415	+	92	1022	0	0.9585	938

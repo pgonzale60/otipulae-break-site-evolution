@@ -1,0 +1,5 @@
+contig	start1	strand	class	telo	score	k_weakest_site	k_weakest_canonical	k_median_canonical	k_bar_20.46	window_plus
+I	8315236	+	retained	False	16.69	2	2	3	1	GAGATCGTGCTTTGGGCCGGGCCGAAACCCAAC
+IV	8542348	+	retained	True	14.04	2	2	4	1	TTTAAATGGGCTGAGCCTAAGCCTAAGCCTAAG
+IV	1178	-	grs	True	13.18	3	3	6	1	CCTAGGCTAAGCCTAAGCCTAAGCCTAAGTCTA
+V	3610673	+	retained	False	12.85	2	2	5	1	TTACTCACGGTGCTGGCTTGGCAGAAACCAAAA

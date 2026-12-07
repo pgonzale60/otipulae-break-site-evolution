@@ -1,0 +1,26 @@
+site_id	end	canonical	family	copies_in_25	score_1p2	n_cew1	n_cew1_cut	n_variant	n_variant_below	n_deleted	n_unresolved	n_unknown	n_known	n_used	n_not_detected	n_asm_allele_refuted	variants	deletions	note
+I-L.1	I-L	True	FAM01	1	49.55	0	5	2	0	0	1	12	8	12	8	0	CEZ-077:a(48.29); CEZ-166:a(48.29)		8 isolates: ONT reads never reach the site (somatic chromosome I end is a FAM10 cut)
+I-L.2	I-L	False	FAM02	2	42.32	3	2	1	0	0	1	13	7	4	16	0	DF5062:a(43.22)		
+I-L.3	I-L	False	FAM03	6	31.14	0	0	0	0	0	0	20	0	2	18	0			
+I-R.1	I-R	True	FAM04	1	46.75	8	8	0	0	0	0	4	16	20	0	1			
+II-L.1	II-L	True	FAM05	1	37.67	10	7	1	0	0	2	0	20	20	0	2	DF5062:a(28.98)		
+II-R.1	II-R	True	FAM06	3	29.35	14	1	0	0	0	2	3	17	20	0	1			
+II-R.2	II-R	False	FAM06	3	36.06	1	0	8	0	0	0	11	9	1	19	0	DF5123:a(38.26); CEZ-047:a(38.26); CEZ-083:b(29.62); CEZ-107:c(34.22); CEZ-166:a(38.26); CEZ-274:a(38.26); DF5103:a(38.26); DF5110:a(38.26)		
+III-L.1	III-L	True	FAM07	1	35.62	11	5	0	0	0	0	4	16	17	3	3			
+III-R.1	III-R	True	FAM08	1	50.17	9	7	1	0	0	3	0	20	20	0	5	DF5111:a(50.41)		
+III-R.2	III-R	False	FAM03	6	28.0	0	0	0	0	0	0	20	0	2	18	0			
+IV-L.1	IV-L	True	FAM09	1	31.12	6	12	0	0	1	0	1	19	19	1	1		IV:34872-42666 (7795 bp; DF5123)	
+IV-L.2	IV-L	False	FAM06	3	38.23	8	2	1	0	0	0	9	11	2	18	0	CEZ-107:a(34.22)		
+IV-L.3	IV-L	False	FAM10	3	35.85	2	0	0	0	4	1	13	7	7	13	0		IV:25933-26710 (778 bp; CEZ-077,CEZ-107,CEZ-144); IV:25934-30732 (4799 bp; CEZ-166)	CEZ-107 deleted in 2 ONT reads yet used by Illumina (top non-canonical)
+IV-R.1	IV-R	True	FAM11	1	35.97	8	4	3	0	0	2	3	17	20	0	0	CEZ-083:a(38.65); CEZ-138:b(34.07); CEZ-274:c(28.55)		
+V-L.1	V-L	True	FAM12	2	46.88	4	6	0	0	1	4	5	15	13	7	2		V:30364-30779 (416 bp; CEZ-061)	
+V-L.2	V-L	False	FAM10	3	35.85	2	0	0	1	0	1	16	4	6	14	0	DF5062:a-(26.79)		
+V-L.3	V-L	False	FAM12	2	46.88	0	5	0	0	3	1	11	9	7	13	0		V:24378-26052 (1675 bp; DF5062,CEZ-047,CEZ-156)	deletion endpoints vary between reads (repeat block V:21,220-26,143)
+V-L.4	V-L	False	FAM10	3	35.85	14	0	0	1	0	2	3	17	6	14	0	DF5062:a-(26.79)		
+V-R.1	V-R	True	FAM13	1	48.28	12	6	1	0	0	1	0	20	20	0	1	CEZ-274:a(47.25)		
+V-R.2	V-R	False	FAM03	6	28.0	0	0	0	0	0	1	19	1	2	18	0			
+X-L.1	X-L	True	FAM02	2	42.32	8	3	0	0	0	0	9	11	19	1	0			CEZ-047 `x` is a 1-bp assembly deletion; reads give the CEW1 allele and the site is used
+X-L.2	X-L	False	FAM03	6	28.0	0	0	0	0	0	0	20	0	2	18	0			
+X-L.3	X-L	False	FAM03	6	28.0	0	0	0	0	0	0	20	0	2	18	0			
+X-R.1	X-R	True	FAM14	1	34.56	11	7	0	1	0	1	0	20	20	0	4	CEZ-119:a-(21.83)		CEZ-119 variant: 3 changes past the cut, one uncut ONT read (open)
+X-R.2	X-R	False	FAM03	6	28.0	1	0	0	0	0	1	18	2	2	18	0			

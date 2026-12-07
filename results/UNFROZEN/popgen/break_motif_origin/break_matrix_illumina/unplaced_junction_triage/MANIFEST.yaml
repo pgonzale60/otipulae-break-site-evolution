@@ -1,0 +1,30 @@
+analysis: unplaced_junction_triage
+issue: "pgonzale60/PDE_origin#98"
+date: "2026-12-04"
+purpose: >
+  Triage of the five minor second junctions of break_matrix_illumina that are not at any CEW1 site
+  (BC4783 I-R and X-R, CEZ-156 IV-R, JU149 II-L, PS320 II-R; BC4783 I-R has two piles, 8,861,602 and 8,861,522):
+  PWM scan of nxOscTipu1.2 (and the CEZ-156 germline assembly) +-100 bp around the exact junction base.
+script: {path: scripts/popgen/cbm_unplaced_junction_triage.py, imports: "Scorer, Lifter from scripts/popgen/cbm_frame_1p2.py; encode from cbm_min_substitutions.py"}
+command: >
+  python3 scripts/popgen/cbm_unplaced_junction_triage.py inputs/windows.fa inputs/read_consensus.tsv
+  ../../frame_1p2/inputs/edits_nxOscTipu1.1_to_1.2.tsv configs/motifs/nxOscTipu1.2.cbm_hit_r25.meme
+  ../../site_ids/site_ids.tsv junction_scores.tsv   # run from the repo root with the paths expanded
+script_commit: "see git log of this directory (recorded in the commit that adds it)"
+inputs:
+  - {path: inputs/windows.fa, sha256: d73274d31089894737289193ca5d116a883a2141737b83cb9bce37830fc6dc36,
+     note: "201-bp windows, junction base at index 100. nxOscTipu1.2: `samtools faidx $SCRATCH/Oscheius_tipulae/popgen_6a/ref/nxOscTipu1.2.primary.fa <contig>:<p12-100>-<p12+100>` (fasta sha256 7bbc821bde65e346c533361382d3a2c56b316f23beb7e6a363bf37758c1a2f09). CEZ-156 window: $SCRATCH-side verified_genome.fa (sha256 7402dd6b810bc224b2a93cad17b10348f0ad3d85c8bd1f713536f081ec606ed5; path /lustre/scratch122/tol/teams/blaxter/users/pg17/tol_nematodes/Oscheius_tipulae/analysis/popgen_prototype_cbms/run_20261119T195008Z_cohort/per_isolate/CEZ-156/CEZ-156.verified_genome.fa) JASJZI010000002.1:18852-19052, reverse-complemented; orthologous base found by `minimap2 -x asm20 -c --secondary=no` of 1.2 IV:11180667-11182667 against the assembly (contig 2 minus strand aligns q 103-1000, contig 18,951-19,833, ending at the junction base)"}
+  - {path: inputs/read_consensus.tsv, sha256: 489ee64a5cb87cb9557f2137c52bfd41ff0da72fd6321f0bcb028b7180a1d6ff,
+     note: "samtools consensus -d 1 -a of the 160 bp aligned part on the retained side of each junction, from the telomere BAMs (BC4783/JU149/PS320: $SCRATCH/Oscheius_tipulae/break_matrix_illumina/work/<ISO>/<ISO>.cew1.bam; CEZ-156: t6_t7b_rerun/work/CEZ-156/CEZ-156.cew1.bam)"}
+  - {path: ../../frame_1p2/inputs/edits_nxOscTipu1.1_to_1.2.tsv, sha256: c98af2161e45f1575a601b6c598246557cd6bfa4a20c1aa8b91664f54891623a}
+  - {path: configs/motifs/nxOscTipu1.2.cbm_hit_r25.meme, sha256: 64241287ab720417b0e7654cbb8cb612120b0d4a02b6fc84046fc43d57fb1dee}
+  - {path: ../../site_ids/site_ids.tsv, sha256: ef33168662172284f66f78957fe7405a2e86afff5643c6cc788d5b82c18ac0b5}
+  - {path: ../matrix_42x12.tsv, note: "calls; top_nc_pos is 1.1 and binned to 50 bp; exact junction bases and read counts come from the clipped reads in the BAMs (samtools view -F 0x904, soft clip >= 12 bp ending at the junction base)"}
+  - {path: ../../cbmdiscovery_panel/inputs/query_vs_1.2.relaxed.paf, note: "paralog placements of the BC4783 I-R (anchor_9) and JU149 II-L (anchor_27) windows"}
+outputs:
+  - junction_scores.tsv: "per junction and source (cew1_1p2, read_consensus, cez156_assembly) best 33-mer score within +-100/+-50 bp of the junction (both strands), minimum substitutions to 28.06 (weakest CEW1 site), telomere-like runs, nearest CEW1 site, verdict; two synthetic telomere-array controls"
+  - REPORT.md
+notes:
+  - "Healed-read counts and context classes are entered in the script (JUNCTIONS) from the BAM and PAF inspection above; scores are computed."
+  - "Scores are compared after rounding to 2 dp as in frame_1p2."
+  - "Scratch BAMs and fasta copies were not kept; Farm22 sources are listed above."

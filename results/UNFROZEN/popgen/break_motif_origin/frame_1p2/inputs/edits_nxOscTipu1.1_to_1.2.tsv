@@ -1,0 +1,996 @@
+contig	pos	ref	alt	site	note
+V	30666	CT	C	30664	ONT 43 of 48 spanning non-healed reads carry the allele, Illumina 7 of 7, 0 reference-allele reads; healed junctions cluster at V:30664 (178 reads)
+V	30668	A	G	30664	same site and evidence as V:30666
+III	9596325	TA	C	9596329	ONT 50 of 58 spanning non-healed reads carry the allele (1 reference-allele), Illumina 22 of 22; healed junctions 185 reads
+V	10783452	TA	C	10783456	ONT 45 of 50 spanning non-healed reads carry the allele (2 reference-allele), Illumina 16 of 16; healed junctions 196 reads
+X	51845	G	GC	51846	ONT 34 of 63 spanning non-healed reads carry the allele (rest noisy, none an exact reference string among top four), Illumina 21 of 21; healed junctions 199 reads
+II	20624	GTTTTTGAATTTTGCTCGCGTTTTTGAATTTCGCGCGCGTTTTTGGTTTAGGCTTAAGCTTTTTGCGCGCGTTTTTGAATTTCAAAAGGCGTGCGAAGTCCGCGATAAAATGAGAACGTTGACTCGCCTTCGGCTCGCCAACGTTCTTATTAAACGCTCCTCCTCGCTGGCTTCGCCAGCGAGGAGCGTGAGTATGCGCGCGTACATGGGCGTGTGCGCGGGTTTTTTTATTTGCGCGCTTTTTGATTTTCGCGCGTGTTTCGTGAATTTGTGCGCGTTTTCAAATTTTGCTCGCGTTTTTTGAATTTCGCGCGTTTTGTGGTTTGCGCGCGT	G	20625	SV: 332 bp deletion, 29 of 29 spanning ONT reads, Illumina depth 0 over ~100 bp inside; consensus-checked	dup/sv/II_del.cons.fa:20450:21150
+II	22671	C	CTGACAATGAAAGAGATAGAAATCGACTTGACACAATCATTGACAACGTCAATTCCATCAACTATGGTTCCCCGTTCCGATCCGTCGCTGATCGCTCTCTACGAGGAGCTGCGGACCCCAGAGCTCGCTGCTGCCTTTCTCCGTCGGTACAATCTGCTCCCGTCGGTTGGTCAACCGATAGGGGTCAACAGAAAAGGTAGTCCCTACATGGCTCTCTGTTCGTCGAAACCCTTCAATACGAAGAAACCCAACTGCACGGGCAAAATCACGGAAGCCATCATCAACGGAACGCCGCACTTCCAATGTACTGTGTGCCGCAGCCACAAATCCGCCCA	22671	SV: 334 bp insertion, 34 of 34 spanning ONT reads, Clair3 1/1; sequence is an unpolished ONT consensus	dup/sv/II_ins22671.cons.fa:22520:22820
+X	11279634	A	AAAAAGGAGGAGTCGCCTTCTCCGATGAGGATTCCGAATCGGTTAGCTCTTTTGGAGACGTTTGTAACTTACAATGTTTTTAGGCTGGACTCGTCTCGATCGATCCTGAGAACGTGGTCAACGATAGCCTGGATGAAGACGAAACGGACCGCCTGAATCTGGACAAGCTGGATGAGCCCGACACCAAG	11279634	SV: 187 bp insertion, 58 of 58 spanning ONT reads; sequence is an unpolished ONT consensus; Illumina uninformative (repeat)	dup/sv/X_ins.cons.fa:11279450:11279950
+III	12595	G	GT	12595	Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3636 (DP 22); Illumina 47 of 53 reads carry the allele; ONT undercalls homopolymers	-
+III	12987	C	CT	12987	Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3333 (DP 21); Illumina 24 of 27 reads carry the allele; ONT undercalls homopolymers	-
+III	13144	T	TAA	13144	Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2727 (DP 22); Illumina 36 of 38 reads carry the allele; ONT undercalls homopolymers	-
+III	9600983	G	GT	9600983	Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2679 (DP 56); Illumina 26 of 29 reads carry the allele; ONT undercalls homopolymers	-
+III	9603496	C	CT	9603496	Clair3 PASS small indel, homopolymer run 5; ONT AF 0.1967 (DP 61); Illumina 20 of 23 reads carry the allele; ONT undercalls homopolymers	-
+III	9613981	T	TC	9613981	Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2545 (DP 55); Illumina 8 of 8 reads carry the allele; ONT undercalls homopolymers	-
+III	9614299	A	AT	9614299	Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3455 (DP 55); Illumina 5 of 6 reads carry the allele; ONT undercalls homopolymers	-
+III	9614875	A	AT	9614875	Clair3 PASS small indel, homopolymer run 5; ONT AF 0.4314 (DP 51); Illumina 14 of 14 reads carry the allele; ONT undercalls homopolymers	-
+III	9614924	T	TA	9614924	Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2353 (DP 51); Illumina 11 of 13 reads carry the allele; ONT undercalls homopolymers	-
+III	9615319	G	GT	9615319	Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3125 (DP 48); Illumina 8 of 8 reads carry the allele; ONT undercalls homopolymers	-
+II	15209	A	AG	15209	Clair3 PASS small indel, homopolymer run 2; ONT AF 0.4762 (DP 21); Illumina 21 of 21 reads carry the allele; ONT undercalls homopolymers	-
+II	9002295	T	TA	9002295	Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3115 (DP 61); Illumina 21 of 22 reads carry the allele; ONT undercalls homopolymers	-
+II	9004350	G	GT	9004350	Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2364 (DP 55); Illumina 32 of 36 reads carry the allele; ONT undercalls homopolymers	-
+II	9005426	G	GT	9005426	Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3409 (DP 44); Illumina 36 of 37 reads carry the allele; ONT undercalls homopolymers	-
+II	9007765	G	GT	9007765	Clair3 PASS small indel, homopolymer run 5; ONT AF 0.1667 (DP 36); Illumina 7 of 7 reads carry the allele; ONT undercalls homopolymers	-
+II	9009139	C	CTT	9009139	Clair3 PASS small indel, homopolymer run 10; ONT AF 0.0645 (DP 31); Illumina 21 of 24 reads carry the allele; ONT undercalls homopolymers	-
+IV	8575	GC	G	8575	Clair3 PASS small indel, homopolymer run 1; ONT AF 0.7333 (DP 30); Illumina 19 of 19 reads carry the allele; ONT undercalls homopolymers	-
+IV	24422	C	CT	24422	Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3721 (DP 43); Illumina 30 of 32 reads carry the allele; ONT undercalls homopolymers	-
+IV	25709	C	CT	25709	Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3333 (DP 51); Illumina 23 of 28 reads carry the allele; ONT undercalls homopolymers	-
+IV	25720	G	GT	25720	Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2353 (DP 51); Illumina 22 of 27 reads carry the allele; ONT undercalls homopolymers	-
+IV	26993	A	AG	26993	Clair3 PASS small indel, homopolymer run 2; ONT AF 0.3333 (DP 54); Illumina 27 of 27 reads carry the allele; ONT undercalls homopolymers	-
+IV	27520	C	CA	27520	Clair3 PASS small indel, homopolymer run 6; ONT AF 0.3 (DP 50); Illumina 16 of 18 reads carry the allele; ONT undercalls homopolymers	-
+IV	30485	T	TA	30485	Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3091 (DP 55); Illumina 29 of 31 reads carry the allele; ONT undercalls homopolymers	-
+IV	37327	C	CT	37327	Clair3 PASS small indel, homopolymer run 3; ONT AF 0.5156 (DP 64); Illumina 22 of 23 reads carry the allele; ONT undercalls homopolymers	-
+IV	40949	C	CT	40949	Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2629 (DP 194); Illumina 123 of 131 reads carry the allele; ONT undercalls homopolymers	-
+IV	40970	G	GT	40970	Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2113 (DP 194); Illumina 135 of 140 reads carry the allele; ONT undercalls homopolymers	-
+IV	46761	C	CT	46761	Clair3 PASS small indel, homopolymer run 5; ONT AF 0.323 (DP 226); Illumina 266 of 298 reads carry the allele; ONT undercalls homopolymers	-
+IV	49738	C	CA	49738	Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2246 (DP 236); Illumina 253 of 275 reads carry the allele; ONT undercalls homopolymers	-
+I	18608	T	TA	18608	Clair3 PASS small indel, homopolymer run 5; ONT AF 0.4348 (DP 46); Illumina 13 of 15 reads carry the allele; ONT undercalls homopolymers	-
+I	26533	A	AG	26533	Clair3 PASS small indel, homopolymer run 3; ONT AF 0.2459 (DP 61); Illumina 19 of 23 reads carry the allele; ONT undercalls homopolymers	-
+I	28533	C	CT	28533	Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2147 (DP 191); Illumina 324 of 337 reads carry the allele; ONT undercalls homopolymers	-
+I	8861834	T	TAA	8861834	Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2647 (DP 68); Illumina 24 of 30 reads carry the allele; ONT undercalls homopolymers	-
+I	8862061	G	GA	8862061	Clair3 PASS small indel, homopolymer run 6; ONT AF 0.3333 (DP 72); Illumina 22 of 23 reads carry the allele; ONT undercalls homopolymers	-
+I	8862756	G	GA	8862756	Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3143 (DP 70); Illumina 21 of 21 reads carry the allele; ONT undercalls homopolymers	-
+I	8864720	C	CA	8864720	Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3077 (DP 65); Illumina 9 of 9 reads carry the allele; ONT undercalls homopolymers	-
+I	8869803	G	GT	8869803	Clair3 PASS small indel, homopolymer run 5; ONT AF 0.1837 (DP 49); Illumina 35 of 36 reads carry the allele; ONT undercalls homopolymers	-
+I	8879476	C	CA	8879476	Clair3 PASS small indel, homopolymer run 5; ONT AF 0.25 (DP 68); Illumina 22 of 22 reads carry the allele; ONT undercalls homopolymers	-
+I	8882118	A	AT	8882118	Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2131 (DP 61); Illumina 49 of 53 reads carry the allele; ONT undercalls homopolymers	-
+I	8882448	T	TA	8882448	Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3 (DP 60); Illumina 74 of 76 reads carry the allele; ONT undercalls homopolymers	-
+V	30418	A	AT	30418	Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3333 (DP 42); Illumina 28 of 29 reads carry the allele; ONT undercalls homopolymers	-
+V	30787	A	AT	30787	Clair3 PASS small indel, homopolymer run 6; ONT AF 0.2345 (DP 145); Illumina 171 of 182 reads carry the allele; ONT undercalls homopolymers	-
+V	10792351	G	GA	10792351	Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3281 (DP 64); Illumina 53 of 58 reads carry the allele; ONT undercalls homopolymers	-
+V	10792415	C	CA	10792415	Clair3 PASS small indel, homopolymer run 4; ONT AF 0.4844 (DP 64); Illumina 38 of 44 reads carry the allele; ONT undercalls homopolymers	-
+V	10792518	T	TA	10792518	Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2222 (DP 63); Illumina 30 of 32 reads carry the allele; ONT undercalls homopolymers	-
+V	10796960	T	TG	10796960	Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2308 (DP 52); Illumina 22 of 24 reads carry the allele; ONT undercalls homopolymers	-
+V	10803395	C	CG	10803395	Clair3 PASS small indel, homopolymer run 2; ONT AF 0.2647 (DP 34); Illumina 18 of 19 reads carry the allele; ONT undercalls homopolymers	-
+X	28722	A	AT	28722	Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2766 (DP 47); Illumina 10 of 12 reads carry the allele; ONT undercalls homopolymers	-
+X	30051	G	GA	30051	Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2708 (DP 48); Illumina 11 of 13 reads carry the allele; ONT undercalls homopolymers	-
+X	34212	T	TA	34212	Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3333 (DP 36); Illumina 13 of 13 reads carry the allele; ONT undercalls homopolymers	-
+X	11184316	T	TC	11184316	Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2381 (DP 63); Illumina 21 of 23 reads carry the allele; ONT undercalls homopolymers	-
+X	11188858	C	CT	11188858	Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2154 (DP 65); Illumina 24 of 25 reads carry the allele; ONT undercalls homopolymers	-
+X	11198358	G	GA	11198358	Clair3 PASS small indel, homopolymer run 5; ONT AF 0.197 (DP 66); Illumina 12 of 13 reads carry the allele; ONT undercalls homopolymers	-
+X	11202329	C	CT	11202329	Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3898 (DP 59); Illumina 24 of 29 reads carry the allele; ONT undercalls homopolymers	-
+X	11212969	G	GA	11212969	Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3286 (DP 70); Illumina 22 of 23 reads carry the allele; ONT undercalls homopolymers	-
+X	11221740	T	TC	11221740	Clair3 PASS small indel, homopolymer run 3; ONT AF 0.2807 (DP 57); Illumina 12 of 12 reads carry the allele; ONT undercalls homopolymers	-
+X	11228951	G	GC	11228951	Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2941 (DP 51); Illumina 24 of 26 reads carry the allele; ONT undercalls homopolymers	-
+X	11230818	G	GT	11230818	Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3548 (DP 62); Illumina 7 of 7 reads carry the allele; ONT undercalls homopolymers	-
+X	11230846	G	GTT	11230846	Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2258 (DP 62); Illumina 7 of 7 reads carry the allele; ONT undercalls homopolymers	-
+X	11231248	G	GTT	11231248	Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2154 (DP 65); Illumina 17 of 17 reads carry the allele; ONT undercalls homopolymers	-
+X	11238247	A	AG	11238247	Clair3 PASS small indel, homopolymer run 2; ONT AF 0.25 (DP 64); Illumina 27 of 29 reads carry the allele; ONT undercalls homopolymers	-
+X	11243900	C	CA	11243900	Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3036 (DP 56); Illumina 22 of 22 reads carry the allele; ONT undercalls homopolymers	-
+X	11243941	C	CAA	11243941	Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2281 (DP 57); Illumina 25 of 29 reads carry the allele; ONT undercalls homopolymers	-
+X	11252843	C	CT	11252843	Clair3 PASS small indel, homopolymer run 4; ONT AF 0.1695 (DP 59); Illumina 18 of 18 reads carry the allele; ONT undercalls homopolymers	-
+X	11253212	C	CA	11253212	Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3594 (DP 64); Illumina 20 of 21 reads carry the allele; ONT undercalls homopolymers	-
+X	11266187	T	TC	11266187	Clair3 PASS small indel, homopolymer run 2; ONT AF 0.3143 (DP 70); Illumina 22 of 23 reads carry the allele; ONT undercalls homopolymers	-
+X	11269983	A	AG	11269983	Clair3 PASS small indel, homopolymer run 2; ONT AF 0.338 (DP 71); Illumina 18 of 22 reads carry the allele; ONT undercalls homopolymers	-
+X	11271935	C	CA	11271935	Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3284 (DP 67); Illumina 17 of 21 reads carry the allele; ONT undercalls homopolymers	-
+X	11274720	G	GT	11274720	Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2466 (DP 73); Illumina 15 of 17 reads carry the allele; ONT undercalls homopolymers	-
+X	11276492	C	CA	11276492	Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3478 (DP 69); Illumina 22 of 23 reads carry the allele; ONT undercalls homopolymers	-
+X	11276512	C	CA	11276512	Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2609 (DP 69); Illumina 23 of 25 reads carry the allele; ONT undercalls homopolymers	-
+X	11278308	T	TC	11278308	Clair3 PASS small indel, homopolymer run 4; ONT AF 0.194 (DP 67); Illumina 18 of 20 reads carry the allele; ONT undercalls homopolymers	-
+X	11278876	A	AT	11278876	Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2656 (DP 64); Illumina 5 of 5 reads carry the allele; ONT undercalls homopolymers	-
+X	11279253	A	AT	11279253	Clair3 PASS small indel, homopolymer run 5; ONT AF 0.381 (DP 63); Illumina 5 of 5 reads carry the allele; ONT undercalls homopolymers	-
+X	11281720	G	GT	11281720	Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2258 (DP 62); Illumina 20 of 22 reads carry the allele; ONT undercalls homopolymers	-
+X	11283935	G	GT	11283935	Clair3 PASS small indel, homopolymer run 6; ONT AF 0.2576 (DP 66); Illumina 17 of 17 reads carry the allele; ONT undercalls homopolymers	-
+X	11286979	G	GT	11286979	Clair3 PASS small indel, homopolymer run 5; ONT AF 0.1918 (DP 73); Illumina 17 of 17 reads carry the allele; ONT undercalls homopolymers	-
+X	11288009	C	CT	11288009	Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2394 (DP 71); Illumina 23 of 26 reads carry the allele; ONT undercalls homopolymers	-
+X	11288674	G	GA	11288674	Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2424 (DP 66); Illumina 5 of 5 reads carry the allele; ONT undercalls homopolymers	-
+X	11290343	A	AT	11290343	Clair3 PASS small indel, homopolymer run 6; ONT AF 0.2321 (DP 56); Illumina 7 of 7 reads carry the allele; ONT undercalls homopolymers	-
+II	6686348	T	C	6686348	core SNV, ONT hom-like (Clair3 AF 0.9139); ONT 277 alt vs 27 ref reads, alt-read MAPQ median 44; Illumina non-diagnostic (64% of reads MAPQ<20); linkage: 242 of 312 ONT reads all-alt across the 24 II sites, 1 all-ref	-
+II	6686736	A	G	6686736	core SNV, ONT hom-like (Clair3 AF 0.9195); ONT 279 alt vs 16 ref reads, alt-read MAPQ median 44; Illumina non-diagnostic (73% of reads MAPQ<20); linkage: 242 of 312 ONT reads all-alt across the 24 II sites, 1 all-ref	-
+II	6690145	A	T	6690145	core SNV, ONT hom-like (Clair3 AF 0.8364); ONT 239 alt vs 22 ref reads, alt-read MAPQ median 42; Illumina non-diagnostic (98% of reads MAPQ<20); linkage: 242 of 312 ONT reads all-alt across the 24 II sites, 1 all-ref	-
+II	6690146	C	T	6690146	core SNV, ONT hom-like (Clair3 AF 0.8982); ONT 257 alt vs 20 ref reads, alt-read MAPQ median 40; Illumina non-diagnostic (98% of reads MAPQ<20); linkage: 242 of 312 ONT reads all-alt across the 24 II sites, 1 all-ref	-
+II	6690173	T	C	6690173	core SNV, ONT hom-like (Clair3 AF 0.8836); ONT 253 alt vs 19 ref reads, alt-read MAPQ median 39; Illumina non-diagnostic (100% of reads MAPQ<20); linkage: 242 of 312 ONT reads all-alt across the 24 II sites, 1 all-ref	-
+II	6690423	G	A	6690423	core SNV, ONT hom-like (Clair3 AF 0.8806); ONT 241 alt vs 29 ref reads, alt-read MAPQ median 42; Illumina non-diagnostic (100% of reads MAPQ<20); linkage: 242 of 312 ONT reads all-alt across the 24 II sites, 1 all-ref	-
+II	6691337	T	C	6691337	core SNV, ONT hom-like (Clair3 AF 0.8062); ONT 221 alt vs 18 ref reads, alt-read MAPQ median 39; Illumina non-diagnostic (78% of reads MAPQ<20); linkage: 242 of 312 ONT reads all-alt across the 24 II sites, 1 all-ref	-
+II	6691394	C	A	6691394	core SNV, ONT hom-like (Clair3 AF 0.9455); ONT 255 alt vs 8 ref reads, alt-read MAPQ median 40; Illumina non-diagnostic (89% of reads MAPQ<20); linkage: 242 of 312 ONT reads all-alt across the 24 II sites, 1 all-ref	-
+II	6691404	A	G	6691404	core SNV, ONT hom-like (Clair3 AF 0.9416); ONT 254 alt vs 17 ref reads, alt-read MAPQ median 39.0; Illumina non-diagnostic (93% of reads MAPQ<20); linkage: 242 of 312 ONT reads all-alt across the 24 II sites, 1 all-ref	-
+II	6691616	C	T	6691616	core SNV, ONT hom-like (Clair3 AF 0.8837); ONT 240 alt vs 9 ref reads, alt-read MAPQ median 39.0; Illumina non-diagnostic (74% of reads MAPQ<20); linkage: 242 of 312 ONT reads all-alt across the 24 II sites, 1 all-ref	-
+II	6691661	T	C	6691661	core SNV, ONT hom-like (Clair3 AF 0.907); ONT 245 alt vs 17 ref reads, alt-read MAPQ median 40; Illumina non-diagnostic (78% of reads MAPQ<20); linkage: 242 of 312 ONT reads all-alt across the 24 II sites, 1 all-ref	-
+II	6691676	T	C	6691676	core SNV, ONT hom-like (Clair3 AF 0.8023); ONT 216 alt vs 26 ref reads, alt-read MAPQ median 40.0; Illumina non-diagnostic (82% of reads MAPQ<20); linkage: 242 of 312 ONT reads all-alt across the 24 II sites, 1 all-ref	-
+II	6692092	T	C	6692092	core SNV, ONT hom-like (Clair3 AF 0.803); ONT 222 alt vs 25 ref reads, alt-read MAPQ median 39.0; Illumina non-diagnostic (100% of reads MAPQ<20); linkage: 242 of 312 ONT reads all-alt across the 24 II sites, 1 all-ref	-
+II	6692332	T	A	6692332	core SNV, ONT hom-like (Clair3 AF 0.8276); ONT 225 alt vs 12 ref reads, alt-read MAPQ median 42; Illumina non-diagnostic (100% of reads MAPQ<20); linkage: 242 of 312 ONT reads all-alt across the 24 II sites, 1 all-ref	-
+II	6693191	C	A	6693191	core SNV, ONT hom-like (Clair3 AF 0.9349); ONT 258 alt vs 6 ref reads, alt-read MAPQ median 37.5; Illumina non-diagnostic (92% of reads MAPQ<20); linkage: 242 of 312 ONT reads all-alt across the 24 II sites, 1 all-ref	-
+II	6693261	A	C	6693261	core SNV, ONT hom-like (Clair3 AF 0.8654); ONT 237 alt vs 13 ref reads, alt-read MAPQ median 39; Illumina non-diagnostic (83% of reads MAPQ<20); linkage: 242 of 312 ONT reads all-alt across the 24 II sites, 1 all-ref	-
+II	6693262	T	C	6693262	core SNV, ONT hom-like (Clair3 AF 0.8308); ONT 228 alt vs 39 ref reads, alt-read MAPQ median 38.0; Illumina non-diagnostic (82% of reads MAPQ<20); linkage: 242 of 312 ONT reads all-alt across the 24 II sites, 1 all-ref	-
+II	6693847	C	T	6693847	core SNV, ONT hom-like (Clair3 AF 0.839); ONT 239 alt vs 11 ref reads, alt-read MAPQ median 36; Illumina non-diagnostic (100% of reads MAPQ<20); linkage: 242 of 312 ONT reads all-alt across the 24 II sites, 1 all-ref	-
+II	6694603	C	T	6694603	core SNV, ONT hom-like (Clair3 AF 0.8755); ONT 250 alt vs 12 ref reads, alt-read MAPQ median 36.5; Illumina non-diagnostic (100% of reads MAPQ<20); linkage: 242 of 312 ONT reads all-alt across the 24 II sites, 1 all-ref	-
+II	6695844	A	T	6695844	core SNV, ONT hom-like (Clair3 AF 0.8208); ONT 235 alt vs 29 ref reads, alt-read MAPQ median 38; Illumina non-diagnostic (100% of reads MAPQ<20); linkage: 242 of 312 ONT reads all-alt across the 24 II sites, 1 all-ref	-
+II	6695845	C	T	6695845	core SNV, ONT hom-like (Clair3 AF 0.8853); ONT 255 alt vs 30 ref reads, alt-read MAPQ median 37; Illumina non-diagnostic (100% of reads MAPQ<20); linkage: 242 of 312 ONT reads all-alt across the 24 II sites, 1 all-ref	-
+II	6695872	T	C	6695872	core SNV, ONT hom-like (Clair3 AF 0.87); ONT 246 alt vs 22 ref reads, alt-read MAPQ median 39.0; Illumina non-diagnostic (98% of reads MAPQ<20); linkage: 242 of 312 ONT reads all-alt across the 24 II sites, 1 all-ref	-
+II	6695887	T	C	6695887	core SNV, ONT hom-like (Clair3 AF 0.8231); ONT 232 alt vs 26 ref reads, alt-read MAPQ median 38.0; Illumina non-diagnostic (98% of reads MAPQ<20); linkage: 242 of 312 ONT reads all-alt across the 24 II sites, 1 all-ref	-
+II	6696122	G	A	6696122	core SNV, ONT hom-like (Clair3 AF 0.8768); ONT 252 alt vs 27 ref reads, alt-read MAPQ median 39.0; Illumina non-diagnostic (100% of reads MAPQ<20); linkage: 242 of 312 ONT reads all-alt across the 24 II sites, 1 all-ref	-
+I	7988635	A	G	7988635	core SNV, ONT hom-like (Clair3 AF 0.8197); ONT 156 alt vs 25 ref reads at MAPQ 60; Illumina thin (3 alt, 0 ref reads); applied on ONT evidence alone	-
+I	7989890	C	G	7989890	core SNV, ONT hom-like (Clair3 AF 0.8454); ONT 179 alt vs 2 ref reads at MAPQ 60; Illumina thin (0 alt, 0 ref reads); applied on ONT evidence alone	-
+I	7990126	C	T	7990126	core SNV, ONT hom-like (Clair3 AF 0.8065); ONT 177 alt vs 44 ref reads at MAPQ 60; Illumina thin (6 alt, 3 ref reads); applied on ONT evidence alone	-
+I	7990189	G	C	7990189	core SNV, ONT hom-like (Clair3 AF 0.8682); ONT 194 alt vs 8 ref reads at MAPQ 60; Illumina thin (7 alt, 0 ref reads); applied on ONT evidence alone	-
+III	2009137	G	GT	2009137	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3458 (DP 347); Illumina 189 of 196 reads carry the allele; ONT undercalls homopolymers	-
+III	2133745	C	CT	2133745	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2764 (DP 322); Illumina 150 of 178 reads carry the allele; ONT undercalls homopolymers	-
+III	2455999	C	CT	2455999	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2461 (DP 317); Illumina 51 of 55 reads carry the allele; ONT undercalls homopolymers	-
+III	2527055	C	CA	2527055	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2582 (DP 337); Illumina 172 of 187 reads carry the allele; ONT undercalls homopolymers	-
+III	2538216	A	AG	2538216	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2703 (DP 370); Illumina 86 of 103 reads carry the allele; ONT undercalls homopolymers	-
+III	2841220	T	TAA	2841220	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2456 (DP 338); Illumina 116 of 125 reads carry the allele; ONT undercalls homopolymers	-
+III	32806	C	CT	32806	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2291 (DP 358); Illumina 127 of 132 reads carry the allele; ONT undercalls homopolymers	-
+III	36346	T	TA	36346	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.2821 (DP 358); Illumina 281 of 307 reads carry the allele; ONT undercalls homopolymers	-
+III	639178	T	TA	639178	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.2576 (DP 330); Illumina 158 of 175 reads carry the allele; ONT undercalls homopolymers	-
+III	725321	G	GA	725321	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2804 (DP 378); Illumina 143 of 158 reads carry the allele; ONT undercalls homopolymers	-
+III	821895	T	TA	821895	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3323 (DP 328); Illumina 124 of 140 reads carry the allele; ONT undercalls homopolymers	-
+III	3003467	T	TA	3003467	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2969 (DP 320); Illumina 200 of 207 reads carry the allele; ONT undercalls homopolymers	-
+III	3064057	T	TA	3064057	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2508 (DP 331); Illumina 147 of 152 reads carry the allele; ONT undercalls homopolymers	-
+III	3192312	C	CT	3192312	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.1934 (DP 331); Illumina 115 of 124 reads carry the allele; ONT undercalls homopolymers	-
+III	3200812	G	GA	3200812	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2661 (DP 327); Illumina 198 of 211 reads carry the allele; ONT undercalls homopolymers	-
+III	3369502	G	GA	3369502	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2069 (DP 319); Illumina 162 of 183 reads carry the allele; ONT undercalls homopolymers	-
+III	3433007	G	GA	3433007	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.1964 (DP 331); Illumina 110 of 129 reads carry the allele; ONT undercalls homopolymers	-
+III	3606182	A	AT	3606182	core Clair3 PASS small indel, homopolymer run 7; ONT AF 0.1375 (DP 291); Illumina 94 of 104 reads carry the allele; ONT undercalls homopolymers	-
+III	3619789	C	CA	3619789	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2812 (DP 320); Illumina 59 of 61 reads carry the allele; ONT undercalls homopolymers	-
+III	3634560	C	CT	3634560	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3129 (DP 326); Illumina 192 of 202 reads carry the allele; ONT undercalls homopolymers	-
+III	4113690	G	GTT	4113690	core Clair3 PASS small indel, homopolymer run 7; ONT AF 0.1452 (DP 310); Illumina 86 of 87 reads carry the allele; ONT undercalls homopolymers	-
+III	4115238	G	GA	4115238	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.2072 (DP 304); Illumina 78 of 85 reads carry the allele; ONT undercalls homopolymers	-
+III	4115865	C	CA	4115865	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.3028 (DP 317); Illumina 38 of 38 reads carry the allele; ONT undercalls homopolymers	-
+III	4139502	C	CT	4139502	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2446 (DP 327); Illumina 103 of 107 reads carry the allele; ONT undercalls homopolymers	-
+III	4149320	G	GA	4149320	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3676 (DP 321); Illumina 111 of 118 reads carry the allele; ONT undercalls homopolymers	-
+III	4151394	C	CA	4151394	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2492 (DP 305); Illumina 107 of 109 reads carry the allele; ONT undercalls homopolymers	-
+III	4151468	C	CA	4151468	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.1414 (DP 304); Illumina 74 of 75 reads carry the allele; ONT undercalls homopolymers	-
+III	4447816	G	GC	4447816	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3636 (DP 319); Illumina 83 of 87 reads carry the allele; ONT undercalls homopolymers	-
+III	4581510	A	AT	4581510	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2155 (DP 348); Illumina 241 of 253 reads carry the allele; ONT undercalls homopolymers	-
+III	4894482	T	TA	4894482	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.1944 (DP 355); Illumina 192 of 208 reads carry the allele; ONT undercalls homopolymers	-
+III	5458691	C	CA	5458691	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2277 (DP 325); Illumina 115 of 117 reads carry the allele; ONT undercalls homopolymers	-
+III	5458716	G	GA	5458716	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2446 (DP 327); Illumina 97 of 105 reads carry the allele; ONT undercalls homopolymers	-
+III	5459137	G	GT	5459137	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2551 (DP 341); Illumina 46 of 50 reads carry the allele; ONT undercalls homopolymers	-
+III	5630251	G	GT	5630251	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3035 (DP 346); Illumina 74 of 79 reads carry the allele; ONT undercalls homopolymers	-
+III	5933741	G	GA	5933741	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2404 (DP 312); Illumina 149 of 166 reads carry the allele; ONT undercalls homopolymers	-
+III	5945563	G	GA	5945563	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2455 (DP 330); Illumina 128 of 151 reads carry the allele; ONT undercalls homopolymers	-
+III	6560737	C	CT	6560737	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2754 (DP 305); Illumina 212 of 224 reads carry the allele; ONT undercalls homopolymers	-
+III	6573586	A	AT	6573586	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2026 (DP 311); Illumina 161 of 172 reads carry the allele; ONT undercalls homopolymers	-
+III	6770902	T	TA	6770902	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.25 (DP 332); Illumina 12 of 12 reads carry the allele; ONT undercalls homopolymers	-
+III	6940595	G	GA	6940595	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.2924 (DP 301); Illumina 140 of 146 reads carry the allele; ONT undercalls homopolymers	-
+III	6997433	T	TA	6997433	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.1834 (DP 289); Illumina 220 of 233 reads carry the allele; ONT undercalls homopolymers	-
+III	7004433	C	CA	7004433	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2163 (DP 319); Illumina 176 of 187 reads carry the allele; ONT undercalls homopolymers	-
+III	7008164	T	TA	7008164	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2056 (DP 321); Illumina 194 of 204 reads carry the allele; ONT undercalls homopolymers	-
+III	7008377	T	TAA	7008377	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.1321 (DP 333); Illumina 178 of 185 reads carry the allele; ONT undercalls homopolymers	-
+III	7011137	C	CT	7011137	core Clair3 PASS small indel, homopolymer run 7; ONT AF 0.1254 (DP 327); Illumina 156 of 176 reads carry the allele; ONT undercalls homopolymers	-
+III	7153052	A	AT	7153052	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2077 (DP 366); Illumina 127 of 130 reads carry the allele; ONT undercalls homopolymers	-
+III	7153322	G	GA	7153322	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2712 (DP 365); Illumina 207 of 216 reads carry the allele; ONT undercalls homopolymers	-
+III	7207838	C	CT	7207838	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.282 (DP 344); Illumina 48 of 51 reads carry the allele; ONT undercalls homopolymers	-
+III	7316758	C	CA	7316758	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.3655 (DP 342); Illumina 52 of 58 reads carry the allele; ONT undercalls homopolymers	-
+III	7316859	G	GT	7316859	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.1696 (DP 342); Illumina 64 of 65 reads carry the allele; ONT undercalls homopolymers	-
+III	7317773	C	CG	7317773	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2582 (DP 337); Illumina 111 of 113 reads carry the allele; ONT undercalls homopolymers	-
+III	7640611	T	TC	7640611	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2861 (DP 346); Illumina 198 of 218 reads carry the allele; ONT undercalls homopolymers	-
+III	7853283	A	AC	7853283	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.211 (DP 308); Illumina 107 of 117 reads carry the allele; ONT undercalls homopolymers	-
+III	7861165	G	GA	7861165	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2462 (DP 329); Illumina 113 of 113 reads carry the allele; ONT undercalls homopolymers	-
+III	7907181	A	AT	7907181	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.2571 (DP 350); Illumina 220 of 231 reads carry the allele; ONT undercalls homopolymers	-
+III	8216464	G	GT	8216464	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2535 (DP 355); Illumina 193 of 202 reads carry the allele; ONT undercalls homopolymers	-
+III	8414715	C	CA	8414715	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3344 (DP 311); Illumina 42 of 51 reads carry the allele; ONT undercalls homopolymers	-
+III	8515976	A	AG	8515976	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3387 (DP 313); Illumina 173 of 187 reads carry the allele; ONT undercalls homopolymers	-
+III	8642756	A	AT	8642756	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2031 (DP 325); Illumina 101 of 105 reads carry the allele; ONT undercalls homopolymers	-
+III	8642810	G	GT	8642810	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2068 (DP 324); Illumina 93 of 94 reads carry the allele; ONT undercalls homopolymers	-
+III	8643124	C	CA	8643124	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2402 (DP 333); Illumina 84 of 86 reads carry the allele; ONT undercalls homopolymers	-
+III	8708692	C	CA	8708692	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2876 (DP 306); Illumina 140 of 147 reads carry the allele; ONT undercalls homopolymers	-
+III	8708833	G	GA	8708833	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2774 (DP 310); Illumina 84 of 85 reads carry the allele; ONT undercalls homopolymers	-
+III	8714332	G	GT	8714332	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2867 (DP 300); Illumina 63 of 73 reads carry the allele; ONT undercalls homopolymers	-
+III	8714473	A	AT	8714473	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2525 (DP 305); Illumina 122 of 130 reads carry the allele; ONT undercalls homopolymers	-
+III	8885824	C	CA	8885824	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2741 (DP 321); Illumina 245 of 251 reads carry the allele; ONT undercalls homopolymers	-
+III	8885839	A	AT	8885839	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.271 (DP 321); Illumina 249 of 264 reads carry the allele; ONT undercalls homopolymers	-
+III	8957614	G	GA	8957614	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2072 (DP 333); Illumina 179 of 216 reads carry the allele; ONT undercalls homopolymers	-
+III	9002590	C	CA	9002590	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3248 (DP 314); Illumina 92 of 100 reads carry the allele; ONT undercalls homopolymers	-
+III	9003585	A	AT	9003585	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2997 (DP 317); Illumina 100 of 104 reads carry the allele; ONT undercalls homopolymers	-
+III	9005022	G	GT	9005022	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2727 (DP 330); Illumina 160 of 172 reads carry the allele; ONT undercalls homopolymers	-
+III	9033311	T	TA	9033311	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2749 (DP 371); Illumina 174 of 183 reads carry the allele; ONT undercalls homopolymers	-
+III	9033353	C	CA	9033353	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2466 (DP 373); Illumina 170 of 176 reads carry the allele; ONT undercalls homopolymers	-
+III	9083090	G	GT	9083090	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.1961 (DP 306); Illumina 185 of 202 reads carry the allele; ONT undercalls homopolymers	-
+III	9152992	C	CT	9152992	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.2443 (DP 352); Illumina 82 of 92 reads carry the allele; ONT undercalls homopolymers	-
+III	9360299	T	TG	9360299	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2658 (DP 316); Illumina 207 of 244 reads carry the allele; ONT undercalls homopolymers	-
+III	9360342	G	GT	9360342	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2952 (DP 315); Illumina 165 of 172 reads carry the allele; ONT undercalls homopolymers	-
+III	9386732	T	TA	9386732	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2569 (DP 327); Illumina 197 of 208 reads carry the allele; ONT undercalls homopolymers	-
+III	1057434	T	TC	1057434	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2827 (DP 336); Illumina 116 of 127 reads carry the allele; ONT undercalls homopolymers	-
+III	1058348	C	CA	1058348	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.1869 (DP 337); Illumina 153 of 168 reads carry the allele; ONT undercalls homopolymers	-
+III	1062383	G	GC	1062383	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2516 (DP 310); Illumina 216 of 230 reads carry the allele; ONT undercalls homopolymers	-
+III	1107106	T	TA	1107106	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2814 (DP 334); Illumina 168 of 180 reads carry the allele; ONT undercalls homopolymers	-
+III	1107456	C	CT	1107456	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3023 (DP 344); Illumina 138 of 148 reads carry the allele; ONT undercalls homopolymers	-
+III	1446755	C	CA	1446755	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2714 (DP 350); Illumina 131 of 133 reads carry the allele; ONT undercalls homopolymers	-
+III	1454488	C	CA	1454488	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2605 (DP 334); Illumina 166 of 168 reads carry the allele; ONT undercalls homopolymers	-
+III	1531187	T	TG	1531187	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2644 (DP 329); Illumina 113 of 124 reads carry the allele; ONT undercalls homopolymers	-
+III	1532508	A	AT	1532508	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2713 (DP 317); Illumina 111 of 111 reads carry the allele; ONT undercalls homopolymers	-
+III	1533949	G	GT	1533949	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3142 (DP 331); Illumina 184 of 194 reads carry the allele; ONT undercalls homopolymers	-
+III	1536929	C	CG	1536929	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3075 (DP 335); Illumina 189 of 220 reads carry the allele; ONT undercalls homopolymers	-
+III	1690258	A	AT	1690258	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2895 (DP 304); Illumina 116 of 125 reads carry the allele; ONT undercalls homopolymers	-
+III	1690572	G	GA	1690572	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2575 (DP 299); Illumina 59 of 59 reads carry the allele; ONT undercalls homopolymers	-
+III	1690626	C	CA	1690626	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2053 (DP 302); Illumina 88 of 95 reads carry the allele; ONT undercalls homopolymers	-
+III	1696890	T	TC	1696890	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3669 (DP 308); Illumina 93 of 100 reads carry the allele; ONT undercalls homopolymers	-
+III	1786372	C	CA	1786372	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.2453 (DP 322); Illumina 159 of 172 reads carry the allele; ONT undercalls homopolymers	-
+III	1822443	T	TG	1822443	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3292 (DP 325); Illumina 33 of 37 reads carry the allele; ONT undercalls homopolymers	-
+III	1844895	T	TC	1844895	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3204 (DP 309); Illumina 192 of 215 reads carry the allele; ONT undercalls homopolymers	-
+III	1855007	C	CA	1855007	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3214 (DP 280); Illumina 104 of 107 reads carry the allele; ONT undercalls homopolymers	-
+III	1855162	C	CT	1855162	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3597 (DP 278); Illumina 102 of 112 reads carry the allele; ONT undercalls homopolymers	-
+III	1855620	G	GA	1855620	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3621 (DP 290); Illumina 167 of 174 reads carry the allele; ONT undercalls homopolymers	-
+III	1856379	T	TA	1856379	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2833 (DP 300); Illumina 180 of 187 reads carry the allele; ONT undercalls homopolymers	-
+III	1857100	T	TA	1857100	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3054 (DP 298); Illumina 110 of 117 reads carry the allele; ONT undercalls homopolymers	-
+II	1347916	C	CT	1347916	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2547 (DP 318); Illumina 64 of 66 reads carry the allele; ONT undercalls homopolymers	-
+II	1771603	G	GA	1771603	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.1152 (DP 330); Illumina 138 of 164 reads carry the allele; ONT undercalls homopolymers	-
+II	2059938	C	CT	2059938	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3206 (DP 315); Illumina 175 of 198 reads carry the allele; ONT undercalls homopolymers	-
+II	2060229	C	CT	2060229	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2051 (DP 312); Illumina 108 of 123 reads carry the allele; ONT undercalls homopolymers	-
+II	2060383	C	CA	2060383	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2628 (DP 312); Illumina 133 of 134 reads carry the allele; ONT undercalls homopolymers	-
+II	2107132	T	TA	2107132	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2794 (DP 315); Illumina 13 of 14 reads carry the allele; ONT undercalls homopolymers	-
+II	2108155	C	CT	2108155	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.1914 (DP 303); Illumina 13 of 13 reads carry the allele; ONT undercalls homopolymers	-
+II	2119139	G	GT	2119139	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3455 (DP 382); Illumina 159 of 165 reads carry the allele; ONT undercalls homopolymers	-
+II	2122991	T	TG	2122991	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3764 (DP 356); Illumina 164 of 190 reads carry the allele; ONT undercalls homopolymers	-
+II	2258103	A	AT	2258103	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3228 (DP 347); Illumina 9 of 9 reads carry the allele; ONT undercalls homopolymers	-
+II	2443810	C	CG	2443810	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3311 (DP 305); Illumina 5 of 5 reads carry the allele; ONT undercalls homopolymers	-
+II	2455721	C	CA	2455721	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.314 (DP 293); Illumina 120 of 132 reads carry the allele; ONT undercalls homopolymers	-
+II	2526980	A	AT	2526980	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.3272 (DP 324); Illumina 125 of 133 reads carry the allele; ONT undercalls homopolymers	-
+II	2527694	G	GA	2527694	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.2618 (DP 340); Illumina 133 of 143 reads carry the allele; ONT undercalls homopolymers	-
+II	2528590	C	CT	2528590	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3381 (DP 349); Illumina 104 of 109 reads carry the allele; ONT undercalls homopolymers	-
+II	2529184	A	AT	2529184	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2595 (DP 343); Illumina 168 of 178 reads carry the allele; ONT undercalls homopolymers	-
+II	2530616	T	TA	2530616	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.3121 (DP 330); Illumina 111 of 124 reads carry the allele; ONT undercalls homopolymers	-
+II	2730437	A	AT	2730437	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.2673 (DP 318); Illumina 167 of 174 reads carry the allele; ONT undercalls homopolymers	-
+II	2838087	C	CA	2838087	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3773 (DP 326); Illumina 184 of 193 reads carry the allele; ONT undercalls homopolymers	-
+II	2860443	A	AT	2860443	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.242 (DP 281); Illumina 192 of 200 reads carry the allele; ONT undercalls homopolymers	-
+II	3007735	G	GT	3007735	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3523 (DP 298); Illumina 155 of 168 reads carry the allele; ONT undercalls homopolymers	-
+II	3691221	C	CA	3691221	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3508 (DP 305); Illumina 183 of 197 reads carry the allele; ONT undercalls homopolymers	-
+II	3692102	C	CT	3692102	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3439 (DP 314); Illumina 158 of 169 reads carry the allele; ONT undercalls homopolymers	-
+II	3947206	C	CA	3947206	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2211 (DP 303); Illumina 86 of 89 reads carry the allele; ONT undercalls homopolymers	-
+II	3947231	G	GA	3947231	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2277 (DP 303); Illumina 89 of 94 reads carry the allele; ONT undercalls homopolymers	-
+II	3947652	G	GT	3947652	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2165 (DP 291); Illumina 33 of 34 reads carry the allele; ONT undercalls homopolymers	-
+II	80681	C	CT	80681	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.204 (DP 348); Illumina 274 of 286 reads carry the allele; ONT undercalls homopolymers	-
+II	80706	C	CT	80706	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2923 (DP 349); Illumina 237 of 256 reads carry the allele; ONT undercalls homopolymers	-
+II	163909	A	AT	163909	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2154 (DP 325); Illumina 189 of 200 reads carry the allele; ONT undercalls homopolymers	-
+II	166116	A	AG	166116	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3524 (DP 349); Illumina 137 of 147 reads carry the allele; ONT undercalls homopolymers	-
+II	167655	G	GC	167655	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.284 (DP 331); Illumina 171 of 191 reads carry the allele; ONT undercalls homopolymers	-
+II	441314	G	GA	441314	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.223 (DP 296); Illumina 151 of 166 reads carry the allele; ONT undercalls homopolymers	-
+II	466468	A	AT	466468	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2058 (DP 345); Illumina 37 of 40 reads carry the allele; ONT undercalls homopolymers	-
+II	467239	G	GA	467239	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2808 (DP 349); Illumina 113 of 124 reads carry the allele; ONT undercalls homopolymers	-
+II	467330	G	GT	467330	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.3179 (DP 346); Illumina 29 of 29 reads carry the allele; ONT undercalls homopolymers	-
+II	467580	T	TG	467580	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2054 (DP 336); Illumina 28 of 28 reads carry the allele; ONT undercalls homopolymers	-
+II	472498	G	GA	472498	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2405 (DP 341); Illumina 181 of 196 reads carry the allele; ONT undercalls homopolymers	-
+II	519231	A	AT	519231	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3366 (DP 306); Illumina 199 of 200 reads carry the allele; ONT undercalls homopolymers	-
+II	642684	A	AC	642684	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2336 (DP 304); Illumina 8 of 8 reads carry the allele; ONT undercalls homopolymers	-
+II	695384	C	CA	695384	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3013 (DP 312); Illumina 190 of 205 reads carry the allele; ONT undercalls homopolymers	-
+II	4084054	C	CG	4084054	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2239 (DP 335); Illumina 205 of 220 reads carry the allele; ONT undercalls homopolymers	-
+II	5019974	T	TC	5019974	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.247 (DP 332); Illumina 83 of 92 reads carry the allele; ONT undercalls homopolymers	-
+II	5028015	A	AG	5028015	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3069 (DP 303); Illumina 73 of 91 reads carry the allele; ONT undercalls homopolymers	-
+II	5028535	T	TG	5028535	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2222 (DP 306); Illumina 10 of 12 reads carry the allele; ONT undercalls homopolymers	-
+II	5031334	T	TC	5031334	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.314 (DP 328); Illumina 80 of 85 reads carry the allele; ONT undercalls homopolymers	-
+II	5194863	C	CT	5194863	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.1806 (DP 310); Illumina 180 of 192 reads carry the allele; ONT undercalls homopolymers	-
+II	5243975	T	TG	5243975	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2444 (DP 315); Illumina 14 of 17 reads carry the allele; ONT undercalls homopolymers	-
+II	5247091	T	TC	5247091	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2355 (DP 327); Illumina 19 of 21 reads carry the allele; ONT undercalls homopolymers	-
+II	5247652	T	TC	5247652	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.287 (DP 324); Illumina 77 of 85 reads carry the allele; ONT undercalls homopolymers	-
+II	5449260	C	CT	5449260	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.2075 (DP 347); Illumina 12 of 13 reads carry the allele; ONT undercalls homopolymers	-
+II	5476066	A	AC	5476066	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2848 (DP 302); Illumina 201 of 216 reads carry the allele; ONT undercalls homopolymers	-
+II	5478069	C	CG	5478069	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.1567 (DP 319); Illumina 163 of 169 reads carry the allele; ONT undercalls homopolymers	-
+II	5486368	A	AC	5486368	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2069 (DP 377); Illumina 186 of 203 reads carry the allele; ONT undercalls homopolymers	-
+II	5510085	G	GT	5510085	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2173 (DP 313); Illumina 81 of 89 reads carry the allele; ONT undercalls homopolymers	-
+II	5602048	G	GA	5602048	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.2186 (DP 334); Illumina 7 of 7 reads carry the allele; ONT undercalls homopolymers	-
+II	5928266	G	GA	5928266	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2061 (DP 330); Illumina 52 of 57 reads carry the allele; ONT undercalls homopolymers	-
+II	5933066	G	GA	5933066	core Clair3 PASS small indel, homopolymer run 7; ONT AF 0.0533 (DP 319); Illumina 48 of 49 reads carry the allele; ONT undercalls homopolymers	-
+II	5934033	C	CT	5934033	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2978 (DP 319); Illumina 22 of 24 reads carry the allele; ONT undercalls homopolymers	-
+II	5993772	C	CT	5993772	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2454 (DP 326); Illumina 198 of 213 reads carry the allele; ONT undercalls homopolymers	-
+II	6053626	C	CT	6053626	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2521 (DP 353); Illumina 161 of 174 reads carry the allele; ONT undercalls homopolymers	-
+II	6158264	A	AG	6158264	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3097 (DP 310); Illumina 147 of 181 reads carry the allele; ONT undercalls homopolymers	-
+II	6292144	C	CT	6292144	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3636 (DP 330); Illumina 147 of 173 reads carry the allele; ONT undercalls homopolymers	-
+II	6295591	C	CA	6295591	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3529 (DP 340); Illumina 123 of 133 reads carry the allele; ONT undercalls homopolymers	-
+II	6909723	G	GC	6909723	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.302 (DP 298); Illumina 155 of 166 reads carry the allele; ONT undercalls homopolymers	-
+II	7397875	G	GA	7397875	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2249 (DP 338); Illumina 121 of 137 reads carry the allele; ONT undercalls homopolymers	-
+II	7492769	C	CA	7492769	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.1935 (DP 336); Illumina 133 of 141 reads carry the allele; ONT undercalls homopolymers	-
+II	7497788	C	CA	7497788	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2433 (DP 337); Illumina 118 of 135 reads carry the allele; ONT undercalls homopolymers	-
+II	7539601	T	TC	7539601	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3505 (DP 331); Illumina 105 of 118 reads carry the allele; ONT undercalls homopolymers	-
+II	7540588	C	CTT	7540588	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.1291 (DP 333); Illumina 55 of 57 reads carry the allele; ONT undercalls homopolymers	-
+II	7541049	C	CT	7541049	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.29 (DP 331); Illumina 87 of 91 reads carry the allele; ONT undercalls homopolymers	-
+II	7543541	G	GA	7543541	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.1976 (DP 329); Illumina 14 of 14 reads carry the allele; ONT undercalls homopolymers	-
+II	7543692	T	TAA	7543692	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.1157 (DP 337); Illumina 18 of 19 reads carry the allele; ONT undercalls homopolymers	-
+II	7544681	T	TG	7544681	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3237 (DP 346); Illumina 120 of 137 reads carry the allele; ONT undercalls homopolymers	-
+II	7886037	C	CT	7886037	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2861 (DP 353); Illumina 5 of 5 reads carry the allele; ONT undercalls homopolymers	-
+II	7969031	T	TC	7969031	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.287 (DP 345); Illumina 206 of 229 reads carry the allele; ONT undercalls homopolymers	-
+II	8369015	C	CA	8369015	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2837 (DP 289); Illumina 184 of 197 reads carry the allele; ONT undercalls homopolymers	-
+II	8381763	A	AT	8381763	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2025 (DP 321); Illumina 162 of 172 reads carry the allele; ONT undercalls homopolymers	-
+II	8427730	T	TA	8427730	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3216 (DP 342); Illumina 103 of 105 reads carry the allele; ONT undercalls homopolymers	-
+II	8433614	C	CAA	8433614	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2444 (DP 311); Illumina 149 of 157 reads carry the allele; ONT undercalls homopolymers	-
+II	8618498	C	CT	8618498	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2725 (DP 389); Illumina 199 of 207 reads carry the allele; ONT undercalls homopolymers	-
+II	8618635	C	CT	8618635	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2157 (DP 394); Illumina 190 of 202 reads carry the allele; ONT undercalls homopolymers	-
+II	8813357	G	GTT	8813357	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2161 (DP 310); Illumina 169 of 181 reads carry the allele; ONT undercalls homopolymers	-
+II	8846633	A	AG	8846633	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.239 (DP 318); Illumina 120 of 146 reads carry the allele; ONT undercalls homopolymers	-
+IV	10248510	T	TAA	10248510	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2207 (DP 299); Illumina 219 of 233 reads carry the allele; ONT undercalls homopolymers	-
+IV	10519716	G	GT	10519716	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.1867 (DP 316); Illumina 168 of 177 reads carry the allele; ONT undercalls homopolymers	-
+IV	10589535	T	TC	10589535	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2727 (DP 330); Illumina 220 of 241 reads carry the allele; ONT undercalls homopolymers	-
+IV	10614994	A	AC	10614994	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2615 (DP 348); Illumina 202 of 221 reads carry the allele; ONT undercalls homopolymers	-
+IV	10769166	T	TC	10769166	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3097 (DP 339); Illumina 12 of 13 reads carry the allele; ONT undercalls homopolymers	-
+IV	10769185	T	TA	10769185	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2676 (DP 340); Illumina 12 of 12 reads carry the allele; ONT undercalls homopolymers	-
+IV	10805018	A	AG	10805018	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.237 (DP 346); Illumina 191 of 209 reads carry the allele; ONT undercalls homopolymers	-
+IV	10954436	G	GC	10954436	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2507 (DP 335); Illumina 22 of 23 reads carry the allele; ONT undercalls homopolymers	-
+IV	10955220	G	GA	10955220	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.2652 (DP 313); Illumina 63 of 65 reads carry the allele; ONT undercalls homopolymers	-
+IV	10972121	C	CA	10972121	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3092 (DP 304); Illumina 30 of 31 reads carry the allele; ONT undercalls homopolymers	-
+IV	10981526	G	GT	10981526	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.2658 (DP 301); Illumina 40 of 40 reads carry the allele; ONT undercalls homopolymers	-
+IV	10982313	C	CG	10982313	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2577 (DP 326); Illumina 283 of 291 reads carry the allele; ONT undercalls homopolymers	-
+IV	11051555	C	CT	11051555	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2463 (DP 337); Illumina 126 of 138 reads carry the allele; ONT undercalls homopolymers	-
+IV	11054058	A	ATTTT	11054058	core Clair3 PASS small indel, homopolymer run 9; ONT AF 0.1277 (DP 329); Illumina 152 of 170 reads carry the allele; ONT undercalls homopolymers	-
+IV	11056713	T	TA	11056713	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.307 (DP 342); Illumina 180 of 206 reads carry the allele; ONT undercalls homopolymers	-
+IV	11109985	A	AG	11109985	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3207 (DP 368); Illumina 142 of 158 reads carry the allele; ONT undercalls homopolymers	-
+IV	1945905	T	TA	1945905	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.25 (DP 328); Illumina 28 of 29 reads carry the allele; ONT undercalls homopolymers	-
+IV	1958928	C	CA	1958928	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2476 (DP 319); Illumina 71 of 73 reads carry the allele; ONT undercalls homopolymers	-
+IV	1959374	G	GT	1959374	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2239 (DP 326); Illumina 47 of 53 reads carry the allele; ONT undercalls homopolymers	-
+IV	2122935	C	CA	2122935	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3365 (DP 318); Illumina 194 of 208 reads carry the allele; ONT undercalls homopolymers	-
+IV	2671729	A	AG	2671729	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.207 (DP 314); Illumina 80 of 91 reads carry the allele; ONT undercalls homopolymers	-
+IV	2882644	T	TA	2882644	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.307 (DP 355); Illumina 171 of 180 reads carry the allele; ONT undercalls homopolymers	-
+IV	3000828	G	GT	3000828	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2 (DP 345); Illumina 114 of 122 reads carry the allele; ONT undercalls homopolymers	-
+IV	3512455	A	AG	3512455	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.25 (DP 332); Illumina 54 of 62 reads carry the allele; ONT undercalls homopolymers	-
+IV	3810927	T	TAA	3810927	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2291 (DP 358); Illumina 140 of 165 reads carry the allele; ONT undercalls homopolymers	-
+IV	3824682	T	TA	3824682	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.226 (DP 354); Illumina 223 of 249 reads carry the allele; ONT undercalls homopolymers	-
+IV	4152372	T	TAA	4152372	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2151 (DP 358); Illumina 51 of 59 reads carry the allele; ONT undercalls homopolymers	-
+IV	4963831	C	CA	4963831	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.2315 (DP 337); Illumina 162 of 170 reads carry the allele; ONT undercalls homopolymers	-
+IV	4964365	C	CT	4964365	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.25 (DP 348); Illumina 146 of 153 reads carry the allele; ONT undercalls homopolymers	-
+IV	4964501	A	AT	4964501	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.2413 (DP 344); Illumina 174 of 177 reads carry the allele; ONT undercalls homopolymers	-
+IV	5041661	G	GT	5041661	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2523 (DP 321); Illumina 144 of 151 reads carry the allele; ONT undercalls homopolymers	-
+IV	5254727	C	CA	5254727	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.1815 (DP 336); Illumina 16 of 17 reads carry the allele; ONT undercalls homopolymers	-
+IV	5567384	C	CA	5567384	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2448 (DP 290); Illumina 46 of 52 reads carry the allele; ONT undercalls homopolymers	-
+IV	5570333	T	TA	5570333	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.309 (DP 301); Illumina 17 of 18 reads carry the allele; ONT undercalls homopolymers	-
+IV	5572505	C	CT	5572505	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3312 (DP 311); Illumina 159 of 185 reads carry the allele; ONT undercalls homopolymers	-
+IV	5573225	G	GT	5573225	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2573 (DP 307); Illumina 149 of 159 reads carry the allele; ONT undercalls homopolymers	-
+IV	5573964	G	GT	5573964	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.1839 (DP 299); Illumina 163 of 166 reads carry the allele; ONT undercalls homopolymers	-
+IV	49940	C	CA	49940	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.231 (DP 368); Illumina 116 of 119 reads carry the allele; ONT undercalls homopolymers	-
+IV	50871	A	AG	50871	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3151 (DP 365); Illumina 107 of 111 reads carry the allele; ONT undercalls homopolymers	-
+IV	50973	C	CT	50973	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2896 (DP 366); Illumina 272 of 288 reads carry the allele; ONT undercalls homopolymers	-
+IV	51124	C	CA	51124	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3269 (DP 364); Illumina 29 of 30 reads carry the allele; ONT undercalls homopolymers	-
+IV	53665	C	CA	53665	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.139 (DP 331); Illumina 280 of 309 reads carry the allele; ONT undercalls homopolymers	-
+IV	55013	C	CT	55013	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3802 (DP 334); Illumina 259 of 264 reads carry the allele; ONT undercalls homopolymers	-
+IV	99741	C	CT	99741	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.1694 (DP 360); Illumina 309 of 321 reads carry the allele; ONT undercalls homopolymers	-
+IV	100406	G	GA	100406	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3472 (DP 360); Illumina 166 of 167 reads carry the allele; ONT undercalls homopolymers	-
+IV	134102	T	TA	134102	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.254 (DP 374); Illumina 186 of 200 reads carry the allele; ONT undercalls homopolymers	-
+IV	232404	C	CG	232404	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2149 (DP 349); Illumina 146 of 153 reads carry the allele; ONT undercalls homopolymers	-
+IV	232561	G	GA	232561	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.159 (DP 346); Illumina 193 of 197 reads carry the allele; ONT undercalls homopolymers	-
+IV	232606	C	CA	232606	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.1931 (DP 347); Illumina 145 of 155 reads carry the allele; ONT undercalls homopolymers	-
+IV	326696	G	GT	326696	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2161 (DP 347); Illumina 248 of 282 reads carry the allele; ONT undercalls homopolymers	-
+IV	334416	G	GT	334416	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.25 (DP 344); Illumina 200 of 232 reads carry the allele; ONT undercalls homopolymers	-
+IV	595057	T	TA	595057	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.1871 (DP 342); Illumina 245 of 263 reads carry the allele; ONT undercalls homopolymers	-
+IV	749381	C	CA	749381	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2816 (DP 309); Illumina 179 of 186 reads carry the allele; ONT undercalls homopolymers	-
+IV	947439	T	TC	947439	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.1353 (DP 303); Illumina 190 of 210 reads carry the allele; ONT undercalls homopolymers	-
+IV	5635087	G	GT	5635087	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2126 (DP 348); Illumina 22 of 23 reads carry the allele; ONT undercalls homopolymers	-
+IV	6480272	C	CA	6480272	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2557 (DP 352); Illumina 85 of 97 reads carry the allele; ONT undercalls homopolymers	-
+IV	6481428	T	TG	6481428	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.1971 (DP 350); Illumina 35 of 43 reads carry the allele; ONT undercalls homopolymers	-
+IV	6482096	C	CA	6482096	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3314 (DP 353); Illumina 70 of 76 reads carry the allele; ONT undercalls homopolymers	-
+IV	6482321	C	CT	6482321	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3152 (DP 349); Illumina 67 of 72 reads carry the allele; ONT undercalls homopolymers	-
+IV	6543181	G	GA	6543181	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.25 (DP 360); Illumina 187 of 206 reads carry the allele; ONT undercalls homopolymers	-
+IV	6563664	C	CT	6563664	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2751 (DP 349); Illumina 5 of 5 reads carry the allele; ONT undercalls homopolymers	-
+IV	6563683	C	CG	6563683	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3077 (DP 351); Illumina 6 of 6 reads carry the allele; ONT undercalls homopolymers	-
+IV	6654686	C	CT	6654686	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3061 (DP 330); Illumina 174 of 196 reads carry the allele; ONT undercalls homopolymers	-
+IV	7414963	C	CT	7414963	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2516 (DP 322); Illumina 16 of 19 reads carry the allele; ONT undercalls homopolymers	-
+IV	7567069	C	CA	7567069	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3662 (DP 314); Illumina 18 of 20 reads carry the allele; ONT undercalls homopolymers	-
+IV	7567341	C	CT	7567341	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.327 (DP 315); Illumina 51 of 54 reads carry the allele; ONT undercalls homopolymers	-
+IV	7570998	G	GTT	7570998	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.261 (DP 318); Illumina 140 of 141 reads carry the allele; ONT undercalls homopolymers	-
+IV	7572072	G	GT	7572072	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3271 (DP 321); Illumina 34 of 36 reads carry the allele; ONT undercalls homopolymers	-
+IV	7656096	C	CA	7656096	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3411 (DP 343); Illumina 158 of 167 reads carry the allele; ONT undercalls homopolymers	-
+IV	7806049	C	CT	7806049	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2783 (DP 345); Illumina 18 of 18 reads carry the allele; ONT undercalls homopolymers	-
+IV	7935311	G	GT	7935311	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2428 (DP 313); Illumina 94 of 94 reads carry the allele; ONT undercalls homopolymers	-
+IV	8004130	C	CG	8004130	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2843 (DP 313); Illumina 29 of 32 reads carry the allele; ONT undercalls homopolymers	-
+IV	8006843	G	GC	8006843	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2285 (DP 302); Illumina 28 of 30 reads carry the allele; ONT undercalls homopolymers	-
+IV	8007031	G	GC	8007031	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2824 (DP 301); Illumina 44 of 47 reads carry the allele; ONT undercalls homopolymers	-
+IV	8007074	A	AC	8007074	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2748 (DP 302); Illumina 49 of 55 reads carry the allele; ONT undercalls homopolymers	-
+IV	8047873	T	TAA	8047873	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2147 (DP 340); Illumina 130 of 143 reads carry the allele; ONT undercalls homopolymers	-
+IV	8086620	C	CT	8086620	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3089 (DP 314); Illumina 79 of 88 reads carry the allele; ONT undercalls homopolymers	-
+IV	8104537	T	TA	8104537	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.3116 (DP 353); Illumina 100 of 106 reads carry the allele; ONT undercalls homopolymers	-
+IV	8106916	G	GT	8106916	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.3109 (DP 341); Illumina 192 of 213 reads carry the allele; ONT undercalls homopolymers	-
+IV	8111867	G	GA	8111867	core Clair3 PASS small indel, homopolymer run 7; ONT AF 0.059 (DP 339); Illumina 162 of 180 reads carry the allele; ONT undercalls homopolymers	-
+IV	8134571	C	CT	8134571	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3111 (DP 360); Illumina 217 of 228 reads carry the allele; ONT undercalls homopolymers	-
+IV	8260862	C	CA	8260862	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.163 (DP 362); Illumina 5 of 5 reads carry the allele; ONT undercalls homopolymers	-
+IV	8310698	G	GA	8310698	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2636 (DP 330); Illumina 10 of 10 reads carry the allele; ONT undercalls homopolymers	-
+IV	8310729	C	CT	8310729	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3262 (DP 325); Illumina 10 of 10 reads carry the allele; ONT undercalls homopolymers	-
+IV	8311538	T	TA	8311538	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2667 (DP 330); Illumina 181 of 188 reads carry the allele; ONT undercalls homopolymers	-
+IV	8311898	C	CA	8311898	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2976 (DP 336); Illumina 38 of 43 reads carry the allele; ONT undercalls homopolymers	-
+IV	8312139	T	TA	8312139	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2997 (DP 337); Illumina 48 of 58 reads carry the allele; ONT undercalls homopolymers	-
+IV	8312546	C	CA	8312546	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.1802 (DP 333); Illumina 163 of 170 reads carry the allele; ONT undercalls homopolymers	-
+IV	8320865	C	CT	8320865	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2761 (DP 326); Illumina 12 of 12 reads carry the allele; ONT undercalls homopolymers	-
+IV	8322173	C	CTT	8322173	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.1171 (DP 333); Illumina 91 of 103 reads carry the allele; ONT undercalls homopolymers	-
+IV	8322957	G	GT	8322957	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3343 (DP 338); Illumina 97 of 98 reads carry the allele; ONT undercalls homopolymers	-
+IV	8436997	T	TG	8436997	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2623 (DP 324); Illumina 70 of 74 reads carry the allele; ONT undercalls homopolymers	-
+IV	8437955	T	TG	8437955	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2031 (DP 320); Illumina 160 of 165 reads carry the allele; ONT undercalls homopolymers	-
+IV	8438315	T	TG	8438315	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.279 (DP 319); Illumina 146 of 161 reads carry the allele; ONT undercalls homopolymers	-
+IV	8438844	C	CT	8438844	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3077 (DP 325); Illumina 174 of 185 reads carry the allele; ONT undercalls homopolymers	-
+IV	8446040	C	CA	8446040	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3333 (DP 324); Illumina 56 of 57 reads carry the allele; ONT undercalls homopolymers	-
+IV	8449880	C	CA	8449880	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2722 (DP 316); Illumina 32 of 35 reads carry the allele; ONT undercalls homopolymers	-
+IV	8450072	G	GT	8450072	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3797 (DP 316); Illumina 69 of 79 reads carry the allele; ONT undercalls homopolymers	-
+IV	8450086	A	AT	8450086	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2429 (DP 317); Illumina 66 of 69 reads carry the allele; ONT undercalls homopolymers	-
+IV	8663548	C	CT	8663548	core Clair3 PASS small indel, homopolymer run 7; ONT AF 0.1346 (DP 364); Illumina 40 of 43 reads carry the allele; ONT undercalls homopolymers	-
+IV	8678653	C	CT	8678653	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2582 (DP 306); Illumina 69 of 76 reads carry the allele; ONT undercalls homopolymers	-
+IV	8678672	C	CG	8678672	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3399 (DP 306); Illumina 78 of 91 reads carry the allele; ONT undercalls homopolymers	-
+IV	8727957	A	AT	8727957	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.3455 (DP 330); Illumina 172 of 186 reads carry the allele; ONT undercalls homopolymers	-
+IV	8735030	A	AT	8735030	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.3371 (DP 350); Illumina 171 of 179 reads carry the allele; ONT undercalls homopolymers	-
+IV	8765942	A	AC	8765942	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2249 (DP 338); Illumina 203 of 226 reads carry the allele; ONT undercalls homopolymers	-
+IV	8837643	A	AC	8837643	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2463 (DP 341); Illumina 173 of 199 reads carry the allele; ONT undercalls homopolymers	-
+IV	8882166	C	CA	8882166	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3063 (DP 333); Illumina 213 of 218 reads carry the allele; ONT undercalls homopolymers	-
+IV	8882512	G	GT	8882512	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2229 (DP 332); Illumina 214 of 233 reads carry the allele; ONT undercalls homopolymers	-
+IV	8883257	T	TA	8883257	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.1711 (DP 339); Illumina 226 of 234 reads carry the allele; ONT undercalls homopolymers	-
+IV	8920511	A	AT	8920511	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2024 (DP 331); Illumina 101 of 105 reads carry the allele; ONT undercalls homopolymers	-
+IV	9001992	T	TA	9001992	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2613 (DP 333); Illumina 118 of 129 reads carry the allele; ONT undercalls homopolymers	-
+IV	9027168	G	GA	9027168	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2225 (DP 355); Illumina 95 of 117 reads carry the allele; ONT undercalls homopolymers	-
+IV	9119517	T	TC	9119517	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.305 (DP 341); Illumina 194 of 221 reads carry the allele; ONT undercalls homopolymers	-
+IV	9119536	T	TA	9119536	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2405 (DP 341); Illumina 191 of 200 reads carry the allele; ONT undercalls homopolymers	-
+IV	9174365	A	AT	9174365	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2154 (DP 311); Illumina 125 of 143 reads carry the allele; ONT undercalls homopolymers	-
+IV	9176859	A	AT	9176859	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2945 (DP 343); Illumina 118 of 121 reads carry the allele; ONT undercalls homopolymers	-
+IV	9259307	C	CT	9259307	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2898 (DP 314); Illumina 197 of 210 reads carry the allele; ONT undercalls homopolymers	-
+IV	9367655	T	TA	9367655	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2762 (DP 315); Illumina 180 of 194 reads carry the allele; ONT undercalls homopolymers	-
+IV	9381312	G	GT	9381312	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3182 (DP 330); Illumina 228 of 242 reads carry the allele; ONT undercalls homopolymers	-
+IV	9501249	A	AG	9501249	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2704 (DP 355); Illumina 95 of 97 reads carry the allele; ONT undercalls homopolymers	-
+IV	9501438	C	CT	9501438	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2563 (DP 359); Illumina 45 of 55 reads carry the allele; ONT undercalls homopolymers	-
+IV	9612119	C	CT	9612119	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.186 (DP 344); Illumina 138 of 159 reads carry the allele; ONT undercalls homopolymers	-
+IV	9612149	T	TA	9612149	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2832 (DP 346); Illumina 155 of 166 reads carry the allele; ONT undercalls homopolymers	-
+IV	9627455	C	CT	9627455	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2861 (DP 360); Illumina 182 of 203 reads carry the allele; ONT undercalls homopolymers	-
+IV	9631163	C	CA	9631163	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2936 (DP 327); Illumina 144 of 159 reads carry the allele; ONT undercalls homopolymers	-
+IV	9634839	G	GTT	9634839	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2778 (DP 306); Illumina 7 of 7 reads carry the allele; ONT undercalls homopolymers	-
+IV	9652872	C	CA	9652872	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.1636 (DP 330); Illumina 53 of 54 reads carry the allele; ONT undercalls homopolymers	-
+IV	9915755	C	CT	9915755	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3376 (DP 311); Illumina 17 of 20 reads carry the allele; ONT undercalls homopolymers	-
+IV	10055956	C	CT	10055956	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2663 (DP 338); Illumina 212 of 236 reads carry the allele; ONT undercalls homopolymers	-
+IV	10155030	T	TA	10155030	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3273 (DP 330); Illumina 178 of 187 reads carry the allele; ONT undercalls homopolymers	-
+IV	10155380	C	CT	10155380	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3006 (DP 336); Illumina 138 of 149 reads carry the allele; ONT undercalls homopolymers	-
+IV	10162170	C	CG	10162170	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3055 (DP 311); Illumina 155 of 170 reads carry the allele; ONT undercalls homopolymers	-
+IV	10163527	C	CG	10163527	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3117 (DP 324); Illumina 68 of 70 reads carry the allele; ONT undercalls homopolymers	-
+IV	10163602	A	AG	10163602	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3065 (DP 323); Illumina 127 of 132 reads carry the allele; ONT undercalls homopolymers	-
+IV	10165303	C	CT	10165303	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.1952 (DP 333); Illumina 102 of 105 reads carry the allele; ONT undercalls homopolymers	-
+IV	993055	G	GA	993055	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2819 (DP 298); Illumina 181 of 186 reads carry the allele; ONT undercalls homopolymers	-
+IV	1011589	G	GA	1011589	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3463 (DP 309); Illumina 104 of 105 reads carry the allele; ONT undercalls homopolymers	-
+IV	1011691	T	TA	1011691	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3981 (DP 314); Illumina 124 of 143 reads carry the allele; ONT undercalls homopolymers	-
+IV	1013067	T	TA	1013067	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3302 (DP 315); Illumina 161 of 183 reads carry the allele; ONT undercalls homopolymers	-
+IV	1013373	T	TA	1013373	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2452 (DP 310); Illumina 167 of 186 reads carry the allele; ONT undercalls homopolymers	-
+IV	1554430	T	TA	1554430	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.1987 (DP 312); Illumina 152 of 171 reads carry the allele; ONT undercalls homopolymers	-
+IV	1666018	G	GA	1666018	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.2147 (DP 326); Illumina 195 of 200 reads carry the allele; ONT undercalls homopolymers	-
+IV	1666646	C	CA	1666646	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3415 (DP 328); Illumina 144 of 151 reads carry the allele; ONT undercalls homopolymers	-
+IV	1694187	G	GT	1694187	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2362 (DP 309); Illumina 162 of 171 reads carry the allele; ONT undercalls homopolymers	-
+IV	1701251	G	GT	1701251	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2053 (DP 302); Illumina 226 of 237 reads carry the allele; ONT undercalls homopolymers	-
+IV	1813576	C	CA	1813576	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2326 (DP 331); Illumina 105 of 121 reads carry the allele; ONT undercalls homopolymers	-
+IV	1842082	C	CAA	1842082	core Clair3 PASS small indel, homopolymer run 7; ONT AF 0.1246 (DP 329); Illumina 100 of 107 reads carry the allele; ONT undercalls homopolymers	-
+I	1051232	A	AG	1051232	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3072 (DP 306); Illumina 40 of 42 reads carry the allele; ONT undercalls homopolymers	-
+I	1062506	C	CT	1062506	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2284 (DP 324); Illumina 53 of 56 reads carry the allele; ONT undercalls homopolymers	-
+I	1139130	T	TC	1139130	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2615 (DP 348); Illumina 145 of 163 reads carry the allele; ONT undercalls homopolymers	-
+I	1196086	C	CT	1196086	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2896 (DP 297); Illumina 150 of 163 reads carry the allele; ONT undercalls homopolymers	-
+I	1196119	C	CT	1196119	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3792 (DP 298); Illumina 153 of 164 reads carry the allele; ONT undercalls homopolymers	-
+I	1207547	C	CT	1207547	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2236 (DP 331); Illumina 192 of 198 reads carry the allele; ONT undercalls homopolymers	-
+I	1210572	A	AG	1210572	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.292 (DP 339); Illumina 113 of 126 reads carry the allele; ONT undercalls homopolymers	-
+I	1224425	C	CT	1224425	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.236 (DP 322); Illumina 175 of 183 reads carry the allele; ONT undercalls homopolymers	-
+I	1235239	C	CA	1235239	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3613 (DP 357); Illumina 102 of 116 reads carry the allele; ONT undercalls homopolymers	-
+I	1235277	G	GA	1235277	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.1549 (DP 355); Illumina 201 of 213 reads carry the allele; ONT undercalls homopolymers	-
+I	1235372	T	TA	1235372	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.2303 (DP 356); Illumina 182 of 183 reads carry the allele; ONT undercalls homopolymers	-
+I	1460719	A	AT	1460719	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3333 (DP 336); Illumina 209 of 217 reads carry the allele; ONT undercalls homopolymers	-
+I	1531198	G	GA	1531198	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.329 (DP 307); Illumina 197 of 221 reads carry the allele; ONT undercalls homopolymers	-
+I	1880842	G	GT	1880842	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2273 (DP 308); Illumina 15 of 15 reads carry the allele; ONT undercalls homopolymers	-
+I	2058929	G	GT	2058929	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.269 (DP 342); Illumina 123 of 130 reads carry the allele; ONT undercalls homopolymers	-
+I	2059726	A	AT	2059726	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.244 (DP 336); Illumina 109 of 119 reads carry the allele; ONT undercalls homopolymers	-
+I	2243574	T	TAA	2243574	core Clair3 PASS small indel, homopolymer run 7; ONT AF 0.138 (DP 326); Illumina 133 of 148 reads carry the allele; ONT undercalls homopolymers	-
+I	2255958	C	CT	2255958	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.236 (DP 322); Illumina 195 of 208 reads carry the allele; ONT undercalls homopolymers	-
+I	2278103	C	CG	2278103	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.1896 (DP 327); Illumina 129 of 134 reads carry the allele; ONT undercalls homopolymers	-
+I	2410495	G	GT	2410495	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.262 (DP 313); Illumina 96 of 104 reads carry the allele; ONT undercalls homopolymers	-
+I	2410561	G	GT	2410561	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.1474 (DP 312); Illumina 90 of 103 reads carry the allele; ONT undercalls homopolymers	-
+I	2426436	C	CT	2426436	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2607 (DP 280); Illumina 177 of 183 reads carry the allele; ONT undercalls homopolymers	-
+I	2513959	T	TA	2513959	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2957 (DP 301); Illumina 143 of 151 reads carry the allele; ONT undercalls homopolymers	-
+I	2515399	T	TG	2515399	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2857 (DP 287); Illumina 91 of 97 reads carry the allele; ONT undercalls homopolymers	-
+I	2515580	T	TC	2515580	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.256 (DP 293); Illumina 117 of 123 reads carry the allele; ONT undercalls homopolymers	-
+I	2515610	T	TC	2515610	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2329 (DP 292); Illumina 120 of 133 reads carry the allele; ONT undercalls homopolymers	-
+I	2710460	G	GA	2710460	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3264 (DP 288); Illumina 33 of 34 reads carry the allele; ONT undercalls homopolymers	-
+I	2710581	T	TA	2710581	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3082 (DP 292); Illumina 81 of 82 reads carry the allele; ONT undercalls homopolymers	-
+I	2711003	C	CT	2711003	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2544 (DP 287); Illumina 89 of 103 reads carry the allele; ONT undercalls homopolymers	-
+I	2711309	A	AC	2711309	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2158 (DP 292); Illumina 57 of 64 reads carry the allele; ONT undercalls homopolymers	-
+I	2718578	T	TC	2718578	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3344 (DP 299); Illumina 6 of 6 reads carry the allele; ONT undercalls homopolymers	-
+I	2719988	T	TC	2719988	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.223 (DP 305); Illumina 90 of 104 reads carry the allele; ONT undercalls homopolymers	-
+I	2722457	G	GT	2722457	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2676 (DP 284); Illumina 140 of 146 reads carry the allele; ONT undercalls homopolymers	-
+I	2795342	C	CG	2795342	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2197 (DP 314); Illumina 96 of 100 reads carry the allele; ONT undercalls homopolymers	-
+I	2799317	C	CT	2799317	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3213 (DP 305); Illumina 121 of 124 reads carry the allele; ONT undercalls homopolymers	-
+I	2881797	G	GT	2881797	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2611 (DP 337); Illumina 167 of 180 reads carry the allele; ONT undercalls homopolymers	-
+I	2966849	G	GT	2966849	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2788 (DP 312); Illumina 23 of 23 reads carry the allele; ONT undercalls homopolymers	-
+I	2968719	T	TA	2968719	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.307 (DP 316); Illumina 14 of 15 reads carry the allele; ONT undercalls homopolymers	-
+I	2999111	C	CT	2999111	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2338 (DP 325); Illumina 66 of 70 reads carry the allele; ONT undercalls homopolymers	-
+I	3017679	T	TC	3017679	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2607 (DP 303); Illumina 187 of 199 reads carry the allele; ONT undercalls homopolymers	-
+I	3078119	G	GT	3078119	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.28 (DP 350); Illumina 174 of 189 reads carry the allele; ONT undercalls homopolymers	-
+I	3164328	T	TA	3164328	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2484 (DP 318); Illumina 141 of 159 reads carry the allele; ONT undercalls homopolymers	-
+I	3364958	A	AT	3364958	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.1994 (DP 336); Illumina 29 of 36 reads carry the allele; ONT undercalls homopolymers	-
+I	3365101	C	CT	3365101	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2771 (DP 350); Illumina 93 of 97 reads carry the allele; ONT undercalls homopolymers	-
+I	3398345	C	CA	3398345	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2492 (DP 333); Illumina 18 of 18 reads carry the allele; ONT undercalls homopolymers	-
+I	3398486	C	CA	3398486	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.1779 (DP 326); Illumina 5 of 6 reads carry the allele; ONT undercalls homopolymers	-
+I	3494960	A	AT	3494960	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3764 (DP 364); Illumina 135 of 139 reads carry the allele; ONT undercalls homopolymers	-
+I	55736	G	GA	55736	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2187 (DP 375); Illumina 258 of 279 reads carry the allele; ONT undercalls homopolymers	-
+I	183457	C	CA	183457	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2044 (DP 318); Illumina 30 of 33 reads carry the allele; ONT undercalls homopolymers	-
+I	183903	G	GT	183903	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2082 (DP 317); Illumina 35 of 38 reads carry the allele; ONT undercalls homopolymers	-
+I	245144	A	AC	245144	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2639 (DP 360); Illumina 171 of 194 reads carry the allele; ONT undercalls homopolymers	-
+I	247251	C	CT	247251	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3141 (DP 382); Illumina 155 of 161 reads carry the allele; ONT undercalls homopolymers	-
+I	285600	A	AC	285600	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2619 (DP 336); Illumina 177 of 195 reads carry the allele; ONT undercalls homopolymers	-
+I	320096	C	CA	320096	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2578 (DP 322); Illumina 122 of 141 reads carry the allele; ONT undercalls homopolymers	-
+I	339845	G	GT	339845	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2138 (DP 318); Illumina 55 of 59 reads carry the allele; ONT undercalls homopolymers	-
+I	438612	C	CT	438612	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2758 (DP 359); Illumina 101 of 103 reads carry the allele; ONT undercalls homopolymers	-
+I	438631	C	CG	438631	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3928 (DP 359); Illumina 113 of 135 reads carry the allele; ONT undercalls homopolymers	-
+I	451208	G	GA	451208	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2419 (DP 339); Illumina 186 of 199 reads carry the allele; ONT undercalls homopolymers	-
+I	494119	G	GA	494119	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2684 (DP 339); Illumina 199 of 209 reads carry the allele; ONT undercalls homopolymers	-
+I	742635	T	TC	742635	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3343 (DP 338); Illumina 210 of 233 reads carry the allele; ONT undercalls homopolymers	-
+I	762907	G	GT	762907	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3258 (DP 356); Illumina 160 of 169 reads carry the allele; ONT undercalls homopolymers	-
+I	768974	A	AG	768974	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.1292 (DP 356); Illumina 117 of 131 reads carry the allele; ONT undercalls homopolymers	-
+I	833890	C	CT	833890	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2514 (DP 346); Illumina 126 of 133 reads carry the allele; ONT undercalls homopolymers	-
+I	949680	G	GT	949680	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.1705 (DP 352); Illumina 242 of 251 reads carry the allele; ONT undercalls homopolymers	-
+I	3968728	C	CT	3968728	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2375 (DP 341); Illumina 205 of 213 reads carry the allele; ONT undercalls homopolymers	-
+I	4440363	C	CG	4440363	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.1846 (DP 325); Illumina 160 of 179 reads carry the allele; ONT undercalls homopolymers	-
+I	4441725	T	TA	4441725	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.2559 (DP 340); Illumina 170 of 195 reads carry the allele; ONT undercalls homopolymers	-
+I	5451113	A	AC	5451113	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2948 (DP 329); Illumina 198 of 204 reads carry the allele; ONT undercalls homopolymers	-
+I	5762855	T	TA	5762855	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3088 (DP 340); Illumina 27 of 30 reads carry the allele; ONT undercalls homopolymers	-
+I	5763809	G	GT	5763809	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.1541 (DP 318); Illumina 35 of 35 reads carry the allele; ONT undercalls homopolymers	-
+I	5767241	C	CAAA	5767241	core Clair3 PASS small indel, homopolymer run 7; ONT AF 0.0224 (DP 313); Illumina 51 of 57 reads carry the allele; ONT undercalls homopolymers	-
+I	5767402	C	CA	5767402	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.1905 (DP 315); Illumina 56 of 69 reads carry the allele; ONT undercalls homopolymers	-
+I	5789210	G	GT	5789210	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3256 (DP 344); Illumina 142 of 147 reads carry the allele; ONT undercalls homopolymers	-
+I	5789486	G	GT	5789486	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.2471 (DP 348); Illumina 185 of 200 reads carry the allele; ONT undercalls homopolymers	-
+I	5791208	T	TC	5791208	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2557 (DP 352); Illumina 49 of 55 reads carry the allele; ONT undercalls homopolymers	-
+I	5799616	T	TC	5799616	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2659 (DP 331); Illumina 41 of 42 reads carry the allele; ONT undercalls homopolymers	-
+I	5803767	C	CA	5803767	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.1275 (DP 298); Illumina 32 of 33 reads carry the allele; ONT undercalls homopolymers	-
+I	5804725	G	GT	5804725	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3101 (DP 316); Illumina 17 of 21 reads carry the allele; ONT undercalls homopolymers	-
+I	5894850	G	GA	5894850	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3565 (DP 331); Illumina 180 of 186 reads carry the allele; ONT undercalls homopolymers	-
+I	5896339	C	CA	5896339	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2727 (DP 319); Illumina 218 of 226 reads carry the allele; ONT undercalls homopolymers	-
+I	5897614	T	TA	5897614	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2834 (DP 314); Illumina 144 of 151 reads carry the allele; ONT undercalls homopolymers	-
+I	5899591	T	TA	5899591	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2664 (DP 304); Illumina 186 of 206 reads carry the allele; ONT undercalls homopolymers	-
+I	5926519	C	CA	5926519	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3016 (DP 315); Illumina 114 of 117 reads carry the allele; ONT undercalls homopolymers	-
+I	6421970	C	CA	6421970	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.2848 (DP 330); Illumina 182 of 187 reads carry the allele; ONT undercalls homopolymers	-
+I	6484079	C	CA	6484079	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2727 (DP 341); Illumina 158 of 172 reads carry the allele; ONT undercalls homopolymers	-
+I	6484682	C	CT	6484682	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2436 (DP 353); Illumina 184 of 207 reads carry the allele; ONT undercalls homopolymers	-
+I	6712166	A	AT	6712166	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.2461 (DP 317); Illumina 167 of 172 reads carry the allele; ONT undercalls homopolymers	-
+I	6716622	C	CT	6716622	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2747 (DP 324); Illumina 209 of 225 reads carry the allele; ONT undercalls homopolymers	-
+I	6719611	A	AT	6719611	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.2415 (DP 323); Illumina 178 of 183 reads carry the allele; ONT undercalls homopolymers	-
+I	6993398	C	CA	6993398	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3125 (DP 336); Illumina 137 of 147 reads carry the allele; ONT undercalls homopolymers	-
+I	6998753	T	TA	6998753	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3343 (DP 353); Illumina 161 of 174 reads carry the allele; ONT undercalls homopolymers	-
+I	7227727	C	CA	7227727	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2401 (DP 329); Illumina 202 of 230 reads carry the allele; ONT undercalls homopolymers	-
+I	7244403	T	TA	7244403	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2213 (DP 375); Illumina 134 of 135 reads carry the allele; ONT undercalls homopolymers	-
+I	7753079	C	CT	7753079	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.1908 (DP 346); Illumina 143 of 153 reads carry the allele; ONT undercalls homopolymers	-
+I	7821605	T	TA	7821605	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2557 (DP 305); Illumina 137 of 143 reads carry the allele; ONT undercalls homopolymers	-
+I	7822236	A	AT	7822236	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3253 (DP 289); Illumina 146 of 180 reads carry the allele; ONT undercalls homopolymers	-
+I	7833173	C	CA	7833173	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3148 (DP 305); Illumina 151 of 159 reads carry the allele; ONT undercalls homopolymers	-
+I	7837341	T	TA	7837341	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2703 (DP 333); Illumina 146 of 155 reads carry the allele; ONT undercalls homopolymers	-
+I	7956218	A	AT	7956218	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2647 (DP 306); Illumina 8 of 10 reads carry the allele; ONT undercalls homopolymers	-
+I	7960827	C	CA	7960827	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2887 (DP 336); Illumina 49 of 50 reads carry the allele; ONT undercalls homopolymers	-
+I	7993233	C	CT	7993233	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3642 (DP 313); Illumina 60 of 61 reads carry the allele; ONT undercalls homopolymers	-
+I	8627858	G	GTT	8627858	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.1612 (DP 366); Illumina 171 of 177 reads carry the allele; ONT undercalls homopolymers	-
+I	8628272	A	AT	8628272	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2967 (DP 364); Illumina 225 of 233 reads carry the allele; ONT undercalls homopolymers	-
+I	8631840	G	GA	8631840	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2746 (DP 346); Illumina 172 of 183 reads carry the allele; ONT undercalls homopolymers	-
+I	8631980	T	TC	8631980	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2457 (DP 346); Illumina 160 of 195 reads carry the allele; ONT undercalls homopolymers	-
+I	8733220	G	GA	8733220	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3305 (DP 357); Illumina 155 of 163 reads carry the allele; ONT undercalls homopolymers	-
+I	8733647	T	TAA	8733647	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.162 (DP 358); Illumina 172 of 181 reads carry the allele; ONT undercalls homopolymers	-
+I	8749663	A	AT	8749663	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3287 (DP 356); Illumina 195 of 199 reads carry the allele; ONT undercalls homopolymers	-
+I	8761200	A	AT	8761200	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3513 (DP 353); Illumina 183 of 192 reads carry the allele; ONT undercalls homopolymers	-
+V	1085545	G	GT	1085545	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.181 (DP 326); Illumina 120 of 130 reads carry the allele; ONT undercalls homopolymers	-
+V	1164565	C	CT	1164565	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2894 (DP 311); Illumina 165 of 183 reads carry the allele; ONT undercalls homopolymers	-
+V	1167064	A	AT	1167064	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2647 (DP 306); Illumina 142 of 156 reads carry the allele; ONT undercalls homopolymers	-
+V	1169230	C	CA	1169230	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3497 (DP 306); Illumina 48 of 60 reads carry the allele; ONT undercalls homopolymers	-
+V	1187675	A	AT	1187675	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3048 (DP 315); Illumina 151 of 154 reads carry the allele; ONT undercalls homopolymers	-
+V	1231518	G	GA	1231518	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.1828 (DP 290); Illumina 138 of 149 reads carry the allele; ONT undercalls homopolymers	-
+V	1234739	G	GT	1234739	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2735 (DP 340); Illumina 171 of 177 reads carry the allele; ONT undercalls homopolymers	-
+V	1238739	C	CA	1238739	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2456 (DP 338); Illumina 210 of 214 reads carry the allele; ONT undercalls homopolymers	-
+V	1249827	G	GT	1249827	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2164 (DP 342); Illumina 157 of 166 reads carry the allele; ONT undercalls homopolymers	-
+V	1261421	C	CT	1261421	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2684 (DP 313); Illumina 184 of 198 reads carry the allele; ONT undercalls homopolymers	-
+V	1270052	C	CT	1270052	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2065 (DP 310); Illumina 144 of 159 reads carry the allele; ONT undercalls homopolymers	-
+V	1271534	G	GA	1271534	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3565 (DP 317); Illumina 198 of 213 reads carry the allele; ONT undercalls homopolymers	-
+V	1273763	G	GC	1273763	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3113 (DP 318); Illumina 51 of 58 reads carry the allele; ONT undercalls homopolymers	-
+V	1274886	C	CT	1274886	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2277 (DP 325); Illumina 145 of 153 reads carry the allele; ONT undercalls homopolymers	-
+V	1284711	A	AT	1284711	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2901 (DP 355); Illumina 153 of 166 reads carry the allele; ONT undercalls homopolymers	-
+V	1288298	C	CT	1288298	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3027 (DP 370); Illumina 139 of 155 reads carry the allele; ONT undercalls homopolymers	-
+V	1306082	T	TA	1306082	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2585 (DP 325); Illumina 200 of 205 reads carry the allele; ONT undercalls homopolymers	-
+V	1309430	A	AT	1309430	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.1531 (DP 320); Illumina 31 of 31 reads carry the allele; ONT undercalls homopolymers	-
+V	1309855	A	AG	1309855	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3625 (DP 320); Illumina 184 of 192 reads carry the allele; ONT undercalls homopolymers	-
+V	1316324	G	GA	1316324	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3013 (DP 312); Illumina 162 of 174 reads carry the allele; ONT undercalls homopolymers	-
+V	1318384	A	AT	1318384	core Clair3 PASS small indel, homopolymer run 7; ONT AF 0.0466 (DP 279); Illumina 5 of 5 reads carry the allele; ONT undercalls homopolymers	-
+V	1320251	T	TA	1320251	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.2083 (DP 312); Illumina 27 of 28 reads carry the allele; ONT undercalls homopolymers	-
+V	1328167	G	GA	1328167	core Clair3 PASS small indel, homopolymer run 9; ONT AF 0.0376 (DP 319); Illumina 32 of 39 reads carry the allele; ONT undercalls homopolymers	-
+V	1330941	C	CA	1330941	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2943 (DP 333); Illumina 147 of 165 reads carry the allele; ONT undercalls homopolymers	-
+V	1352651	C	CA	1352651	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.321 (DP 352); Illumina 178 of 199 reads carry the allele; ONT undercalls homopolymers	-
+V	1389547	C	CG	1389547	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3021 (DP 341); Illumina 187 of 195 reads carry the allele; ONT undercalls homopolymers	-
+V	1399940	A	AT	1399940	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.2585 (DP 325); Illumina 177 of 182 reads carry the allele; ONT undercalls homopolymers	-
+V	1405925	T	TG	1405925	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2928 (DP 345); Illumina 211 of 215 reads carry the allele; ONT undercalls homopolymers	-
+V	1425395	T	TA	1425395	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3235 (DP 340); Illumina 192 of 202 reads carry the allele; ONT undercalls homopolymers	-
+V	1425458	C	CT	1425458	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.173 (DP 341); Illumina 156 of 163 reads carry the allele; ONT undercalls homopolymers	-
+V	1484493	T	TA	1484493	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.2687 (DP 320); Illumina 186 of 190 reads carry the allele; ONT undercalls homopolymers	-
+V	1487359	T	TA	1487359	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.273 (DP 315); Illumina 169 of 181 reads carry the allele; ONT undercalls homopolymers	-
+V	1487709	C	CT	1487709	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3057 (DP 314); Illumina 168 of 174 reads carry the allele; ONT undercalls homopolymers	-
+V	1582239	C	CT	1582239	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3435 (DP 329); Illumina 178 of 186 reads carry the allele; ONT undercalls homopolymers	-
+V	1662020	C	CG	1662020	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3213 (DP 333); Illumina 175 of 182 reads carry the allele; ONT undercalls homopolymers	-
+V	1693234	T	TA	1693234	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3145 (DP 337); Illumina 175 of 190 reads carry the allele; ONT undercalls homopolymers	-
+V	1730751	G	GT	1730751	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3372 (DP 341); Illumina 31 of 34 reads carry the allele; ONT undercalls homopolymers	-
+V	1732917	C	CA	1732917	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2229 (DP 350); Illumina 109 of 114 reads carry the allele; ONT undercalls homopolymers	-
+V	1733729	T	TA	1733729	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2101 (DP 338); Illumina 68 of 68 reads carry the allele; ONT undercalls homopolymers	-
+V	1734155	A	AC	1734155	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2596 (DP 339); Illumina 86 of 101 reads carry the allele; ONT undercalls homopolymers	-
+V	1735728	G	GA	1735728	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2242 (DP 339); Illumina 124 of 124 reads carry the allele; ONT undercalls homopolymers	-
+V	1737140	C	CA	1737140	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2372 (DP 333); Illumina 5 of 5 reads carry the allele; ONT undercalls homopolymers	-
+V	1737606	C	CA	1737606	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.1929 (DP 337); Illumina 37 of 42 reads carry the allele; ONT undercalls homopolymers	-
+V	1738628	A	AT	1738628	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2722 (DP 338); Illumina 10 of 10 reads carry the allele; ONT undercalls homopolymers	-
+V	1740674	C	CA	1740674	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3043 (DP 345); Illumina 23 of 25 reads carry the allele; ONT undercalls homopolymers	-
+V	1758773	A	AAC	1758773	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.1178 (DP 297); Illumina 182 of 194 reads carry the allele; ONT undercalls homopolymers	-
+V	1899405	C	CG	1899405	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.259 (DP 278); Illumina 187 of 192 reads carry the allele; ONT undercalls homopolymers	-
+V	1978443	G	GGTT	1978443	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.132 (DP 341); Illumina 178 of 186 reads carry the allele; ONT undercalls homopolymers	-
+V	1989494	T	TA	1989494	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.1672 (DP 323); Illumina 175 of 182 reads carry the allele; ONT undercalls homopolymers	-
+V	1997258	T	TC	1997258	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2699 (DP 326); Illumina 186 of 198 reads carry the allele; ONT undercalls homopolymers	-
+V	2005071	C	CT	2005071	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2602 (DP 342); Illumina 159 of 166 reads carry the allele; ONT undercalls homopolymers	-
+V	2040064	T	TG	2040064	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2246 (DP 325); Illumina 151 of 159 reads carry the allele; ONT undercalls homopolymers	-
+V	2040796	G	GT	2040796	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3834 (DP 326); Illumina 106 of 114 reads carry the allele; ONT undercalls homopolymers	-
+V	2041492	C	CT	2041492	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3302 (DP 324); Illumina 130 of 153 reads carry the allele; ONT undercalls homopolymers	-
+V	2094610	G	GT	2094610	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.243 (DP 321); Illumina 205 of 221 reads carry the allele; ONT undercalls homopolymers	-
+V	2118243	G	GT	2118243	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.189 (DP 344); Illumina 169 of 196 reads carry the allele; ONT undercalls homopolymers	-
+V	2124585	G	GT	2124585	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2054 (DP 331); Illumina 203 of 209 reads carry the allele; ONT undercalls homopolymers	-
+V	2144807	A	AC	2144807	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3214 (DP 336); Illumina 149 of 160 reads carry the allele; ONT undercalls homopolymers	-
+V	2144970	C	CT	2144970	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2395 (DP 334); Illumina 167 of 177 reads carry the allele; ONT undercalls homopolymers	-
+V	2163001	C	CT	2163001	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2177 (DP 317); Illumina 172 of 180 reads carry the allele; ONT undercalls homopolymers	-
+V	2168047	T	TAA	2168047	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.1981 (DP 318); Illumina 198 of 212 reads carry the allele; ONT undercalls homopolymers	-
+V	2187075	C	CT	2187075	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2635 (DP 315); Illumina 215 of 229 reads carry the allele; ONT undercalls homopolymers	-
+V	2219733	A	AT	2219733	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3258 (DP 310); Illumina 181 of 191 reads carry the allele; ONT undercalls homopolymers	-
+V	2221562	G	GA	2221562	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3567 (DP 328); Illumina 174 of 181 reads carry the allele; ONT undercalls homopolymers	-
+V	2221816	T	TG	2221816	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2622 (DP 328); Illumina 179 of 191 reads carry the allele; ONT undercalls homopolymers	-
+V	2228536	A	AT	2228536	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3541 (DP 305); Illumina 133 of 137 reads carry the allele; ONT undercalls homopolymers	-
+V	2234814	A	AT	2234814	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.2661 (DP 372); Illumina 199 of 206 reads carry the allele; ONT undercalls homopolymers	-
+V	2264685	C	CG	2264685	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3021 (DP 331); Illumina 171 of 187 reads carry the allele; ONT undercalls homopolymers	-
+V	2348654	C	CG	2348654	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3631 (DP 314); Illumina 170 of 179 reads carry the allele; ONT undercalls homopolymers	-
+V	2426856	G	GTT	2426856	core Clair3 PASS small indel, homopolymer run 7; ONT AF 0.1763 (DP 329); Illumina 161 of 169 reads carry the allele; ONT undercalls homopolymers	-
+V	2427055	A	AC	2427055	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2673 (DP 333); Illumina 79 of 86 reads carry the allele; ONT undercalls homopolymers	-
+V	2428275	A	AT	2428275	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.2567 (DP 335); Illumina 181 of 191 reads carry the allele; ONT undercalls homopolymers	-
+V	2430002	A	AT	2430002	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3201 (DP 353); Illumina 257 of 263 reads carry the allele; ONT undercalls homopolymers	-
+V	2438137	C	CA	2438137	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2849 (DP 344); Illumina 178 of 188 reads carry the allele; ONT undercalls homopolymers	-
+V	2438414	A	AC	2438414	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.1592 (DP 333); Illumina 119 of 128 reads carry the allele; ONT undercalls homopolymers	-
+V	2442112	C	CT	2442112	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2614 (DP 329); Illumina 175 of 181 reads carry the allele; ONT undercalls homopolymers	-
+V	2457809	G	GAA	2457809	core Clair3 PASS small indel, homopolymer run 7; ONT AF 0.1971 (DP 340); Illumina 25 of 29 reads carry the allele; ONT undercalls homopolymers	-
+V	2457946	C	CT	2457946	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2485 (DP 338); Illumina 94 of 96 reads carry the allele; ONT undercalls homopolymers	-
+V	2457957	G	GA	2457957	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.3304 (DP 339); Illumina 93 of 95 reads carry the allele; ONT undercalls homopolymers	-
+V	2489119	T	TC	2489119	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3386 (DP 316); Illumina 52 of 52 reads carry the allele; ONT undercalls homopolymers	-
+V	2491691	C	CA	2491691	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2251 (DP 351); Illumina 103 of 108 reads carry the allele; ONT undercalls homopolymers	-
+V	2549399	G	GC	2549399	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.254 (DP 311); Illumina 140 of 158 reads carry the allele; ONT undercalls homopolymers	-
+V	2549474	G	GC	2549474	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2871 (DP 310); Illumina 63 of 75 reads carry the allele; ONT undercalls homopolymers	-
+V	2581365	C	CA	2581365	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2371 (DP 350); Illumina 181 of 195 reads carry the allele; ONT undercalls homopolymers	-
+V	2587591	C	CA	2587591	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.235 (DP 349); Illumina 171 of 186 reads carry the allele; ONT undercalls homopolymers	-
+V	2688231	G	GT	2688231	core Clair3 PASS small indel, homopolymer run 7; ONT AF 0.0871 (DP 287); Illumina 145 of 151 reads carry the allele; ONT undercalls homopolymers	-
+V	2688322	C	CA	2688322	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2183 (DP 284); Illumina 94 of 96 reads carry the allele; ONT undercalls homopolymers	-
+V	2695024	C	CT	2695024	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2439 (DP 287); Illumina 74 of 78 reads carry the allele; ONT undercalls homopolymers	-
+V	2695035	G	GT	2695035	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2683 (DP 287); Illumina 75 of 77 reads carry the allele; ONT undercalls homopolymers	-
+V	2695054	A	AT	2695054	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.2778 (DP 288); Illumina 74 of 80 reads carry the allele; ONT undercalls homopolymers	-
+V	2711876	T	TC	2711876	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3258 (DP 310); Illumina 151 of 159 reads carry the allele; ONT undercalls homopolymers	-
+V	2712399	A	AT	2712399	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2587 (DP 317); Illumina 118 of 121 reads carry the allele; ONT undercalls homopolymers	-
+V	2715268	A	AG	2715268	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3242 (DP 293); Illumina 155 of 185 reads carry the allele; ONT undercalls homopolymers	-
+V	2726877	C	CT	2726877	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2768 (DP 289); Illumina 99 of 107 reads carry the allele; ONT undercalls homopolymers	-
+V	2741441	C	CA	2741441	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2516 (DP 318); Illumina 125 of 134 reads carry the allele; ONT undercalls homopolymers	-
+V	2741887	C	CT	2741887	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2675 (DP 314); Illumina 138 of 150 reads carry the allele; ONT undercalls homopolymers	-
+V	2771062	C	CA	2771062	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.1721 (DP 308); Illumina 93 of 95 reads carry the allele; ONT undercalls homopolymers	-
+V	2771173	G	GT	2771173	core Clair3 PASS small indel, homopolymer run 7; ONT AF 0.1184 (DP 304); Illumina 90 of 95 reads carry the allele; ONT undercalls homopolymers	-
+V	2771264	C	CA	2771264	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2145 (DP 303); Illumina 28 of 28 reads carry the allele; ONT undercalls homopolymers	-
+V	2777964	C	CT	2777964	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2273 (DP 308); Illumina 81 of 82 reads carry the allele; ONT undercalls homopolymers	-
+V	2777975	G	GT	2777975	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3065 (DP 310); Illumina 73 of 80 reads carry the allele; ONT undercalls homopolymers	-
+V	2777994	A	AT	2777994	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.229 (DP 310); Illumina 76 of 79 reads carry the allele; ONT undercalls homopolymers	-
+V	2778027	C	CT	2778027	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3312 (DP 314); Illumina 73 of 78 reads carry the allele; ONT undercalls homopolymers	-
+V	2820507	T	TA	2820507	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3333 (DP 333); Illumina 126 of 132 reads carry the allele; ONT undercalls homopolymers	-
+V	2829517	C	CT	2829517	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3061 (DP 330); Illumina 222 of 227 reads carry the allele; ONT undercalls homopolymers	-
+V	2834619	C	CA	2834619	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2045 (DP 357); Illumina 75 of 77 reads carry the allele; ONT undercalls homopolymers	-
+V	2907863	C	CA	2907863	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3494 (DP 312); Illumina 98 of 100 reads carry the allele; ONT undercalls homopolymers	-
+V	2908693	C	CA	2908693	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3155 (DP 317); Illumina 112 of 114 reads carry the allele; ONT undercalls homopolymers	-
+V	2908725	T	TA	2908725	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2681 (DP 317); Illumina 114 of 122 reads carry the allele; ONT undercalls homopolymers	-
+V	2909885	C	CG	2909885	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2025 (DP 326); Illumina 122 of 124 reads carry the allele; ONT undercalls homopolymers	-
+V	2917492	C	CT	2917492	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2371 (DP 329); Illumina 162 of 178 reads carry the allele; ONT undercalls homopolymers	-
+V	2919473	C	CA	2919473	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2977 (DP 346); Illumina 160 of 165 reads carry the allele; ONT undercalls homopolymers	-
+V	3093978	G	GT	3093978	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2336 (DP 304); Illumina 94 of 113 reads carry the allele; ONT undercalls homopolymers	-
+V	3264809	C	CT	3264809	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3018 (DP 338); Illumina 52 of 63 reads carry the allele; ONT undercalls homopolymers	-
+V	3565382	C	CA	3565382	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3114 (DP 289); Illumina 166 of 177 reads carry the allele; ONT undercalls homopolymers	-
+V	3796570	C	CA	3796570	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.1433 (DP 328); Illumina 207 of 225 reads carry the allele; ONT undercalls homopolymers	-
+V	3801131	C	CA	3801131	core Clair3 PASS small indel, homopolymer run 7; ONT AF 0.1111 (DP 315); Illumina 121 of 130 reads carry the allele; ONT undercalls homopolymers	-
+V	3802276	C	CT	3802276	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.288 (DP 316); Illumina 220 of 234 reads carry the allele; ONT undercalls homopolymers	-
+V	3889345	G	GA	3889345	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2669 (DP 311); Illumina 180 of 202 reads carry the allele; ONT undercalls homopolymers	-
+V	3891195	C	CA	3891195	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.2165 (DP 328); Illumina 197 of 202 reads carry the allele; ONT undercalls homopolymers	-
+V	3891236	T	TA	3891236	core Clair3 PASS small indel, homopolymer run 7; ONT AF 0.1159 (DP 328); Illumina 173 of 184 reads carry the allele; ONT undercalls homopolymers	-
+V	3898138	C	CT	3898138	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2358 (DP 335); Illumina 166 of 176 reads carry the allele; ONT undercalls homopolymers	-
+V	3959910	C	CA	3959910	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2932 (DP 324); Illumina 94 of 104 reads carry the allele; ONT undercalls homopolymers	-
+V	3966092	C	CA	3966092	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2866 (DP 321); Illumina 97 of 114 reads carry the allele; ONT undercalls homopolymers	-
+V	4014918	T	TAA	4014918	core Clair3 PASS small indel, homopolymer run 7; ONT AF 0.1661 (DP 319); Illumina 200 of 236 reads carry the allele; ONT undercalls homopolymers	-
+V	4629725	T	TAAA	4629725	core Clair3 PASS small indel, homopolymer run 7; ONT AF 0.0511 (DP 313); Illumina 184 of 197 reads carry the allele; ONT undercalls homopolymers	-
+V	4860656	G	GT	4860656	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3296 (DP 358); Illumina 124 of 134 reads carry the allele; ONT undercalls homopolymers	-
+V	4861866	A	AT	4861866	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2086 (DP 350); Illumina 296 of 347 reads carry the allele; ONT undercalls homopolymers	-
+V	4862006	C	CA	4862006	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.298 (DP 349); Illumina 49 of 49 reads carry the allele; ONT undercalls homopolymers	-
+V	4863916	A	AG	4863916	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2692 (DP 390); Illumina 181 of 192 reads carry the allele; ONT undercalls homopolymers	-
+V	4869514	C	CA	4869514	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2691 (DP 353); Illumina 7 of 7 reads carry the allele; ONT undercalls homopolymers	-
+V	70052	A	AC	70052	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.1809 (DP 376); Illumina 142 of 165 reads carry the allele; ONT undercalls homopolymers	-
+V	186206	A	AT	186206	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.2542 (DP 354); Illumina 121 of 138 reads carry the allele; ONT undercalls homopolymers	-
+V	186254	A	AT	186254	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3511 (DP 356); Illumina 123 of 126 reads carry the allele; ONT undercalls homopolymers	-
+V	188390	T	TA	188390	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3407 (DP 361); Illumina 116 of 132 reads carry the allele; ONT undercalls homopolymers	-
+V	188437	G	GA	188437	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.2066 (DP 363); Illumina 116 of 131 reads carry the allele; ONT undercalls homopolymers	-
+V	255704	A	AT	255704	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2879 (DP 323); Illumina 251 of 265 reads carry the allele; ONT undercalls homopolymers	-
+V	258235	C	CA	258235	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2985 (DP 325); Illumina 293 of 300 reads carry the allele; ONT undercalls homopolymers	-
+V	260017	A	AG	260017	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2341 (DP 346); Illumina 340 of 378 reads carry the allele; ONT undercalls homopolymers	-
+V	261243	A	AC	261243	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3361 (DP 357); Illumina 321 of 328 reads carry the allele; ONT undercalls homopolymers	-
+V	262634	A	AT	262634	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.2795 (DP 365); Illumina 468 of 506 reads carry the allele; ONT undercalls homopolymers	-
+V	737187	C	CT	737187	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3098 (DP 297); Illumina 26 of 29 reads carry the allele; ONT undercalls homopolymers	-
+V	930996	T	TA	930996	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2197 (DP 314); Illumina 87 of 107 reads carry the allele; ONT undercalls homopolymers	-
+V	931004	C	CAA	931004	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2444 (DP 315); Illumina 91 of 99 reads carry the allele; ONT undercalls homopolymers	-
+V	931029	T	TC	931029	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3016 (DP 315); Illumina 90 of 101 reads carry the allele; ONT undercalls homopolymers	-
+V	936505	C	CT	936505	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.1923 (DP 338); Illumina 167 of 169 reads carry the allele; ONT undercalls homopolymers	-
+V	948830	T	TA	948830	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2913 (DP 333); Illumina 48 of 49 reads carry the allele; ONT undercalls homopolymers	-
+V	4940841	C	CA	4940841	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3256 (DP 347); Illumina 76 of 85 reads carry the allele; ONT undercalls homopolymers	-
+V	4940998	C	CG	4940998	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2292 (DP 349); Illumina 65 of 66 reads carry the allele; ONT undercalls homopolymers	-
+V	4941150	T	TA	4941150	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2557 (DP 352); Illumina 16 of 16 reads carry the allele; ONT undercalls homopolymers	-
+V	4946221	A	AC	4946221	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2312 (DP 346); Illumina 82 of 85 reads carry the allele; ONT undercalls homopolymers	-
+V	4946378	C	CT	4946378	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3046 (DP 348); Illumina 107 of 116 reads carry the allele; ONT undercalls homopolymers	-
+V	5151188	G	GA	5151188	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.2997 (DP 327); Illumina 42 of 42 reads carry the allele; ONT undercalls homopolymers	-
+V	5165123	G	GT	5165123	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.269 (DP 342); Illumina 38 of 41 reads carry the allele; ONT undercalls homopolymers	-
+V	5165347	C	CA	5165347	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.2775 (DP 346); Illumina 10 of 12 reads carry the allele; ONT undercalls homopolymers	-
+V	5192192	C	CA	5192192	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.1867 (DP 316); Illumina 199 of 206 reads carry the allele; ONT undercalls homopolymers	-
+V	5442742	G	GA	5442742	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2812 (DP 345); Illumina 225 of 237 reads carry the allele; ONT undercalls homopolymers	-
+V	5780805	T	TA	5780805	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.2236 (DP 313); Illumina 150 of 159 reads carry the allele; ONT undercalls homopolymers	-
+V	5789411	T	TA	5789411	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3784 (DP 333); Illumina 142 of 156 reads carry the allele; ONT undercalls homopolymers	-
+V	6004181	T	TA	6004181	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2722 (DP 327); Illumina 8 of 8 reads carry the allele; ONT undercalls homopolymers	-
+V	6150587	C	CA	6150587	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.1831 (DP 344); Illumina 92 of 97 reads carry the allele; ONT undercalls homopolymers	-
+V	6440005	C	CA	6440005	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3169 (DP 325); Illumina 132 of 139 reads carry the allele; ONT undercalls homopolymers	-
+V	6557507	C	CA	6557507	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2753 (DP 316); Illumina 180 of 187 reads carry the allele; ONT undercalls homopolymers	-
+V	6558395	G	GT	6558395	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3119 (DP 311); Illumina 150 of 156 reads carry the allele; ONT undercalls homopolymers	-
+V	6709301	C	CT	6709301	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2045 (DP 313); Illumina 186 of 195 reads carry the allele; ONT undercalls homopolymers	-
+V	7086693	C	CT	7086693	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2412 (DP 311); Illumina 7 of 7 reads carry the allele; ONT undercalls homopolymers	-
+V	8560161	A	AT	8560161	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.247 (DP 332); Illumina 185 of 199 reads carry the allele; ONT undercalls homopolymers	-
+V	8560833	C	CG	8560833	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3041 (DP 319); Illumina 194 of 199 reads carry the allele; ONT undercalls homopolymers	-
+V	8624036	C	CA	8624036	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2837 (DP 349); Illumina 160 of 165 reads carry the allele; ONT undercalls homopolymers	-
+V	8627025	C	CA	8627025	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.1862 (DP 333); Illumina 184 of 206 reads carry the allele; ONT undercalls homopolymers	-
+V	8632596	C	CT	8632596	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3445 (DP 328); Illumina 95 of 104 reads carry the allele; ONT undercalls homopolymers	-
+V	8633731	A	AC	8633731	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2539 (DP 323); Illumina 141 of 150 reads carry the allele; ONT undercalls homopolymers	-
+V	8633874	T	TC	8633874	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3137 (DP 322); Illumina 93 of 97 reads carry the allele; ONT undercalls homopolymers	-
+V	8666036	T	TG	8666036	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.288 (DP 375); Illumina 173 of 185 reads carry the allele; ONT undercalls homopolymers	-
+V	8813867	T	TG	8813867	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3057 (DP 350); Illumina 82 of 92 reads carry the allele; ONT undercalls homopolymers	-
+V	8813932	C	CT	8813932	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.1948 (DP 349); Illumina 64 of 68 reads carry the allele; ONT undercalls homopolymers	-
+V	9347117	G	GAA	9347117	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.1873 (DP 347); Illumina 206 of 211 reads carry the allele; ONT undercalls homopolymers	-
+V	9422460	C	CG	9422460	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3221 (DP 326); Illumina 210 of 217 reads carry the allele; ONT undercalls homopolymers	-
+V	9828097	T	TA	9828097	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.1653 (DP 375); Illumina 195 of 203 reads carry the allele; ONT undercalls homopolymers	-
+V	10162476	T	TC	10162476	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2317 (DP 328); Illumina 175 of 192 reads carry the allele; ONT undercalls homopolymers	-
+V	10218790	T	TA	10218790	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.1908 (DP 325); Illumina 218 of 231 reads carry the allele; ONT undercalls homopolymers	-
+V	10219275	G	GT	10219275	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.1869 (DP 321); Illumina 149 of 159 reads carry the allele; ONT undercalls homopolymers	-
+V	10526616	G	GC	10526616	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2698 (DP 378); Illumina 109 of 125 reads carry the allele; ONT undercalls homopolymers	-
+V	10527501	A	AG	10527501	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3324 (DP 370); Illumina 47 of 52 reads carry the allele; ONT undercalls homopolymers	-
+V	10528048	G	GC	10528048	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.1391 (DP 381); Illumina 193 of 207 reads carry the allele; ONT undercalls homopolymers	-
+V	10557655	C	CG	10557655	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2125 (DP 353); Illumina 174 of 184 reads carry the allele; ONT undercalls homopolymers	-
+V	10557685	C	CG	10557685	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2365 (DP 351); Illumina 179 of 189 reads carry the allele; ONT undercalls homopolymers	-
+V	10559310	C	CT	10559310	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2981 (DP 369); Illumina 82 of 98 reads carry the allele; ONT undercalls homopolymers	-
+V	10559405	C	CA	10559405	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.2919 (DP 370); Illumina 134 of 142 reads carry the allele; ONT undercalls homopolymers	-
+X	10303322	C	CT	10303322	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3229 (DP 319); Illumina 174 of 188 reads carry the allele; ONT undercalls homopolymers	-
+X	10579211	C	CT	10579211	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2239 (DP 326); Illumina 194 of 200 reads carry the allele; ONT undercalls homopolymers	-
+X	10579236	C	CT	10579236	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2945 (DP 326); Illumina 182 of 198 reads carry the allele; ONT undercalls homopolymers	-
+X	10886273	G	GC	10886273	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2843 (DP 313); Illumina 219 of 232 reads carry the allele; ONT undercalls homopolymers	-
+X	10887475	C	CG	10887475	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3243 (DP 333); Illumina 199 of 219 reads carry the allele; ONT undercalls homopolymers	-
+X	2128457	T	TA	2128457	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2975 (DP 363); Illumina 81 of 87 reads carry the allele; ONT undercalls homopolymers	-
+X	2400115	C	CT	2400115	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2306 (DP 386); Illumina 7 of 7 reads carry the allele; ONT undercalls homopolymers	-
+X	2903624	C	CA	2903624	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.1627 (DP 295); Illumina 129 of 142 reads carry the allele; ONT undercalls homopolymers	-
+X	4186145	C	CA	4186145	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.202 (DP 307); Illumina 134 of 143 reads carry the allele; ONT undercalls homopolymers	-
+X	5668788	A	AT	5668788	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2565 (DP 308); Illumina 119 of 126 reads carry the allele; ONT undercalls homopolymers	-
+X	5668931	C	CT	5668931	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2233 (DP 309); Illumina 138 of 146 reads carry the allele; ONT undercalls homopolymers	-
+X	5767302	C	CA	5767302	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2599 (DP 354); Illumina 93 of 102 reads carry the allele; ONT undercalls homopolymers	-
+X	5878058	C	CA	5878058	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2644 (DP 348); Illumina 215 of 236 reads carry the allele; ONT undercalls homopolymers	-
+X	5879369	C	CA	5879369	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2437 (DP 357); Illumina 14 of 14 reads carry the allele; ONT undercalls homopolymers	-
+X	6166784	G	GT	6166784	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.1968 (DP 310); Illumina 162 of 172 reads carry the allele; ONT undercalls homopolymers	-
+X	6171438	G	GT	6171438	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2295 (DP 305); Illumina 157 of 170 reads carry the allele; ONT undercalls homopolymers	-
+X	6441832	G	GC	6441832	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2941 (DP 357); Illumina 149 of 160 reads carry the allele; ONT undercalls homopolymers	-
+X	166500	G	GT	166500	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3544 (DP 333); Illumina 236 of 245 reads carry the allele; ONT undercalls homopolymers	-
+X	454205	C	CA	454205	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2866 (DP 314); Illumina 135 of 144 reads carry the allele; ONT undercalls homopolymers	-
+X	454711	C	CA	454711	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2018 (DP 327); Illumina 147 of 157 reads carry the allele; ONT undercalls homopolymers	-
+X	578025	T	TG	578025	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.1932 (DP 295); Illumina 11 of 13 reads carry the allele; ONT undercalls homopolymers	-
+X	581513	T	TG	581513	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2205 (DP 331); Illumina 72 of 83 reads carry the allele; ONT undercalls homopolymers	-
+X	623067	A	AT	623067	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3282 (DP 323); Illumina 193 of 195 reads carry the allele; ONT undercalls homopolymers	-
+X	670717	A	AT	670717	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.1576 (DP 330); Illumina 126 of 129 reads carry the allele; ONT undercalls homopolymers	-
+X	752627	C	CA	752627	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2583 (DP 360); Illumina 113 of 118 reads carry the allele; ONT undercalls homopolymers	-
+X	826779	C	CA	826779	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2023 (DP 346); Illumina 127 of 132 reads carry the allele; ONT undercalls homopolymers	-
+X	962244	T	TA	962244	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.1745 (DP 321); Illumina 216 of 223 reads carry the allele; ONT undercalls homopolymers	-
+X	6591986	G	GT	6591986	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2752 (DP 327); Illumina 18 of 18 reads carry the allele; ONT undercalls homopolymers	-
+X	6593513	G	GA	6593513	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2759 (DP 348); Illumina 21 of 24 reads carry the allele; ONT undercalls homopolymers	-
+X	6844814	C	CA	6844814	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3262 (DP 325); Illumina 175 of 181 reads carry the allele; ONT undercalls homopolymers	-
+X	7079796	G	GC	7079796	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.289 (DP 353); Illumina 119 of 139 reads carry the allele; ONT undercalls homopolymers	-
+X	7872154	G	GT	7872154	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2063 (DP 315); Illumina 173 of 207 reads carry the allele; ONT undercalls homopolymers	-
+X	8145887	C	CT	8145887	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2943 (DP 316); Illumina 151 of 163 reads carry the allele; ONT undercalls homopolymers	-
+X	8146232	C	CA	8146232	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.1877 (DP 309); Illumina 40 of 40 reads carry the allele; ONT undercalls homopolymers	-
+X	8149660	C	CT	8149660	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2857 (DP 329); Illumina 137 of 142 reads carry the allele; ONT undercalls homopolymers	-
+X	8150255	C	CT	8150255	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2567 (DP 335); Illumina 186 of 192 reads carry the allele; ONT undercalls homopolymers	-
+X	9169275	G	GA	9169275	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.2759 (DP 319); Illumina 168 of 171 reads carry the allele; ONT undercalls homopolymers	-
+X	9430787	A	AC	9430787	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2443 (DP 352); Illumina 164 of 172 reads carry the allele; ONT undercalls homopolymers	-
+X	9480843	T	TA	9480843	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.236 (DP 356); Illumina 79 of 79 reads carry the allele; ONT undercalls homopolymers	-
+X	9486348	C	CT	9486348	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2492 (DP 329); Illumina 92 of 100 reads carry the allele; ONT undercalls homopolymers	-
+X	9588469	C	CT	9588469	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3 (DP 310); Illumina 11 of 13 reads carry the allele; ONT undercalls homopolymers	-
+X	9588514	G	GA	9588514	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2451 (DP 306); Illumina 11 of 12 reads carry the allele; ONT undercalls homopolymers	-
+X	10119851	C	CT	10119851	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2531 (DP 320); Illumina 179 of 189 reads carry the allele; ONT undercalls homopolymers	-
+X	10123307	T	TA	10123307	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3 (DP 330); Illumina 34 of 34 reads carry the allele; ONT undercalls homopolymers	-
+X	10123620	C	CTT	10123620	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.1747 (DP 332); Illumina 137 of 148 reads carry the allele; ONT undercalls homopolymers	-
+X	10123828	G	GT	10123828	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.1141 (DP 333); Illumina 195 of 198 reads carry the allele; ONT undercalls homopolymers	-
+X	10127187	T	TG	10127187	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2957 (DP 328); Illumina 18 of 18 reads carry the allele; ONT undercalls homopolymers	-
+X	989212	G	GT	989212	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.3168 (DP 322); Illumina 200 of 206 reads carry the allele; ONT undercalls homopolymers	-
+X	1010535	T	TG	1010535	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.0031 (DP 322); Illumina 231 of 246 reads carry the allele; ONT undercalls homopolymers	-
+X	1010740	A	AT	1010740	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2134 (DP 328); Illumina 209 of 213 reads carry the allele; ONT undercalls homopolymers	-
+X	1011382	T	TA	1011382	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2364 (DP 313); Illumina 154 of 159 reads carry the allele; ONT undercalls homopolymers	-
+X	1011586	A	AT	1011586	core Clair3 PASS small indel, homopolymer run 6; ONT AF 0.2687 (DP 320); Illumina 164 of 171 reads carry the allele; ONT undercalls homopolymers	-
+X	1029733	A	AG	1029733	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.1661 (DP 319); Illumina 114 of 126 reads carry the allele; ONT undercalls homopolymers	-
+X	1146582	G	GT	1146582	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.316 (DP 307); Illumina 189 of 202 reads carry the allele; ONT undercalls homopolymers	-
+X	1147684	G	GT	1147684	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2599 (DP 304); Illumina 131 of 145 reads carry the allele; ONT undercalls homopolymers	-
+X	1162305	A	AT	1162305	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.205 (DP 317); Illumina 181 of 198 reads carry the allele; ONT undercalls homopolymers	-
+X	1162464	T	TG	1162464	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3797 (DP 316); Illumina 78 of 79 reads carry the allele; ONT undercalls homopolymers	-
+X	1224005	A	ATT	1224005	core Clair3 PASS small indel, homopolymer run 7; ONT AF 0.1581 (DP 310); Illumina 72 of 85 reads carry the allele; ONT undercalls homopolymers	-
+X	1412492	G	GT	1412492	core Clair3 PASS small indel, homopolymer run 7; ONT AF 0.1505 (DP 319); Illumina 91 of 94 reads carry the allele; ONT undercalls homopolymers	-
+X	1436404	G	GTT	1436404	core Clair3 PASS small indel, homopolymer run 7; ONT AF 0.1931 (DP 321); Illumina 168 of 179 reads carry the allele; ONT undercalls homopolymers	-
+X	1437395	C	CAA	1437395	core Clair3 PASS small indel, homopolymer run 7; ONT AF 0.1455 (DP 323); Illumina 179 of 188 reads carry the allele; ONT undercalls homopolymers	-
+X	1442817	G	GC	1442817	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2589 (DP 336); Illumina 217 of 223 reads carry the allele; ONT undercalls homopolymers	-
+X	1521158	G	GA	1521158	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3298 (DP 285); Illumina 90 of 95 reads carry the allele; ONT undercalls homopolymers	-
+X	1521687	T	TC	1521687	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2648 (DP 287); Illumina 122 of 137 reads carry the allele; ONT undercalls homopolymers	-
+X	1522053	G	GC	1522053	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2234 (DP 291); Illumina 71 of 73 reads carry the allele; ONT undercalls homopolymers	-
+X	1522433	G	GC	1522433	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.15 (DP 280); Illumina 41 of 41 reads carry the allele; ONT undercalls homopolymers	-
+X	1523012	T	TC	1523012	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.2774 (DP 292); Illumina 28 of 31 reads carry the allele; ONT undercalls homopolymers	-
+X	1567875	C	CA	1567875	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3295 (DP 346); Illumina 167 of 174 reads carry the allele; ONT undercalls homopolymers	-
+X	1569656	A	AG	1569656	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.1994 (DP 341); Illumina 161 of 184 reads carry the allele; ONT undercalls homopolymers	-
+X	1570882	A	AC	1570882	core Clair3 PASS small indel, homopolymer run 4; ONT AF 0.3005 (DP 376); Illumina 149 of 155 reads carry the allele; ONT undercalls homopolymers	-
+X	1572999	C	CA	1572999	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.1642 (DP 335); Illumina 159 of 173 reads carry the allele; ONT undercalls homopolymers	-
+X	1581645	C	CT	1581645	core Clair3 PASS small indel, homopolymer run 5; ONT AF 0.2523 (DP 329); Illumina 192 of 201 reads carry the allele; ONT undercalls homopolymers	-
+III	86424	C	CA	86424	core Clair3 PASS small indel, homopolymer run 1; ONT AF 0.2948 (DP 346); Illumina 216 of 220 reads carry the allele; ONT undercalls homopolymers	-
+III	3619658	A	AG	3619658	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.1824 (DP 318); Illumina 27 of 27 reads carry the allele; ONT undercalls homopolymers	-
+III	4119996	T	TC	4119996	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.35 (DP 300); Illumina 6 of 6 reads carry the allele; ONT undercalls homopolymers	-
+III	4149794	A	AG	4149794	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.2418 (DP 306); Illumina 151 of 160 reads carry the allele; ONT undercalls homopolymers	-
+III	4448326	T	TC	4448326	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.2428 (DP 313); Illumina 73 of 86 reads carry the allele; ONT undercalls homopolymers	-
+III	5937859	A	AG	5937859	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.3133 (DP 316); Illumina 8 of 10 reads carry the allele; ONT undercalls homopolymers	-
+III	6573517	T	TC	6573517	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.2949 (DP 312); Illumina 172 of 192 reads carry the allele; ONT undercalls homopolymers	-
+III	6940657	T	TC	6940657	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.366 (DP 306); Illumina 113 of 121 reads carry the allele; ONT undercalls homopolymers	-
+III	7154273	T	TC	7154273	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.1978 (DP 369); Illumina 173 of 190 reads carry the allele; ONT undercalls homopolymers	-
+III	7640255	T	TCC	7640255	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.1478 (DP 345); Illumina 241 of 270 reads carry the allele; ONT undercalls homopolymers	-
+III	7643979	T	TC	7643979	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.35 (DP 340); Illumina 71 of 81 reads carry the allele; ONT undercalls homopolymers	-
+III	7644394	T	TC	7644394	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.3373 (DP 335); Illumina 7 of 8 reads carry the allele; ONT undercalls homopolymers	-
+III	7644599	A	AG	7644599	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.2976 (DP 336); Illumina 34 of 34 reads carry the allele; ONT undercalls homopolymers	-
+III	8220172	T	TC	8220172	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.2576 (DP 330); Illumina 283 of 292 reads carry the allele; ONT undercalls homopolymers	-
+III	8363777	A	AG	8363777	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.3582 (DP 349); Illumina 152 of 164 reads carry the allele; ONT undercalls homopolymers	-
+III	8411825	T	TC	8411825	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.233 (DP 309); Illumina 107 of 124 reads carry the allele; ONT undercalls homopolymers	-
+III	9004172	T	TC	9004172	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.1865 (DP 327); Illumina 209 of 232 reads carry the allele; ONT undercalls homopolymers	-
+III	9284747	T	TC	9284747	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.2249 (DP 329); Illumina 160 of 198 reads carry the allele; ONT undercalls homopolymers	-
+III	9442488	T	TC	9442488	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.2514 (DP 350); Illumina 236 of 245 reads carry the allele; ONT undercalls homopolymers	-
+III	9536037	C	CT	9536037	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.1924 (DP 369); Illumina 262 of 273 reads carry the allele; ONT undercalls homopolymers	-
+III	9550169	C	CA	9550169	core Clair3 PASS small indel, homopolymer run 1; ONT AF 0.2967 (DP 364); Illumina 265 of 281 reads carry the allele; ONT undercalls homopolymers	-
+III	1236161	A	AG	1236161	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.25 (DP 316); Illumina 124 of 133 reads carry the allele; ONT undercalls homopolymers	-
+III	1898382	T	TC	1898382	core Clair3 PASS small indel, homopolymer run 1; ONT AF 0.4036 (DP 332); Illumina 238 of 250 reads carry the allele; ONT undercalls homopolymers	-
+II	1350263	C	CG	1350263	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.1571 (DP 312); Illumina 178 of 189 reads carry the allele; ONT undercalls homopolymers	-
+II	2104593	C	CA	2104593	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.2957 (DP 345); Illumina 61 of 63 reads carry the allele; ONT undercalls homopolymers	-
+II	2115663	A	AG	2115663	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.2787 (DP 366); Illumina 60 of 69 reads carry the allele; ONT undercalls homopolymers	-
+II	2281482	A	AC	2281482	core Clair3 PASS small indel, homopolymer run 1; ONT AF 0.2532 (DP 387); Illumina 123 of 128 reads carry the allele; ONT undercalls homopolymers	-
+II	2832930	A	AC	2832930	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.3382 (DP 346); Illumina 148 of 170 reads carry the allele; ONT undercalls homopolymers	-
+II	2837292	T	TC	2837292	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.2605 (DP 334); Illumina 207 of 250 reads carry the allele; ONT undercalls homopolymers	-
+II	164844	C	CT	164844	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.2389 (DP 339); Illumina 258 of 263 reads carry the allele; ONT undercalls homopolymers	-
+II	166833	T	TG	166833	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.1652 (DP 339); Illumina 83 of 103 reads carry the allele; ONT undercalls homopolymers	-
+II	642820	T	TC	642820	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.2866 (DP 307); Illumina 24 of 26 reads carry the allele; ONT undercalls homopolymers	-
+II	642831	T	TC	642831	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.3443 (DP 305); Illumina 30 of 30 reads carry the allele; ONT undercalls homopolymers	-
+II	924508	G	GC	924508	core Clair3 PASS small indel, homopolymer run 1; ONT AF 0.3121 (DP 346); Illumina 141 of 156 reads carry the allele; ONT undercalls homopolymers	-
+II	1012280	T	TC	1012280	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.3242 (DP 364); Illumina 214 of 242 reads carry the allele; ONT undercalls homopolymers	-
+II	4357093	A	AG	4357093	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.3139 (DP 309); Illumina 27 of 29 reads carry the allele; ONT undercalls homopolymers	-
+II	5019472	T	TC	5019472	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.3244 (DP 336); Illumina 166 of 177 reads carry the allele; ONT undercalls homopolymers	-
+II	5030312	T	TC	5030312	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.3039 (DP 306); Illumina 121 of 130 reads carry the allele; ONT undercalls homopolymers	-
+II	5132296	C	CA	5132296	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.1798 (DP 317); Illumina 173 of 179 reads carry the allele; ONT undercalls homopolymers	-
+II	5448630	A	AG	5448630	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.3314 (DP 344); Illumina 80 of 93 reads carry the allele; ONT undercalls homopolymers	-
+II	5602682	T	TC	5602682	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.3681 (DP 326); Illumina 98 of 106 reads carry the allele; ONT undercalls homopolymers	-
+II	6293624	T	TC	6293624	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.3183 (DP 333); Illumina 150 of 167 reads carry the allele; ONT undercalls homopolymers	-
+II	6556780	T	TC	6556780	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.2581 (DP 310); Illumina 168 of 172 reads carry the allele; ONT undercalls homopolymers	-
+II	6696835	T	TG	6696835	core Clair3 PASS small indel, homopolymer run 1; ONT AF 0.5151 (DP 299); Illumina 30 of 30 reads carry the allele; ONT undercalls homopolymers	-
+II	7026965	T	TC	7026965	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.2966 (DP 354); Illumina 163 of 169 reads carry the allele; ONT undercalls homopolymers	-
+II	7138880	T	TC	7138880	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.284 (DP 331); Illumina 199 of 214 reads carry the allele; ONT undercalls homopolymers	-
+II	7163835	A	AG	7163835	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.2836 (DP 335); Illumina 162 of 182 reads carry the allele; ONT undercalls homopolymers	-
+II	7164182	A	AG	7164182	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.3041 (DP 342); Illumina 104 of 110 reads carry the allele; ONT undercalls homopolymers	-
+II	7186124	T	TG	7186124	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.3634 (DP 366); Illumina 171 of 190 reads carry the allele; ONT undercalls homopolymers	-
+II	7540064	G	GC	7540064	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.315 (DP 327); Illumina 5 of 6 reads carry the allele; ONT undercalls homopolymers	-
+II	7959378	C	CT	7959378	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.1955 (DP 358); Illumina 176 of 181 reads carry the allele; ONT undercalls homopolymers	-
+II	8510782	A	ATC	8510782	core Clair3 PASS small indel, homopolymer run 1; ONT AF 0.2178 (DP 349); Illumina 181 of 204 reads carry the allele; ONT undercalls homopolymers	-
+IV	10590181	T	TC	10590181	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.2887 (DP 336); Illumina 226 of 241 reads carry the allele; ONT undercalls homopolymers	-
+IV	10965023	A	AG	10965023	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.2322 (DP 323); Illumina 98 of 106 reads carry the allele; ONT undercalls homopolymers	-
+IV	10972223	T	TC	10972223	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.2425 (DP 301); Illumina 16 of 16 reads carry the allele; ONT undercalls homopolymers	-
+IV	11051322	C	CA	11051322	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.3187 (DP 342); Illumina 179 of 199 reads carry the allele; ONT undercalls homopolymers	-
+IV	1921341	A	AG	1921341	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.3065 (DP 336); Illumina 216 of 224 reads carry the allele; ONT undercalls homopolymers	-
+IV	2562234	TG	T	2562234	core Clair3 PASS small indel, homopolymer run 1; ONT AF 0.2006 (DP 339); Illumina 54 of 57 reads carry the allele; ONT undercalls homopolymers	-
+IV	2990521	A	AGG	2990521	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.283 (DP 311); Illumina 311 of 333 reads carry the allele; ONT undercalls homopolymers	-
+IV	3598204	T	TG	3598204	core Clair3 PASS small indel, homopolymer run 1; ONT AF 0.3459 (DP 344); Illumina 175 of 177 reads carry the allele; ONT undercalls homopolymers	-
+IV	99718	A	AG	99718	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.275 (DP 360); Illumina 311 of 329 reads carry the allele; ONT undercalls homopolymers	-
+IV	100513	T	TC	100513	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.2667 (DP 360); Illumina 199 of 231 reads carry the allele; ONT undercalls homopolymers	-
+IV	232805	T	TC	232805	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.2911 (DP 347); Illumina 85 of 88 reads carry the allele; ONT undercalls homopolymers	-
+IV	232985	A	AG	232985	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.317 (DP 347); Illumina 159 of 167 reads carry the allele; ONT undercalls homopolymers	-
+IV	233022	T	TC	233022	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.2659 (DP 346); Illumina 174 of 189 reads carry the allele; ONT undercalls homopolymers	-
+IV	233611	T	TC	233611	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.3256 (DP 344); Illumina 207 of 223 reads carry the allele; ONT undercalls homopolymers	-
+IV	410937	CG	C	410937	core Clair3 PASS small indel, homopolymer run 1; ONT AF 0.2199 (DP 341); Illumina 49 of 55 reads carry the allele; ONT undercalls homopolymers	-
+IV	696334	A	AG	696334	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.2381 (DP 336); Illumina 123 of 137 reads carry the allele; ONT undercalls homopolymers	-
+IV	696424	C	CG	696424	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.1805 (DP 338); Illumina 97 of 102 reads carry the allele; ONT undercalls homopolymers	-
+IV	696720	T	TC	696720	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.1603 (DP 343); Illumina 128 of 150 reads carry the allele; ONT undercalls homopolymers	-
+IV	895564	T	TC	895564	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.358 (DP 324); Illumina 210 of 220 reads carry the allele; ONT undercalls homopolymers	-
+IV	6222020	C	CT	6222020	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.2396 (DP 338); Illumina 51 of 56 reads carry the allele; ONT undercalls homopolymers	-
+IV	6481702	A	AG	6481702	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.3164 (DP 354); Illumina 14 of 16 reads carry the allele; ONT undercalls homopolymers	-
+IV	6483486	A	AG	6483486	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.2761 (DP 355); Illumina 12 of 15 reads carry the allele; ONT undercalls homopolymers	-
+IV	6866445	C	CA	6866445	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.3023 (DP 344); Illumina 28 of 33 reads carry the allele; ONT undercalls homopolymers	-
+IV	7415118	A	AG	7415118	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.3178 (DP 321); Illumina 27 of 29 reads carry the allele; ONT undercalls homopolymers	-
+IV	7416914	T	TC	7416914	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.323 (DP 322); Illumina 195 of 198 reads carry the allele; ONT undercalls homopolymers	-
+IV	7422988	C	CG	7422988	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.329 (DP 307); Illumina 37 of 39 reads carry the allele; ONT undercalls homopolymers	-
+IV	7959408	A	AG	7959408	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.3077 (DP 338); Illumina 226 of 232 reads carry the allele; ONT undercalls homopolymers	-
+IV	8047842	A	AG	8047842	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.344 (DP 343); Illumina 156 of 163 reads carry the allele; ONT undercalls homopolymers	-
+IV	8086555	A	AG	8086555	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.1452 (DP 310); Illumina 88 of 104 reads carry the allele; ONT undercalls homopolymers	-
+IV	8404979	T	TG	8404979	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.3035 (DP 313); Illumina 148 of 164 reads carry the allele; ONT undercalls homopolymers	-
+IV	8440010	A	AG	8440010	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.2615 (DP 325); Illumina 5 of 6 reads carry the allele; ONT undercalls homopolymers	-
+IV	8765924	A	AG	8765924	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.3156 (DP 339); Illumina 209 of 215 reads carry the allele; ONT undercalls homopolymers	-
+IV	8837625	A	AG	8837625	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.3195 (DP 338); Illumina 185 of 195 reads carry the allele; ONT undercalls homopolymers	-
+IV	9002981	C	CA	9002981	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.3578 (DP 313); Illumina 25 of 31 reads carry the allele; ONT undercalls homopolymers	-
+IV	9314091	C	CG	9314091	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.2225 (DP 346); Illumina 152 of 166 reads carry the allele; ONT undercalls homopolymers	-
+IV	9463481	T	TC	9463481	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.3314 (DP 338); Illumina 192 of 221 reads carry the allele; ONT undercalls homopolymers	-
+IV	9912709	A	AG	9912709	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.3145 (DP 283); Illumina 136 of 170 reads carry the allele; ONT undercalls homopolymers	-
+IV	9915876	A	AG	9915876	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.3834 (DP 313); Illumina 32 of 34 reads carry the allele; ONT undercalls homopolymers	-
+IV	10056041	C	CT	10056041	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.3599 (DP 339); Illumina 225 of 232 reads carry the allele; ONT undercalls homopolymers	-
+IV	10162765	T	TC	10162765	core Clair3 PASS small indel, homopolymer run 1; ONT AF 0.3428 (DP 318); Illumina 59 of 61 reads carry the allele; ONT undercalls homopolymers	-
+IV	10165018	A	AC	10165018	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.2811 (DP 338); Illumina 160 of 180 reads carry the allele; ONT undercalls homopolymers	-
+IV	1498866	C	CT	1498866	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.2448 (DP 286); Illumina 113 of 116 reads carry the allele; ONT undercalls homopolymers	-
+IV	1814910	C	CT	1814910	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.2975 (DP 316); Illumina 51 of 56 reads carry the allele; ONT undercalls homopolymers	-
+I	1458869	A	AG	1458869	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.3683 (DP 334); Illumina 184 of 192 reads carry the allele; ONT undercalls homopolymers	-
+I	2170905	T	TC	2170905	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.2179 (DP 335); Illumina 173 of 200 reads carry the allele; ONT undercalls homopolymers	-
+I	2278134	A	AG	2278134	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.2424 (DP 330); Illumina 138 of 146 reads carry the allele; ONT undercalls homopolymers	-
+I	2430355	A	AG	2430355	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.2908 (DP 306); Illumina 213 of 219 reads carry the allele; ONT undercalls homopolymers	-
+I	2711298	T	TC	2711298	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.3116 (DP 292); Illumina 50 of 56 reads carry the allele; ONT undercalls homopolymers	-
+I	3304875	T	TC	3304875	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.2953 (DP 359); Illumina 190 of 220 reads carry the allele; ONT undercalls homopolymers	-
+I	3401092	A	AG	3401092	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.2173 (DP 336); Illumina 7 of 8 reads carry the allele; ONT undercalls homopolymers	-
+I	3669973	A	AG	3669973	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.3557 (DP 343); Illumina 57 of 61 reads carry the allele; ONT undercalls homopolymers	-
+I	100645	CA	C	100645	core Clair3 PASS small indel, homopolymer run 1; ONT AF 0.1622 (DP 370); Illumina 103 of 123 reads carry the allele; ONT undercalls homopolymers	-
+I	500902	A	AG	500902	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.3304 (DP 339); Illumina 199 of 210 reads carry the allele; ONT undercalls homopolymers	-
+I	987732	A	AG	987732	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.1329 (DP 316); Illumina 232 of 245 reads carry the allele; ONT undercalls homopolymers	-
+I	4805072	T	TC	4805072	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.3896 (DP 326); Illumina 212 of 225 reads carry the allele; ONT undercalls homopolymers	-
+I	5768829	T	TC	5768829	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.2145 (DP 303); Illumina 110 of 123 reads carry the allele; ONT undercalls homopolymers	-
+I	5790089	C	CT	5790089	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.2697 (DP 356); Illumina 166 of 187 reads carry the allele; ONT undercalls homopolymers	-
+I	6483969	A	AG	6483969	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.3185 (DP 336); Illumina 180 of 199 reads carry the allele; ONT undercalls homopolymers	-
+I	6942966	A	AG	6942966	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.3281 (DP 320); Illumina 169 of 172 reads carry the allele; ONT undercalls homopolymers	-
+I	6942999	T	TC	6942999	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.2382 (DP 319); Illumina 137 of 145 reads carry the allele; ONT undercalls homopolymers	-
+I	6943390	T	TC	6943390	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.232 (DP 319); Illumina 179 of 191 reads carry the allele; ONT undercalls homopolymers	-
+I	7402042	C	CGA	7402042	core Clair3 PASS small indel, homopolymer run 1; ONT AF 0.1351 (DP 370); Illumina 192 of 239 reads carry the allele; ONT undercalls homopolymers	-
+I	7444775	T	TC	7444775	core Clair3 PASS small indel, homopolymer run 1; ONT AF 0.2913 (DP 357); Illumina 223 of 235 reads carry the allele; ONT undercalls homopolymers	-
+I	7958665	C	CT	7958665	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.3045 (DP 335); Illumina 44 of 47 reads carry the allele; ONT undercalls homopolymers	-
+I	8747302	C	CG	8747302	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.2472 (DP 352); Illumina 197 of 206 reads carry the allele; ONT undercalls homopolymers	-
+I	8749419	T	TC	8749419	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.2642 (DP 352); Illumina 106 of 116 reads carry the allele; ONT undercalls homopolymers	-
+V	1052955	A	AG	1052955	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.3013 (DP 302); Illumina 60 of 64 reads carry the allele; ONT undercalls homopolymers	-
+V	1165730	C	CA	1165730	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.2395 (DP 309); Illumina 77 of 88 reads carry the allele; ONT undercalls homopolymers	-
+V	1166136	A	AG	1166136	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.3742 (DP 310); Illumina 108 of 121 reads carry the allele; ONT undercalls homopolymers	-
+V	1270953	C	CT	1270953	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.2444 (DP 311); Illumina 249 of 259 reads carry the allele; ONT undercalls homopolymers	-
+V	1272379	A	AC	1272379	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.2329 (DP 322); Illumina 89 of 93 reads carry the allele; ONT undercalls homopolymers	-
+V	1420999	T	TC	1420999	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.2849 (DP 358); Illumina 157 of 163 reads carry the allele; ONT undercalls homopolymers	-
+V	1425273	T	TC	1425273	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.3195 (DP 338); Illumina 194 of 209 reads carry the allele; ONT undercalls homopolymers	-
+V	1741169	C	CT	1741169	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.2929 (DP 338); Illumina 173 of 178 reads carry the allele; ONT undercalls homopolymers	-
+V	1746595	A	AG	1746595	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.3267 (DP 352); Illumina 151 of 159 reads carry the allele; ONT undercalls homopolymers	-
+V	1978357	A	AG	1978357	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.3846 (DP 338); Illumina 177 of 181 reads carry the allele; ONT undercalls homopolymers	-
+V	1990205	T	TC	1990205	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.2508 (DP 311); Illumina 87 of 98 reads carry the allele; ONT undercalls homopolymers	-
+V	2003800	G	GC	2003800	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.3634 (DP 333); Illumina 113 of 116 reads carry the allele; ONT undercalls homopolymers	-
+V	2075248	T	TC	2075248	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.3896 (DP 326); Illumina 241 of 252 reads carry the allele; ONT undercalls homopolymers	-
+V	2075280	T	TC	2075280	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.2615 (DP 325); Illumina 212 of 232 reads carry the allele; ONT undercalls homopolymers	-
+V	2457403	A	AG	2457403	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.258 (DP 345); Illumina 121 of 125 reads carry the allele; ONT undercalls homopolymers	-
+V	2547967	C	CT	2547967	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.3453 (DP 307); Illumina 141 of 154 reads carry the allele; ONT undercalls homopolymers	-
+V	2611003	T	TC	2611003	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.2673 (DP 333); Illumina 58 of 64 reads carry the allele; ONT undercalls homopolymers	-
+V	2663100	C	CG	2663100	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.2718 (DP 309); Illumina 40 of 43 reads carry the allele; ONT undercalls homopolymers	-
+V	2731785	T	TC	2731785	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.3313 (DP 326); Illumina 191 of 199 reads carry the allele; ONT undercalls homopolymers	-
+V	2834329	T	TC	2834329	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.3165 (DP 357); Illumina 131 of 144 reads carry the allele; ONT undercalls homopolymers	-
+V	2904792	T	TC	2904792	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.3551 (DP 321); Illumina 219 of 229 reads carry the allele; ONT undercalls homopolymers	-
+V	2907411	T	TC	2907411	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.3514 (DP 313); Illumina 152 of 172 reads carry the allele; ONT undercalls homopolymers	-
+V	3093898	A	AG	3093898	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.1887 (DP 302); Illumina 108 of 111 reads carry the allele; ONT undercalls homopolymers	-
+V	3417552	T	TG	3417552	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.3202 (DP 331); Illumina 110 of 130 reads carry the allele; ONT undercalls homopolymers	-
+V	3531852	T	TC	3531852	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.1473 (DP 319); Illumina 184 of 205 reads carry the allele; ONT undercalls homopolymers	-
+V	3882017	A	AG	3882017	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.3515 (DP 293); Illumina 60 of 69 reads carry the allele; ONT undercalls homopolymers	-
+V	3957852	C	CT	3957852	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.177 (DP 322); Illumina 187 of 195 reads carry the allele; ONT undercalls homopolymers	-
+V	4860890	T	TC	4860890	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.3428 (DP 353); Illumina 31 of 36 reads carry the allele; ONT undercalls homopolymers	-
+V	4866329	T	TC	4866329	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.2985 (DP 402); Illumina 151 of 169 reads carry the allele; ONT undercalls homopolymers	-
+V	263671	C	CG	263671	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.3297 (DP 367); Illumina 272 of 335 reads carry the allele; ONT undercalls homopolymers	-
+V	4933598	A	AG	4933598	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.3837 (DP 344); Illumina 131 of 142 reads carry the allele; ONT undercalls homopolymers	-
+V	5165447	T	TC	5165447	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.2948 (DP 346); Illumina 22 of 24 reads carry the allele; ONT undercalls homopolymers	-
+V	5212850	T	TC	5212850	core Clair3 PASS small indel, homopolymer run 1; ONT AF 0.2485 (DP 326); Illumina 175 of 203 reads carry the allele; ONT undercalls homopolymers	-
+V	5520951	A	AG	5520951	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.309 (DP 356); Illumina 46 of 55 reads carry the allele; ONT undercalls homopolymers	-
+V	7427113	A	AG	7427113	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.3495 (DP 309); Illumina 55 of 56 reads carry the allele; ONT undercalls homopolymers	-
+V	7443536	C	CA	7443536	core Clair3 PASS small indel, homopolymer run 1; ONT AF 0.3298 (DP 94); Illumina 6 of 6 reads carry the allele; ONT undercalls homopolymers	-
+V	8227338	T	TC	8227338	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.3279 (DP 3126); Illumina 5 of 5 reads carry the allele; ONT undercalls homopolymers	-
+V	8555346	T	TC	8555346	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.3503 (DP 334); Illumina 254 of 256 reads carry the allele; ONT undercalls homopolymers	-
+V	8559872	C	CT	8559872	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.3232 (DP 328); Illumina 69 of 81 reads carry the allele; ONT undercalls homopolymers	-
+V	8816477	T	TC	8816477	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.3134 (DP 335); Illumina 158 of 177 reads carry the allele; ONT undercalls homopolymers	-
+V	9316708	T	TC	9316708	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.1827 (DP 323); Illumina 90 of 106 reads carry the allele; ONT undercalls homopolymers	-
+V	9670805	A	AG	9670805	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.3503 (DP 334); Illumina 149 of 155 reads carry the allele; ONT undercalls homopolymers	-
+V	10162446	T	TC	10162446	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.2622 (DP 328); Illumina 173 of 195 reads carry the allele; ONT undercalls homopolymers	-
+V	10526507	C	CA	10526507	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.2644 (DP 382); Illumina 147 of 170 reads carry the allele; ONT undercalls homopolymers	-
+V	10558806	C	CA	10558806	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.2932 (DP 365); Illumina 46 of 48 reads carry the allele; ONT undercalls homopolymers	-
+X	2399958	T	TC	2399958	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.2105 (DP 380); Illumina 5 of 6 reads carry the allele; ONT undercalls homopolymers	-
+X	4186344	T	TC	4186344	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.2704 (DP 307); Illumina 76 of 77 reads carry the allele; ONT undercalls homopolymers	-
+X	4186524	A	AG	4186524	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.2557 (DP 309); Illumina 83 of 86 reads carry the allele; ONT undercalls homopolymers	-
+X	4186561	T	TC	4186561	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.2801 (DP 307); Illumina 136 of 141 reads carry the allele; ONT undercalls homopolymers	-
+X	6136270	C	CG	6136270	core Clair3 PASS small indel, homopolymer run 1; ONT AF 0.4241 (DP 290); Illumina 55 of 57 reads carry the allele; ONT undercalls homopolymers	-
+X	8146219	A	AG	8146219	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.3657 (DP 309); Illumina 42 of 48 reads carry the allele; ONT undercalls homopolymers	-
+X	9002483	A	ATG	9002483	core Clair3 PASS small indel, homopolymer run 1; ONT AF 0.1572 (DP 318); Illumina 135 of 147 reads carry the allele; ONT undercalls homopolymers	-
+X	9169337	T	TC	9169337	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.3565 (DP 317); Illumina 140 of 151 reads carry the allele; ONT undercalls homopolymers	-
+X	10116942	T	TC	10116942	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.2151 (DP 344); Illumina 203 of 234 reads carry the allele; ONT undercalls homopolymers	-
+X	10120183	A	AG	10120183	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.356 (DP 323); Illumina 68 of 73 reads carry the allele; ONT undercalls homopolymers	-
+X	10123735	A	AG	10123735	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.3982 (DP 334); Illumina 152 of 175 reads carry the allele; ONT undercalls homopolymers	-
+X	1146874	C	CA	1146874	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.3072 (DP 306); Illumina 194 of 212 reads carry the allele; ONT undercalls homopolymers	-
+X	1162016	C	CT	1162016	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.2785 (DP 316); Illumina 62 of 67 reads carry the allele; ONT undercalls homopolymers	-
+X	1162656	A	AG	1162656	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.3365 (DP 318); Illumina 126 of 131 reads carry the allele; ONT undercalls homopolymers	-
+X	1567261	C	CA	1567261	core Clair3 PASS small indel, homopolymer run 3; ONT AF 0.3559 (DP 340); Illumina 218 of 229 reads carry the allele; ONT undercalls homopolymers	-
+X	1572143	T	TC	1572143	core Clair3 PASS small indel, homopolymer run 2; ONT AF 0.3613 (DP 357); Illumina 136 of 144 reads carry the allele; ONT undercalls homopolymers	-

@@ -1,0 +1,43 @@
+isolate	lineage	illumina_III-L_call	illumina_depth_at_site	depth_ratio_to_chrom	zero_depth	assembly	assembly_class
+DF5062	LL	unresolved	0.000	0.000	True	true	derived (III-L.1 absent; junction)
+JU1355	LL	unresolved	0.000	0.000	True	false	NA
+JU1425	LL	canonical	42.502	0.736	False	false	NA
+JU149	LL	canonical	20.856	0.350	False	false	NA
+JU1642	LL	canonical	35.373	0.770	False	false	NA
+JU170	LL	canonical	7.448	0.193	False	false	NA
+JU1768	LL	canonical_low_mapq	6.527	0.128	False	false	NA
+JU1796	LL	canonical	17.687	0.401	False	false	NA
+JU1881	LL	unresolved	0.000	0.000	True	false	NA
+JU1916	LL	canonical	32.418	0.996	False	false	NA
+JU495	LL	unresolved	0.000	0.000	True	false	NA
+JU730	LL	canonical	14.318	0.324	False	false	NA
+JU737	LL	canonical	26.080	0.742	False	false	NA
+PS320	LL	unresolved	0.050	0.001	True	false	NA
+BC4783	NML	unresolved	0.000	0.000	True	false	NA
+CEZ-010	NML	canonical	16.015	0.396	False	true	CEW1-like (contig begins at the III-L.1 cut position; GRS not assembled)
+CEZ-047	NML	unresolved	15.463	0.568	False	true	III-L.1 motif deleted (III:16166-16302, 137 bp; flanks retained)
+CEZ-061	NML	unresolved	13.284	0.398	False	true	CEW1-like (III-L.1 intact)
+CEZ-077	NML	canonical	18.567	0.387	False	true	III-L.1 motif deleted (III:16265-16306, 42 bp; flanks retained)
+CEZ-083	NML	canonical_low_mapq	8.468	0.271	False	true	CEW1-like (III-L.1 intact)
+CEZ-107	NML	unresolved	0.000	0.000	True	true	derived (III-L.1 absent; junction)
+CEZ-119	NML	canonical	8.328	0.320	False	true	CEW1-like (III-L.1 intact)
+CEZ-144	NML	canonical	19.552	0.385	False	true	III-L.1 motif deleted (III:16110-16302, 193 bp; flanks retained)
+CEZ-156	NML	canonical	23.522	0.436	False	true	III-L.1 motif deleted (III:16031-16302, 272 bp; flanks retained)
+CEZ-166	NML	canonical	57.075	0.432	False	true	III-L.1 motif deleted (III:16100-16302, 203 bp; flanks retained)
+CEZ-224	NML	canonical_low_mapq	5.597	0.173	False	true	CEW1-like (III-L.1 intact)
+CEZ-253	NML	canonical	10.398	0.221	False	true	CEW1-like (contig begins at the III-L.1 cut position; GRS not assembled)
+CEZ-263	NML	canonical	16.562	0.267	False	true	CEW1-like (III-L.1 intact)
+CEZ-274	NML	canonical	11.567	0.281	False	true	CEW1-like flanks (III-L.1 motif degraded, k=4)
+DF5103	NML	canonical	41.886	0.391	False	true	CEW1-like (III-L.1 intact)
+DF5110	NML	canonical	56.214	0.564	False	true	CEW1-like (III-L.1 intact)
+JU1094	NML	non_canonical	0.000	0.000	True	false	NA
+JU177	NML	canonical	48.761	0.707	False	false	NA
+JU178	NML	canonical	21.100	0.680	False	false	NA
+JU2551	NML	canonical	18.030	0.622	False	false	NA
+CEW1	SML	canonical	269.100	1.191	False	true	NA
+DF5111	SML	unresolved	0.000	0.000	True	true	derived (III-L.1 absent; junction)
+DF5123	SML	canonical	38.463	0.301	False	true	CEW1-like flanks (III-L.1 motif degraded, k=4)
+JU1005	SML	canonical	41.821	0.689	False	false	NA
+JU136	SML	canonical	67.353	1.491	False	false	NA
+JU1431	SML	canonical	27.806	1.021	False	false	NA
+JU993	excluded	canonical	17.677	0.536	False	false	NA

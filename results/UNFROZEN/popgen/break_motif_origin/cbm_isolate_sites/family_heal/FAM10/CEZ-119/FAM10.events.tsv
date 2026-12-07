@@ -1,0 +1,3 @@
+isolate	read	class	read_pos	kmer	mm	chrom	ref_pos	mapq	aln_gap	locus	anchor	anchor_ends
+CEZ-119	SRR24686389.255540	rev_healed	360	TAAGCCGAAACCCAAT	1	V	26135	2	0	V-L.2	II:8999888-9000603- mapq60	II-R
+CEZ-119	SRR24686389.52896	intact	56	ATATTTATGGTCTGGGCTTAGCCGAAACCCAAT	0	V	21236	60	0	V-L.4	.	none

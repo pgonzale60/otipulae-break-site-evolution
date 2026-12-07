@@ -1,0 +1,87 @@
+{
+ "contig": "ENA|JASJZN010000005|JASJZN010000005.1",
+ "contig_len_in_fa": 60000,
+ "block": {
+  "ctg_start0": 12099,
+  "ctg_end0": 13121,
+  "len": 1022,
+  "strand_vs_cew1_IV": "-",
+  "cew1_IV_start0": 11180769,
+  "cew1_IV_end0": 11181796,
+  "mapq": 60
+ },
+ "left_flank": {
+  "ctg_start0": 7668,
+  "ctg_end0": 12097,
+  "cew1": "IV:28147-32648",
+  "strand": "+"
+ },
+ "right_flank": {
+  "ctg_start0": 13354,
+  "ctg_end0": 15230,
+  "cew1": "V:26323-28191",
+  "strand": "+"
+ },
+ "gap_block_to_right_flank": 233,
+ "V_inward": {
+  "ctg_start0": 19552,
+  "ctg_end0": 60000,
+  "cew1": "V:30738-68801",
+  "strand": "+"
+ },
+ "V_inward_first_cew1_base_1": 30739,
+ "healed_point": {
+  "n_telomere_joined_reads_total": 39,
+  "n_reads_confidently_placed": 33,
+  "retained_start0_median": 13186,
+  "retained_start0_min": 13172,
+  "retained_start0_max": 13197,
+  "n_reads_aln_start_at_block_end": 28
+ },
+ "fam10_33mer_CEW1_V-L.2": "ATATTTATGGTCTGGGCTTAGCCGAAACCCAAT",
+ "fam10_kept_half_21_33": "GCCGAAACCCAAT",
+ "kept_half_anchor_ctg0": 13188,
+ "germline_window_for_motif_33mer_ctg0": [
+  13168,
+  13201
+ ],
+ "germline_window_seq": "ACAGAGCTTAGTCTATGAAAGCCGAAACCCAAT",
+ "germline_window_pwm": -47.67,
+ "germline_window_pos1_20_hamming_vs_FAM10": 16,
+ "distance_block_end_to_kept_half_start": 67,
+ "healed_point_minus_kept_half_start": -2,
+ "best_full33_pwm_within_600bp_of_healed_point": {
+  "score": -28.9,
+  "ctg0": 13270,
+  "strand": "-",
+  "seq": "TTGTGTAAGGCTTTTGTTTGCATCCAACGAAAA"
+ },
+ "weakest_cew1_site_pwm": 28.06,
+ "IV-R.1_33mer": "TATAATTGGGTGCGGGCCTAGCCAAAGCCCAAA",
+ "IV-R.1_positions_21_33": "GCCAAAGCCCAAA",
+ "IV-R.1_kept_half_mismatches_vs_healed": 3,
+ "IV-R.1_cew1_pos_1": 11180053,
+ "block_cew1_end_minus_IV-R.1_cut_bp": 717,
+ "divergence": {
+  "block_vs_IV-R": 0.0334,
+  "V_inward_flank_windows_n": 40,
+  "V_inward_flank_median": 0.008150000000000001,
+  "V_inward_flank_min": 0.001,
+  "V_inward_flank_max": 0.0963
+ },
+ "block_paralogues_in_CEW1_ge300bp": 3,
+ "tsd": {
+  "block": {
+   "k_exact": 0,
+   "best_k_any_shift": 4,
+   "best_seq": "CAGC",
+   "p_null_ge": 0.741
+  },
+  "block_plus_to_kept_half_start": {
+   "k_exact": 1,
+   "best_k_any_shift": 4,
+   "best_seq": "CAAT",
+   "p_null_ge": 0.7545
+  }
+ }
+}

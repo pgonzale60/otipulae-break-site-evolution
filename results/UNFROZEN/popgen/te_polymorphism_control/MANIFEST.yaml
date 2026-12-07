@@ -1,0 +1,47 @@
+analysis: te_polymorphism_control
+issue: "pgonzale60/PDE_origin#98"
+date: "2026-11-27"
+purpose: >
+  Positive control for mobile-element activity across the exact same 21 post-#294
+  O. tipulae assemblies used in cbm_hunt (#353). Tests whether these genomes have
+  diverged enough to show active TE/Helitron insertion-deletion polymorphism, and
+  whether any polymorphic TE insertion carries a CBM (sfe_foci_r50, score >= 23.1743).
+script: scripts/popgen/te_polymorphism_control.py
+farm22_job_id: 565651
+farm22_work_dir: "$SCRATCH/Oscheius_tipulae/te_poly_control"
+inputs:
+  genomes21: results/UNFROZEN/popgen/break_motif_origin/cbm_hunt/inputs/genomes21.tsv
+  lineage: results/UNFROZEN/popgen/lineage_pi_dstat/isolate_lineage.tsv
+  te_library: "$TOL/Oscheius_tipulae/analysis/popgen_break_motif_origin/grs_character/te/inputs/earlgrey_combined_library.fasta"
+  motif: configs/motifs/nxOscTipu1.1.sfe_foci_r50.meme
+  bg0: results/UNFROZEN/popgen/break_motif_origin/m1_fimo_specificity/nxOscTipu1.1.bg0.txt
+parameters:
+  aligner: "minimap2 -x asm20 -c --eqx --secondary=no (primary tp:A:P, MAPQ >= 20, aligned_len >= 5000 bp)"
+  sv_len_range: "200 - 20,000 bp (<= 5% N bases)"
+  te_classification: "blastn -task blastn -dust no -soft_masking false -perc_identity 80 -evalue 1e-10; TE-mediated SV = single Earl Grey TE family covers >= 70% of SV length"
+  locus_clustering: "same (chrom, sv_type, best_family), CEW1 ref_pos within +-50 bp, length ratio >= 0.8"
+  cbm_scan: "fimo --text --thresh 1e-4 --bfile nxOscTipu1.1.bg0.txt nxOscTipu1.1.sfe_foci_r50.meme"
+results_summary:
+  isolates_compared_to_cew1: 20
+  total_te_sv_instances: 17337  # corrected from 17334 (#98): run.out line "TE-mediated SVs (single-family cov >= 0.7): 17337 / 48193" and per_isolate_summary.tsv te_svs sum
+  distinct_polymorphic_te_loci: 3244
+  by_class:
+    DNA: "942 loci (724 INS, 218 DEL; 490 private; 360 poly within CEZ; 29 in GRS; median 1,244 bp)"
+    LINE: "299 loci (234 INS, 65 DEL; 144 private; 138 poly within CEZ; 10 in GRS; median 761 bp)"
+    LTR: "61 loci (43 INS, 18 DEL; 31 private; 23 poly within CEZ; 0 in GRS; median 262 bp)"
+    RC_Helitron: "47 loci (30 INS, 17 DEL; 28 private; 24 poly within CEZ; 6 in GRS; median 7,212 bp)"
+    Satellite: "53 loci (29 INS, 24 DEL; 28 private; 27 poly within CEZ; 3 in GRS; median 531 bp)"
+    Unknown: "1,839 loci (1,350 INS, 489 DEL; 955 private; 718 poly within CEZ; 35 in GRS; median 453 bp)"
+    other_ncRNA: "3 loci (1 snRNA, 1 tRNA, 1 rRNA)"
+  in_grs_total: 83
+  in_subtelo_200kb_total: 151
+  poly_within_cez_total: 1293
+  cbm_seeding_test:
+    te_loci_with_cbm_ge_23p17: 0
+    max_fimo_score_all_te_svs: "15.0642 (DF5111_INS_770, DNA/TcMar-Tc1 at IV:6,186,894 centre)"
+    max_fimo_score_helitrons: "0.0 (0 hits at p < 1e-4 across all 47 polymorphic Helitron loci)"
+outputs:
+  - per_isolate_summary.tsv
+  - te_class_summary.tsv
+  - polymorphic_te_loci.tsv
+  - cbm_in_te_svs.tsv

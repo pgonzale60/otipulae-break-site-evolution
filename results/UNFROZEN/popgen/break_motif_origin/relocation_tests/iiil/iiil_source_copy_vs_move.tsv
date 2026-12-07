@@ -1,0 +1,21 @@
+isolate	source_site	family	state_in_isolate	assembly_block_identity	ont_reads_status	ont_reads_mq20	ont_span_reads	seq_call	ont_deletions	selected_by
+CEZ-047	V-L.4	FAM10	present_intact	0.871	conserved	33	41	intact_reads		distal_block_donor
+CEZ-107	IV-L.3	FAM10	deleted		no_coverage	0	2	deleted	D:IV:25933-26710:778:x1;D:IV:25933-26712:780:x1	junction_motif_family
+CEZ-107	V-L.2	FAM10	no_data		low_coverage	1	0	unknown		junction_motif_family
+CEZ-107	V-L.4	FAM10	present_intact	0.853	conserved	4	2	intact_reads		junction_motif_family
+CEZ-156	V-L.4	FAM10	present_intact	0.881	conserved	38	44	intact_reads		distal_block_donor
+DF5062	I-L.3	FAM03	no_data		no_coverage	0	0	unknown		junction_motif_family
+DF5062	III-R.2	FAM03	no_data		no_coverage	0	0	unknown		junction_motif_family
+DF5062	V-R.2	FAM03	no_data		no_coverage	0	0	unknown		junction_motif_family
+DF5062	X-L.2	FAM03	present_intact		no_coverage	0	0	intact_reads		junction_motif_family
+DF5062	X-L.3	FAM03	present_intact		no_coverage	0	0	intact_reads		junction_motif_family
+DF5062	X-R.2	FAM03	present_intact		low_coverage	1	2	intact_reads		junction_motif_family
+DF5062	I-L.2	FAM02	present_intact		variant_motif_retained	4	4	intact_reads		distal_block_donor
+DF5062	IV-L.3	FAM10	present_intact		conserved	8	0	intact_reads		distal_block_donor
+DF5062	V-L.4	FAM10	present_motif_degraded	0.59	conserved	38	19	below_reads		distal_block_donor
+DF5111	I-L.3	FAM03	no_data		no_coverage	0	0	unknown		junction_motif_family
+DF5111	III-R.2	FAM03	no_data		no_coverage	0	0	unknown		junction_motif_family
+DF5111	V-R.2	FAM03	no_data		no_coverage	0	0	unknown		junction_motif_family
+DF5111	X-L.2	FAM03	no_data		no_coverage	0	0	unknown		junction_motif_family
+DF5111	X-L.3	FAM03	no_data		no_coverage	0	0	unknown		junction_motif_family
+DF5111	X-R.2	FAM03	no_data		no_coverage	0	1	unknown		junction_motif_family

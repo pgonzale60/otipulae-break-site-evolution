@@ -1,0 +1,17 @@
+isolate	end	contig	canonical_position	derived_position	canonical_mq20	canonical_all_mapq	derived_mq20	derived_all_mapq	cew1_local_depth	canonical_sequence	direction	conditional_canonical_share_upper95	platform	frame
+DF5123	IV-L	IV	39782	33039	0	0	38	66	0.000	canonical interval deleted	outward in CEW1	NA	ILL	CEW1
+DF5123	IV-L	IV	39782	33039	0	0	15	18	NA	canonical interval deleted	outward in CEW1	NA	ONT	CEW1
+DF5123	IV-L	ENA|JASJYY010000013|JASJYY010000013.1	NA	6494	NA	NA	22	38	NA	canonical interval deleted	outward in CEW1	NA	ONT	carrier
+JU1094	IV-L	IV	39782	26261	0	0	31	43	7.249	unresolved	outward in CEW1	0.0921	ILL	CEW1
+JU1094	III-L	III	16298	16938	0	0	53	54	0.000	unresolved	inward in CEW1	NA	ILL	CEW1
+CEZ-138	V-L	V	30663	26100	0	0	12	27	11.6560	unresolved	outward in CEW1	0.2209	ONT	CEW1
+DF5103	I-L	I	27184	NA	0	0	NA	NA	0.000	unresolved	provisionally outward	NA	ILL	CEW1
+DF5103	I-L	ENA|JASJZB010000001|JASJZB010000001.1	NA	3836	NA	NA	36	45	NA	unresolved	provisionally outward	NA	ILL	carrier
+DF5103	I-L	I	27184	NA	0	0	NA	NA	NA	unresolved	provisionally outward	NA	ONT	CEW1
+DF5103	I-L	ENA|JASJZB010000001|JASJZB010000001.1	NA	3836	NA	NA	54	55	NA	unresolved	provisionally outward	NA	ONT	carrier
+CEZ-083	V-L	V	30663	NA	0	0	NA	NA	0.587	unresolved	provisionally outward	NA	ILL	CEW1
+CEZ-083	V-L	ENA|JASJZN010000005|JASJZN010000005.1	NA	13108	NA	NA	9	9	NA	unresolved	provisionally outward	NA	ILL	carrier
+CEZ-083	V-L	V	30663	NA	0	0	NA	NA	NA	unresolved	provisionally outward	NA	ONT	CEW1
+CEZ-083	V-L	ENA|JASJZN010000005|JASJZN010000005.1	NA	13108	NA	NA	33	33	NA	unresolved	provisionally outward	NA	ONT	carrier
+CEZ-138	I-L	I	27184	NA	0	0	NA	NA	0.0000	unresolved	unresolved	NA	ONT	CEW1
+CEZ-138	I-L	ENA|JASJZK010000001|JASJZK010000001.1	NA	13251	NA	NA	51	51	NA	unresolved	unresolved	NA	ONT	carrier

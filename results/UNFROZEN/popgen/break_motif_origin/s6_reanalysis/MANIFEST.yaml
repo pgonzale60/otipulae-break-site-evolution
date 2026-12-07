@@ -1,0 +1,31 @@
+analysis: s6_reanalysis (#98 analysis 2; Dockendorff et al. 2022 Table S6, 399 SFEs, on nxOscTipu1.2 and the 1.2 CBM PWM; recurrence in the 42-isolate cbmdiscovery panel)
+issue: "pgonzale60/PDE_origin#98"
+date: "2026-12-01"
+scripts:
+  - {path: scripts/popgen/s6_reanalysis.py, role: "lift, locate, score, site relation, panel recurrence and shifted-position null; all outputs"}
+  - {path: scripts/popgen/cbm_frame_1p2.py, role: "Scorer, Lifter, site_kmers (imported)"}
+  - {path: scripts/popgen/t9_t4_sfe_blocks.py, role: "read_s6 (imported; md5-pinned xlsx reader)"}
+command: "python3 scripts/popgen/s6_reanalysis.py <mmc7.xlsx> <nxOscTipu1.2.primary.fa>  (local, ~1 s)"
+inputs:
+  table_s6: {path: "~/Downloads/1-s2.0-S0960982222016918-mmc7.xlsx (not committed)", md5: eee2d78a9a48ed3b9d3c2fa2ea068d40, sha256: 34c8790ef1dadfbcf50c6d87d8786a3be75a2adf5fcdf1d6b2f193819c0003f5, note: "Dockendorff et al. 2022 Curr Biol Table S6, sheet 'Table S6. 399 SFEs'; positions on nxOscTipu1.1 (S6 `end` used as the 1-based position)"}
+  genome_1p2: {path: "$SCRATCH/Oscheius_tipulae/popgen_6a/ref/nxOscTipu1.2.primary.fa (local copy)", sha256: 7bbc821bde65e346c533361382d3a2c56b316f23beb7e6a363bf37758c1a2f09}
+  motif: {path: configs/motifs/nxOscTipu1.2.cbm_hit_r25.meme, sha256: 64241287ab720417b0e7654cbb8cb612120b0d4a02b6fc84046fc43d57fb1dee}
+  edits: {path: frame_1p2/inputs/edits_nxOscTipu1.1_to_1.2.tsv, sha256: c98af2161e45f1575a601b6c598246557cd6bfa4a20c1aa8b91664f54891623a}
+  grs: {path: frame_1p2/grs_intervals_1p2.bed, sha256: faf8ba9a8455d63ad9e5c129f08593f590211b7601a1ada9a2ffae980fc2bd7c}
+  sites: {path: site_ids/site_ids.tsv, sha256: ef33168662172284f66f78957fe7405a2e86afff5643c6cc788d5b82c18ac0b5}
+  thresholds: {path: min_substitutions/thresholds.tsv, sha256: 195c729923858eb69d914031b5a406f734bf8711735c10353bb23ab73cf00e82, note: "weakest_site 28.06, weakest_canonical 29.44, median_canonical 40.08"}
+  panel_queries: {path: cbmdiscovery_panel/inputs/query.fa, sha256: 1685fe883d974530d93997d3e66e695d66475a811fb915537773ee40c9bc7e16}
+  panel_relaxed_paf: {path: cbmdiscovery_panel/inputs/query_vs_1.2.relaxed.paf, sha256: 7c127c0d602905ef7d3342f830e7da05569f9658afbff7b2a410596e3d28adca}
+  panel_samples: {path: cbmdiscovery_panel/inputs/sample_stats.tsv, sha256: 31d9259aeb625595d53248b69dfc0cf9672ea68abebb68128141f7d229853a32}
+parameters: {search_bp: 200, flank_bp: 100, site_match_bp: 10, near_bp: 500, panel_slack_bp: 150, top_set_ratio: 0.8, copy_mismatches: 5, shifts_bp: [-10000, -5000, 5000, 10000]}
+outputs:
+  s6_sites.tsv: "one row per S6 entry: class, 1.1 and 1.2 positions, 51-mer location and mismatches on 1.2, compartment, site relation (site / near_site / off), closest site 33-mer, S6 FIMO60/40 flags, best score in the 51-mer and in +-100 bp, minimum substitutions to the three thresholds, S6 strain values, panel isolates (any / unique tiers), S6 strains recovered by the panel"
+  class_summary.tsv: "per class x site relation: counts, scores, k, S6 strain-pair recovery, panel hits against the shifted-position null"
+  sites25_vs_s6.tsv: "the 25 CEW1 sites with the S6 entry at each (distance in bp)"
+  common_to_sites.tsv: "the 66 `common` entries mapped to the 25 sites"
+notes:
+  - "Four classes by S6 name: ref (12 canonical), common (66, >1 strain), unique (76, one strain), lowFreq (245, one strain at low read frequency)."
+  - "386/399 51-mers are exact on 1.2 at the lifted position. 4 of the 13 mismatched are the canonical sites with break-site corrections (III-R, V-L, V-R, X-L), where the 1-bp indels shift the register."
+  - "Scores and k for near_site entries describe the adjacent site's motif, which lies in their +-100 bp window; their own 51-mers score <= -43."
+  - "24 of the 42 panel isolates are Dockendorff's strains and the panel uses their WGS libraries (PRJNA882448): agreement there is a method comparison on the same reads. The 18 CEZ/DF isolates are independent."
+  - "Panel tiers: `unique` = PDE window with one top alignment within 150 bp; `any` adds multi-copy windows and LOW_COHERENCE anchors. The `any` tier is near background in the GRS (lowFreq off: 61 entries hit vs 27 at shifted positions); use `unique`."

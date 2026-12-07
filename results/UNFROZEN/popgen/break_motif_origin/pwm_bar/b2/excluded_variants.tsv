@@ -1,0 +1,15 @@
+site	code	isolate	reason
+I-L.2	a	DF5062	somatic end not at this site
+II-R.2	a	DF5123	somatic end not at this site
+II-R.2	a	CEZ-047	somatic end not at this site
+II-R.2	a	CEZ-166	somatic end not at this site
+II-R.2	a	CEZ-274	somatic end not at this site
+II-R.2	a	DF5103	somatic end not at this site
+II-R.2	a	DF5110	somatic end not at this site
+II-R.2	b	CEZ-083	somatic end not at this site
+II-R.2	c	CEZ-107	somatic end not at this site
+IV-L.2	a	CEZ-107	somatic end not at this site
+IV-R.1	b	CEZ-138	somatic end not at this site
+V-L.2	a	DF5062	somatic end not at this site
+V-L.4	a	DF5062	somatic end not at this site
+V-R.1	a	CEZ-274	own ONT reads give a different allele

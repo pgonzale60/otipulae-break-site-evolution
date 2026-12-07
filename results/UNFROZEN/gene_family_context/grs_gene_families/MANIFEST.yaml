@@ -1,0 +1,151 @@
+analysis: grs_gene_families_polished
+issue: "#308"
+parent_issue: "#98"
+date: "2026-11-25"
+description: >
+  Direct results for the 97 GRS protein-coding genes in the polished CEW1 annotation
+  from the 31-species polished OrthoFinder run (Results_Nov25), InterProScan on
+  nxOscTipu1.polished, Earl Grey repeats, and developmental RNA-seq/22G expression tables.
+  Reconciles all GRS gene families, domains, orientation, and expression metrics against
+  the earlier transfer used in GBE draft §2–§4.
+
+inputs:
+  rnaseq_table: "/lustre/scratch122/tol/teams/blaxter/users/pg17/tol_nematodes/Oscheius_tipulae/analysis/nxOscTipu1.1/rnaseq_polished/grs_97_polished_22g_mapq30_vs_rnaseq_unique.tsv"
+  gff3: "/lustre/scratch122/tol/teams/blaxter/users/pg17/analyses/annotation_audit_canonical22/cohort22_polished/gff3/nxOscTipu1.polished.gff3"
+  orthofinder_orthogroups: "/lustre/scratch122/tol/teams/blaxter/users/pg17/analyses/mp6_nuclease_discovery/run_04_orthofinder_polished31/blast_working_dir/OrthoFinder/Results_Nov25/Orthogroups/Orthogroups.tsv"
+  orthofinder_unassigned: "/lustre/scratch122/tol/teams/blaxter/users/pg17/analyses/mp6_nuclease_discovery/run_04_orthofinder_polished31/blast_working_dir/OrthoFinder/Results_Nov25/Orthogroups/Orthogroups_UnassignedGenes.tsv"
+  interproscan: "/lustre/scratch122/tol/teams/blaxter/users/pg17/analyses/annotation_audit_canonical22/cohort22_polished/interpro/nxOscTipu1.polished.iprscan.tsv.gz"
+  repeats: "/lustre/scratch122/tol/teams/blaxter/users/pg17/freeze/W2/earlgrey/nxOscTipu1.1/nxOscTipu1.1.primary.filteredRepeats.gff3.gz"
+  old_annotation_transfer: "/lustre/scratch122/tol/teams/blaxter/users/pg17/tol_nematodes/Oscheius_tipulae/analysis/nxOscTipu1.1/small_rna/qc/grs_99_genes_annotated.tsv"
+  old_cew1_coordinates: "/lustre/scratch122/tol/teams/blaxter/users/pg17/tol_nematodes/Oscheius_tipulae/analysis/popgen_break_motif_origin/grs_character/te/cew1_grs_genes.tsv"
+
+old_to_new_family_reconciliation:
+  OG0000641:
+    status: "SPLIT"
+    old_draft_state: "35 CEW1 members, 27 in GRS on 11 ends, 10/31 species, C. elegans absent"
+    new_results:
+      OG0001161:
+        grs_genes: 19
+        ends: "11/12 (all except II-L: I-L, I-R, II-R, III-L, III-R, IV-L, IV-R, V-L, V-R, X-L, X-R)"
+        cew1_total: 21
+        n_species: 11
+        c_elegans_present: false
+        orientation: "19/19 outward (100%)"
+        expression: "median peak 0.78 TPM; 13/19 < 1.0 TPM"
+        antisense_22g_mapq30_rpk: 217.6
+        domains: "no domain in 18/19; PF00097 in 1 gene (GMR_IV.IVG6)"
+        note: "Core lineage-restricted subtelomeric family"
+      OG0010205:
+        grs_genes: 4
+        ends: "4/12 (I-L, III-R, V-R, X-R)"
+        cew1_total: 4
+        n_species: 4
+        c_elegans_present: false
+        orientation: "4/4 outward (100%)"
+      OG0019620:
+        grs_genes: 3
+        ends: "3/12 (IV-L, V-R, X-R)"
+        cew1_total: 3
+        n_species: 1
+        c_elegans_present: false
+        orientation: "3/3 outward (100%)"
+      OG0000007:
+        grs_genes: 1
+        orientation: "1/1 outward (GMR_X.XG3089)"
+        domains: "PF14214 (Helitron helicase-like domain at N-terminus)"
+        note: "GMR_X.XG3089 carries PF14214 (Helitron helicase): the old OG0000641 had absorbed a Helitron model, and the new run separates it out."
+    summary: "All 27 old OG0000641 genes are outward (27/27), including all 26 lineage-restricted members (OG0001161 + OG0010205 + OG0019620) and GMR_X.XG3089 (separated into OG0000007)."
+
+  OG0000078:
+    status: "MAPS_TO_NEW_OG"
+    old_draft_state: "19 CEW1 members, 10 in GRS on 6 ends, 22/31 species, PF14214/PF05970"
+    new_results:
+      OG0000081:
+        grs_genes: 12
+        ends: "6/12 (I-R, II-L, III-R, IV-L, V-R, X-R)"
+        cew1_total: 16
+        n_species: 21
+        c_elegans_present: false
+        species_change_vs_draft: "22/31 species with C. elegans (old OG0000078) -> 21/31 species without C. elegans (new OG0000081)"
+        orientation: "12/12 outward (100%)"
+        domains: "PF20209 (DUF6570), PF05970 (PIF1-like helicase)"
+        expression: "median peak 74.0 TPM; 0/12 < 1.0 TPM"
+        note: "22/31 species with C. elegans -> 21/31 without it (draft 'including C. elegans' sentence changes). Recovers 11 old OG0000078 genes plus 1 previously unassigned gene (GMR_II.IIG22)."
+
+  OG0000012:
+    status: "MAPS_TO_NEW_OG"
+    old_draft_state: "4 GRS genes, Helitron/PIF1"
+    new_results:
+      OG0000007:
+        grs_genes: 3
+        cew1_total: 43
+        n_species: 25
+        c_elegans_present: true
+        domains: "PF14214 (Helitron helicase), PF05970 (PIF1-like helicase)"
+      UNASSIGNED:
+        grs_genes: 1
+        note: "GMR_IV.IVG2 is an unassigned singleton in 31-species proteome"
+
+  OG0012909:
+    status: "HOLDS_1_TO_1"
+    old_draft_state: "6 GRS genes on 5 ends, 7 CEW1 members, O. tipulae only (1/31), no annotated domain"
+    new_results:
+      OG0014255:
+        grs_genes: 6
+        ends: "5/12 (I-R, II-R, IV-L, V-R, X-R)"
+        cew1_total: 6
+        n_species: 1
+        c_elegans_present: false
+        orientation: "0/6 outward (all 6 inward / transcribed toward centromere)"
+        expression: "median peak 1.86 TPM; 2/6 < 1.0 TPM"
+
+  OG0003978:
+    status: "HOLDS_1_TO_1"
+    old_draft_state: "3 GRS genes, SET domain, PF00856"
+    new_results:
+      OG0004041:
+        grs_genes: 3
+        ends: "2/12 (III-R, X-R)"
+        cew1_total: 5
+        n_species: 29
+        c_elegans_present: false
+        orientation: "0/3 outward (all 3 inward)"
+        domains: "PF00856 (SET domain)"
+        expression: "median peak 27.25 TPM; 0/3 < 1.0 TPM"
+
+  unassigned_genes:
+    status: "REDUCED"
+    old_draft_state: "22 genes without orthogroup (unassigned or new models)"
+    new_results:
+      unassigned_count: 14
+      assigned_to_ogs: 8
+      breakdown: "14 unassigned singletons; 8 assigned to multi-species orthogroups (OG0000001, OG0000007, OG0000020, OG0000081, OG0000119, OG0001981, OG0002907, OG0013603)"
+
+recomputed_draft_numbers:
+  section_2_annotation:
+    grs_genes: 97
+    evidence_levels:
+      transcript_supported: 36
+      homology_only: 61
+    te_tier:
+      putative_host: 45
+      ambiguous_te_derived: 48
+      definitive_te: 4
+  section_3_expression_and_22g:
+    main_family:
+      id: "OG0001161"
+      median_peak_tpm: 0.78
+      count_lt_1_tpm: "13 / 19 (68.4%)"
+      median_antisense_22g_rpk: 217.6
+    other_grs_genes:
+      median_antisense_22g_rpk: 37.3
+  section_4_orientation:
+    main_family_OG0001161: "19 / 19 outward (100.0%)"
+    all_OG0000641_derived_lineage_restricted: "26 / 26 outward (100.0%)"
+    helitron_OG0000081: "12 / 12 outward (100.0%)"
+    total_grs_genes: "73 / 97 outward (75.3%, binomial p = 6.0e-7)"
+
+outputs:
+  - grs_97_gene_models.tsv
+  - grs_family_summary.tsv
+  - MANIFEST.yaml

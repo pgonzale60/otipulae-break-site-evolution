@@ -1,0 +1,34 @@
+analysis: derived chromosome-end states on the core tree and 9d callability of derived events (#98, section 5 tempo coda)
+branch: feat/issue-98-site-usage-matrix
+scripts:
+  - {path: scripts/popgen/derived_events_tree.py, role: 'states per end, Sankoff/Fitch min changes, per-state origins, monophyly, class totals'}
+  - {path: scripts/popgen/derived_events_callability.py, role: 'applies the 9d callability rule (imports cbm_te_per_copy_turnover.py) to each derived event'}
+commands:
+  - >-
+    python3 scripts/popgen/derived_events_tree.py results/UNFROZEN/popgen/break_motif_origin/site_history
+    results/UNFROZEN/popgen/break_motif_origin/site_usage_matrix/somatic_end/somatic_end_calls.tsv
+    results/UNFROZEN/popgen/break_motif_origin/site_history/derived_events
+  - >-
+    python3 scripts/popgen/derived_events_callability.py /tmp/aln9d /tmp/aln9d/ref.fai
+    results/UNFROZEN/popgen/break_motif_origin/frame_1p2/grs_intervals_1p2.bed
+    results/UNFROZEN/popgen/break_motif_origin/site_history/analysis9d/cbm_gains.tsv
+    results/UNFROZEN/popgen/break_motif_origin/site_history/derived_events/derived_event_callability.tsv
+  - 'alignment copy: f22 "cd $SCRATCH/Oscheius_tipulae/te_per_copy_9d/aln; tar czf - *.aln.tsv *.gaps.tsv | base64" -> /tmp/aln9d (not committed); fai from $SCRATCH/Oscheius_tipulae/popgen_6a/ref/nxOscTipu1.2.primary.fa.fai'
+inputs:
+  core_tree: {path: results/UNFROZEN/popgen/break_motif_origin/site_history/analysis9/core.nwk, sha256: 770a87d12cb194b31c189f770330f1b3a588ac020381b1574df1452c68477ae5}
+  isolates: {path: results/UNFROZEN/popgen/break_motif_origin/site_history/isolates.tsv, sha256: ce06da8971cb01e74e08ecaea8edd0f394957f3f765a1f47310b7941a5640a22}
+  somatic_end_calls: {path: results/UNFROZEN/popgen/break_motif_origin/site_usage_matrix/somatic_end/somatic_end_calls.tsv, sha256: 49bf5ee65b6a8ff5039970b38d1a38d632cc752b82f08a38c377d3b54c428ffc}
+  cbm_gains_9d: {path: results/UNFROZEN/popgen/break_motif_origin/site_history/analysis9d/cbm_gains.tsv, sha256: d00502b6450eec3c02c74d5458642e5ae5e766a940d38dc3e087c8d01d8d4943}
+  summary_results_9d: {path: results/UNFROZEN/popgen/break_motif_origin/site_history/analysis9d/summary_results.tsv, sha256: 8344c30fced34b352cd124ea28a07452f836e6b6a0c83e75d7fec62924b0b655}
+  grs_bed: {path: results/UNFROZEN/popgen/break_motif_origin/frame_1p2/grs_intervals_1p2.bed, sha256: faf8ba9a8455d63ad9e5c129f08593f590211b7601a1ada9a2ffae980fc2bd7c}
+  alignments_9d: 'Farm22 $SCRATCH/Oscheius_tipulae/te_per_copy_9d/aln/*.aln.tsv (job 549764; CEZ-107 sha256 2b7a72bb...f24c2 matches analysis9d MANIFEST)'
+  fai: {path: 'Farm22 popgen_6a/ref/nxOscTipu1.2.primary.fa.fai', sha256: ee99712b5203b7262485dafa60dadf1fc6d9b947a99c74cc8641e37d14314fe0, note: differs from the analysis9d MANIFEST checksum; used for compartment labels only}
+  arrangement_evidence: 'relocation_tests/il_fam10 (il_arrangement_by_isolate.tsv), iiil worktree relocation_tests/iiil (iiil_arrangement_by_isolate.tsv, iiil_zero_depth_verdicts.tsv), cez083_vl, site_usage_matrix/REPORT.md sections M-N; carriers entered by hand in derived_events_tree.py'
+outputs:
+  - derived_events_by_arrangement.tsv
+  - derived_events_summary.tsv
+  - derived_events_by_class.tsv
+  - derived_events_states_by_isolate.tsv
+  - derived_event_callability.tsv
+  - REPORT.md
+analysis9d_rerun: not run; no derived event is callable and absent from cbm_gains.tsv / CBM_DELS, so P_primary is unchanged

@@ -1,0 +1,135 @@
+analysis: 'cbm_isolate_sites (#98 analysis 9b part: CEW1 CBM variant table, Hamilton et al. 2016 Table 2 analogue; site x isolate alleles in the 20 CEZ/DF isolates from assemblies, spanning ONT reads and Illumina pairs, Fig. 4B analogue; PWM score separation in the isolates)'
+issue: pgonzale60/PDE_origin#98
+date: '2026-12-03'
+report: REPORT.md
+scripts:
+  variant_table: scripts/popgen/cbm_variant_table.py
+  assembly_layers: scripts/popgen/cbm_isolate_sites.lsf.sh (runs cbm_variant_table.py and cbm_isolate_sites.py)
+  ont_layer: scripts/popgen/cbm_site_ont.lsf.sh
+  illumina_layer: scripts/popgen/s6_strain_alleles.lsf.sh + s6_strain_alleles.py (2b pipeline, same targets, CEZ/DF isolates)
+  locus_healed: scripts/popgen/cbm_locus_healed.lsf.sh + cbm_locus_healed.py (healed-read check at a locus in an isolate's own assembly)
+  own_frame: scripts/popgen/cbm_own_frame.lsf.sh + cbm_own_frame.py (ends, locate) + cbm_locus_healed.py (own-assembly ONT reads at the 12 canonical sites; contig ends aligned to nxOscTipu1.2 place a site where its CEW1 flank gives no motif)
+  relaxed: scripts/popgen/cbm_site_relaxed.lsf.sh + cbm_locus_healed.py + cbm_end_junction.py (ONT reads on nxOscTipu1.2 at any MAPQ around a site no other layer places; descriptive, not read by the join)
+  clip_assembly: scripts/popgen/cbm_clip_assembly.lsf.sh + cbm_clip_assembly.py (names, fetch, scan, tally) + cbm_own_frame.py (PWM helpers) (assembly of the reads clipped at a relaxed-layer junction; PWM scan of the contigs and of each read, both motif halves next to telomere; descriptive, not read by the join)
+  family_heal: scripts/popgen/cbm_family_heal.lsf.sh + cbm_family_heal.py (pull, classify, summary) + cbm_clip_assembly.py (scan, healed_calls) + cbm_own_frame.py (ONT reads of every isolate at a CBM family, telomere joined to either motif half and intact copies, placed on nxOscTipu1.2; descriptive, not read by the join)
+  join: scripts/popgen/cbm_isolate_site_matrix.py
+commands:
+  - bsub < cbm_isolate_sites.lsf.sh   (Farm22; originally LSF 134159 site flanks and 135566 locus flanks)
+  - bsub < cbm_site_ont.lsf.sh        (Farm22; LSF 137784[1-20] mapped reads; 247252 after the empty-consensus fix; 248464[1-20] added the sv column, reusing the mapped BAMs; staged tables are from 248464)
+  - S6_DIR=$SCRATCH/Oscheius_tipulae/s6_isolate_alleles bsub -J "s6_iso[1-18]" -o <dir>/logs/%J_%I.out -e <dir>/logs/%J_%I.err < s6_strain_alleles.lsf.sh   (Farm22; LSF 252371, 18/18 Successfully completed; targets.tsv and windows_2kb.fa copied from the 2b run dir)
+  - echo CEZ-138 >> strains.txt; S6_DIR=$SCRATCH/Oscheius_tipulae/s6_isolate_alleles bsub -J "s6_iso[19]" -q normal -o <dir>/logs/%J_%I.out -e <dir>/logs/%J_%I.err < scripts/s6_strain_alleles.lsf.sh   (Farm22; LSF 480491, Successfully completed; CEZ-138 Illumina SRR24686406, registered in PR #409)
+  - cp $SCRATCH/Oscheius_tipulae/s6_strain_alleles/out/DF5062.consensus.tsv illumina/inputs/consensus/   (the 2b run, same targets.tsv sha256, both DF5062 datasets)
+  - python3 scripts/popgen/s6_strain_alleles.py score illumina/inputs/targets.tsv illumina/inputs/consensus ../s6_reanalysis/s6_sites.tsv illumina   (local; CEW1.consensus.tsv from the 2b run is the reference)
+  - ISO=CEZ-047 CONTIG='ENA|JASJZQ010000008|JASJZQ010000008.1' LO=40000 HI=65000 TARGETS='copy_53099:53099-53131 xl1_hal:52867-52899 fam10_50471:50471-50503' bsub < cbm_locus_healed.lsf.sh   (Farm22; LSF 257988 mapped and parsed; tables re-parsed with read_consensus from the same BAMs; dir locus_healed/CEZ-047)
+  - ISO=CEZ-119 CONTIG='ENA|JASJZL010000012|JASJZL010000012.1' LO=11185000 HI=11200657 TARGETS='xr1_asm:11194201-11194233' bsub < cbm_locus_healed.lsf.sh   (Farm22; LSF 259777; dir locus_healed/CEZ-119)
+  - python3 scripts/pde_registry.py read-artifacts --taxon Oscheius_tipulae --scope full_reads --kind bam | awk -F'\t' '$4 ~ /issue353_cbm_hunt\/ont_bam/ {print $1"\t"$4}' > bams.tsv; BAMS=<farm22_dir>/own_frame/bams.tsv bsub -q yesterday < cbm_own_frame.lsf.sh   (Farm22, from <farm22_dir>/own_frame; LSF 291684[1-20], 20/20 Successfully completed; registered BAMs, no remapping; supersedes LSF 286250, which had no contig-end anchor)
+  - ISOS=CEZ-047,CEZ-138,CEZ-156,CEZ-263,DF5062,DF5103,DF5111,DF5123 SITE=I-L.1 bsub -J "cbm_site_relaxed[1-8]" -q yesterday < cbm_site_relaxed.lsf.sh   (Farm22, from <farm22_dir>/relaxed; LSF 298726[1-8], 8/8 Successfully completed; <SITE>.ends.tsv then written from the same BAMs by the cbm_end_junction.py step of the script)
+  - ISOS=CEZ-047,CEZ-138,CEZ-156,CEZ-263,DF5062,DF5103,DF5111,DF5123 SITE=I-L.1 bsub -J "cbm_clip_asm[1-8]" -q yesterday < cbm_clip_assembly.lsf.sh   (Farm22, from <farm22_dir>/relaxed; assemblies from LSF 344512[1-8], 7/8 Successfully completed with Flye; DF5062 exited, Flye assembled no contig; rerun as -J "cbm_clip_asm[5]" with the --meta and racon fallbacks, LSF 349626[5], Successfully completed with racon; scans from LSF 354387[1-8], 8/8 Successfully completed, reusing reads.fa and flye/assembly.fasta)
+  - FAMILY=FAM10 bsub -J "cbm_fam_heal[1-20]" -q yesterday < cbm_family_heal.lsf.sh   (Farm22, from <farm22_dir>/family_heal; LSF 358173[1-20] pulled, scanned and mapped, 20/20 Successfully completed; LSF 360028[1-20] reran classify with anchor_ends on the same files, 20/20 Successfully completed; supersedes LSF 356148, whose pull had no telomere-read arm)
+  - python3 cbm_family_heal.py summary FAM10/summary.tsv FAM10/*/FAM10.events.tsv   (Farm22, in the container, from <farm22_dir>/family_heal; seconds)
+  - for F in FAM03 FAM06; do FAMILY=$F bsub -J "cbm_fam_heal_${F}[1-20]" -q yesterday < cbm_family_heal.lsf.sh; done   (Farm22, from <farm22_dir>/family_heal; LSF 415931 FAM03 and 415932 FAM06, pending elements switched to normal with bswitch; 20/20 Successfully completed each)
+  - for F in FAM03 FAM06; do python3 cbm_family_heal.py summary $F/summary.tsv $F/*/$F.events.tsv; done   (Farm22, in the container, from <farm22_dir>/family_heal; seconds)
+  - python3 scripts/popgen/cbm_isolate_site_matrix.py results/UNFROZEN/popgen/break_motif_origin/cbm_isolate_sites   (local, seconds)
+farm22_dir: /lustre/scratch122/tol/teams/blaxter/users/pg17/nf_scratch/Oscheius_tipulae/popgen_6a/cbm_variant_table
+container: /lustre/scratch122/tol/teams/blaxter/users/pg17/singularity_cache/community.wave.seqera.io-library-samtools_minimap2_python-c9b2a6b2ba2d6d79.img (minimap2 2.28, samtools 1.20)
+inputs:
+  reference: /lustre/scratch122/tol/teams/blaxter/users/pg17/nf_scratch/Oscheius_tipulae/popgen_6a/ref/nxOscTipu1.2.primary.fa
+  meme:
+    path: configs/motifs/nxOscTipu1.2.cbm_hit_r25.meme
+    sha256: 64241287ab720417b0e7654cbb8cb612120b0d4a02b6fc84046fc43d57fb1dee
+  sites:
+    path: ../site_ids/site_ids.tsv
+    sha256: ef33168662172284f66f78957fe7405a2e86afff5643c6cc788d5b82c18ac0b5
+  genomes21:
+    path: ../cbm_hunt/inputs/genomes21.tsv
+    sha256: ecf817ddab0b4c0f65a3f2ff0b57bd6aa82f0fe02c4afb9a9ff256b956c50123
+  ont_reads: $TOL/Oscheius_tipulae/genomic_data/<isolate>/ont/*.fastq.gz (genomes21 ont_dir)
+  genome_loci_1p2:
+    path: ../frame_1p2/genome_loci_1p2.tsv
+    sha256: ab1e9b806d8418d2e4267ccfd28cedb0b2fb36cf43513615604d11c7af1bcaa6
+  panscan_1p2:
+    path: ../frame_1p2/panscan_1p2.tsv
+    sha256: baadc98803e9bef90ee0be5eb14d8732e5d07464d9b340611483dc86e8866224
+staged_outputs:
+  variant_table:
+    path: variant_table.tsv
+    sha256: 76e0be7ff24d5b74c8175afbb0d95204b0e774c86e52f938c587bebb7886107c
+  isolate_sites:
+    path: inputs/isolate_sites.tsv
+    sha256: e16bb6dd69dfaf354dd1422c1d773ed5ba309137f501e5daac43ff4075073d1f
+  locus_flanks_paf:
+    path: inputs/locus_flanks.paf
+    sha256: a8a5e8facc44fd2349abf1ce398f4a84de0ce1302f5f01e7a8a98997df4d4662
+  site_flank_pafs:
+    path: inputs/paf/*.paf
+    sha256_of_concatenation: 1200b4ada9926319aed540e1da054116572b2680bb32ddf05e87557efbf293aa
+  ont_sites:
+    path: inputs/ont/*.ont_sites.tsv
+    sha256_of_concatenation: 8541a51a1dab431a7a72b1436cbd030da32712f8820337bf53e7cfd98d34e6f3
+  illumina_targets:
+    path: illumina/inputs/targets.tsv
+    sha256: 7bed2b88c96fc152f73636d1ad9e242c439fc0d28aba07e8f39c55792045383b
+    note: identical to ../s6_strain_alleles/inputs/targets.tsv
+  illumina_strains:
+    path: illumina/inputs/strains.txt
+    sha256: fb8732a99a7486cb7241bdd2e0acef0209658676fd659fe64af50048f2143225
+    note: the 19 CEZ/DF isolates run in s6_isolate_alleles (CEZ-138 added as row 19); DF5062 consensus comes from the 2b run
+  illumina_consensus:
+    path: illumina/inputs/consensus/*.consensus.tsv
+    sha256_of_concatenation: c337669208bfe3f886122e4be4d724d32fe01041ed60765d0042ad56dd85bdbb
+  locus_healed:
+    path: inputs/locus_healed/<isolate>/{ill,ont}.{healed,junctions,targets}.tsv
+    sha256_of_concatenation: cf93949b701ffaca37f5f945e3e3bedd1634a37d8657410e14f3f155a46d2975
+    note: CEZ-047 (the gains.tsv locus at contig 53099 = copy_53099, the HAL lift of X-L.1 = xl1_hal, the FAM10 locus on the same contig) and CEZ-119 (the X-R.1 assembly allele, xr1_asm)
+  own_frame:
+    path: inputs/own_frame/<isolate>/{regions.tsv,<site>.junctions.tsv,<site>.targets.tsv}
+    sha256_of_concatenation: d36d574de523671affc547b5dba7418beca4d44722c73ed65d8589f6c59510be
+    note: the 12 canonical sites in each of the 20 isolates (LSF 291684; regions.tsv flank_side `end` = contig-end anchor); targets.tsv carries uncut_base_counts (reads without a telomeric clip)
+  relaxed:
+    path: inputs/relaxed/<isolate>/I-L.1.{ends,healed,junctions,targets}.tsv
+    sha256_of_concatenation: cc5642c1bb0d0e38c0d0ea96bceb90a41d47776873b98f4f5288bca4f7b3ecc6
+    note: I-L.1 in the 8 isolates where no other layer places it (LSF 298726); not read by cbm_isolate_site_matrix.py
+  clip_assembly:
+    path: inputs/relaxed/<isolate>/I-L.1.{clip_contigs.fa,clip_contigs.paf,clip_scan.tsv,read_scan.tsv,read_tally.tsv}
+    sha256_of_concatenation: bedb065c46b0f1a9d7961c6ece4a28d8257cf80189340e8d7085254ef8035f16
+    note: contigs (flye/assembly.fasta), their minimap2 asm20 PAF to nxOscTipu1.2, the PWM scan of the contigs and of each junction read, and the per-isolate read tally, for I-L.1 in the 8 isolates of `relaxed` (contigs LSF 344512, DF5062 349626; scans LSF 354387); not read by cbm_isolate_site_matrix.py
+  family_heal:
+    path: family_heal/FAM10/{summary.tsv,<isolate>/FAM10.events.tsv}
+    sha256_of_concatenation: 396f86b4448c79947186eb0ded9f8a5e588b10f94642761857c0505ee837e1e8
+    note: per-isolate events sorted by path, then summary.tsv; 20 isolates (CEZ-010 and DF5110 have no event); LSF 358173 and 360028; not read by cbm_isolate_site_matrix.py
+  family_heal_fam03:
+    path: family_heal/FAM03/{summary.tsv,<isolate>/FAM03.events.tsv}
+    sha256_of_concatenation: bedc72b73c35e7960e638918b025a1eaf399ae6dc8ebe712c7621ce7beafb64b
+    note: per-isolate events sorted by path, then summary.tsv; 20 isolates (15 have no event); LSF 415931; not read by cbm_isolate_site_matrix.py
+  family_heal_fam06:
+    path: family_heal/FAM06/{summary.tsv,<isolate>/FAM06.events.tsv}
+    sha256_of_concatenation: 80e9c405fab65ee8d324da5b559351a1e2389f0ee58c4d062a0f088ad51e19ab
+    note: per-isolate events sorted by path, then summary.tsv; 20 isolates; LSF 415932; not read by cbm_isolate_site_matrix.py
+parameters:
+  motif_width: 33
+  weakest_site: 28.06
+  flank_bp: 1500
+  minimap2_assembly: asm20 --secondary=yes -N 5
+  minimap2_ont: map-ont
+  ont_min_mapq: 20
+  ont_primary_only: true
+  ont_span_bp: 200
+  ont_consensus: samtools consensus -a -m simple -c 0.5 -d 1 --show-ins yes --show-del no, site +-40 bp
+  ont_sv_min_bp: 50
+  illumina: s6_strain_alleles.py parameters (BBDuk k=31 hdist=0 on +-2 kb windows, minimap2 -ax sr, min_depth 3, span 20 bp, MAPQ 20); matrix uses read set span20 and the germall motif window
+  matrix_constants: MIN_ONT, ONT_EDIT, MIN_GERM, MAX_MM, MIN_SCORE, LOCUS_BP, DUP, OWN_DEPTH, OWN_FRAC, TPAD, OWN_SHIFT in cbm_isolate_site_matrix.py
+  locus_healed: CLIP, MAPQ, SPAN, NEAR, CLUSTER in cbm_locus_healed.py; ONT minimap2 map-ont -Y on all reads against the isolate's verified_genome.fa (LSF 257988/259777 remapped; the identical registered BAM, issue353_cbm_hunt/ont_bam, is used from now on), Illumina minimap2 sr -Y on the 2b BBDuk pulls (s6_isolate_alleles/work/<isolate>/f_{1,2}.fq.gz) against the same assembly
+  own_frame: BACK, REACH, RET, MAX_RET_MM, MIN_RET, MIN_MAPQ, END_LEN, MAX_END_DIST in cbm_own_frame.py; contig ends minimap2 -x asm20 to nxOscTipu1.2.primary.fa; TPAD in cbm_own_frame.lsf.sh; reads are the registered issue353_cbm_hunt/ont_bam BAMs (ONT, minimap2 map-ont -Y, isolate verified_genome.fa); consensus constants OWN_DEPTH, OWN_FRAC, OWN_SHIFT in cbm_isolate_site_matrix.py
+  relaxed: WIN, TPAD in cbm_site_relaxed.lsf.sh; ONT minimap2 map-ont on all reads against nxOscTipu1.2.primary.fa, mapped alignments in site +-WIN kept at any MAPQ, primary and supplementary read; MIN_CLIP, MIN_READS, CLUSTER, SPAN, TELO_ADJ, RET, MAX_OFF in cbm_end_junction.py
+  clip_assembly: MIN_CLIP, CLUSTER, END_BP, TELO_WIN, OVERLAP, NEAR, MAX_MM, MAX_OFF, GAP, HALVES in cbm_clip_assembly.py; reads with an outer clip at the relaxed layer's main junction, whole from the ONT fastqs; Flye 2.9.5 --nano-raw --min-overlap 1000, then --meta, then racon 1.5.0 -u (RACON_ROUNDS in cbm_clip_assembly.lsf.sh) on the longest-clip read; contigs minimap2 -x asm20 to nxOscTipu1.2.primary.fa
+  family_heal: NEAR_SITE, MIN_MAPQ, CUT_MAX, END_ZONE in cbm_family_heal.py; healed calls and scan constants from cbm_clip_assembly.py (END_BP, TELO_WIN, OVERLAP, MAX_MM, MAX_OFF); reads pulled from each isolate's ONT fastqs (genomes21.tsv ont_dir); minimap2 -x map-ont --secondary=no against nxOscTipu1.2.primary.fa
+outputs:
+  - variant_table.tsv
+  - site_isolate_long.tsv
+  - site_x_isolate.tsv
+  - isolate_alleles.tsv
+  - layer_agreement.tsv
+  - site_events.tsv
+  - gains.tsv
+  - illumina/strain_allele_scores.tsv
+  - illumina/summary.tsv

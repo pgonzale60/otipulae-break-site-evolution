@@ -1,0 +1,60 @@
+analysis: "Matched pseudo-site test of the 33-bp CEW1 chromosome breakage motif (#98, analysis 7; rerun for #439)"
+issue: pgonzale60/PDE_origin#439
+protocol_basis: https://github.com/pgonzale60/PDE_origin/issues/411#issuecomment-7375136531
+date: "2026-12-04"
+implementation: 760fab4af86dca774ce26eeaf4fb3b7ee3b6e0d1
+supersedes: "2026-12-03 run at 3671a527, which fit a free-width motif (8–40 bp, MEME chose 27 bp) with reverse complements on all 25 windows and so did not test the paper's 33-bp PWM"
+scripts:
+  analysis: scripts/popgen/cbm_permutation.py
+  scanner: scripts/popgen/cbm_permutation_scan.c
+inputs:
+  genome:
+    path: "$SCRATCH/Oscheius_tipulae/popgen_6a/ref/nxOscTipu1.2.primary.fa"
+    coordinates: nxOscTipu1.2
+    source: "Corrected CEW1 primary assembly (PDE_origin PR #369); coordinate changes and reference checksums are recorded by the reference-frame audit."
+    audit: ../frame_1p2/MANIFEST.yaml
+  sites:
+    path: ../site_ids/site_ids.tsv
+    source_commit: d83802553b1a398ce1da5cb4f328a7d8e5c03860
+    provenance: ../site_ids/MANIFEST.yaml
+    note: "CEW1 END-seq locus midpoints on 1.2; family IDs from the frozen site table."
+  pwm_background:
+    path: ../family_heldout/inputs/genome_bg_m0.txt
+    note: "Zero-order genome background from the CEW1 1.2 motif run."
+  repeat_annotation:
+    path: "$TOL/Oscheius_tipulae/analysis/nxOscTipu1.1/earlgrey/nxOscTipu1.1.primary_EarlGrey/nxOscTipu1.1.primary_summaryFiles/nxOscTipu1.1.primary.filteredRepeats.bed"
+    coordinates: nxOscTipu1.1
+    lift_edits: ../frame_1p2/inputs/edits_nxOscTipu1.1_to_1.2.tsv
+runtime:
+  python: "3.14.7"
+  numpy: "2.5.4"
+  compiler: "Apple clang 21.0.0 (arm64)"
+  meme: "MEME 5.5.9, Homebrew arm64 build"
+parameters:
+  windows: "51 bp centered on each of 25 mapped break sites, oriented eliminated-side right"
+  control_arm: "same chromosome arm within 150 kb of its terminus"
+  matching: "within five GC bases and five Earl Grey-annotated repeat bases; exact match for presence of two tandem telomere hexamers, either strand and any phase"
+  family_control: "observed family sizes; the first sampled member supplies the central 33 bases for its family, with every recipient's native flanks; recheck GC and tandem telomere status"
+  permutations: 1000
+  seed: 41198
+  discovery: "MEME 5.5.9, ZOOPS, DNA, oriented windows without reverse complements, one motif, fixed width 33 bp, fitted to the 12 canonical-site windows (observed) or to their matched control windows; the observed fit reproduces configs/motifs/nxOscTipu1.2.cbm_hit_r25.meme (same consensus, E = 4.9e-72)"
+  statistic: "minimum of within-window maximum log-odds scores over all 25 target windows (12 fitted, 13 not) minus maximum of genome-wide scores outside all target windows; the fitted-only and unfitted-only minima are reported separately"
+  scan: "both strands, score equivalent to FIMO log odds with pseudocount 0.1; windows overlapping a target contribute only if entirely within that target"
+  decision: "positive observed margin and one-sided add-one empirical P < 0.001"
+command: >-
+  python3 scripts/popgen/cbm_permutation.py NXOSCTIPU1_2.fa CEW1_EARLGREY_1_1.bed OUT
+  --repeat-edits results/UNFROZEN/popgen/break_motif_origin/frame_1p2/inputs/edits_nxOscTipu1.1_to_1.2.tsv
+  --workers 10
+outputs:
+  observed.tsv: "observed 12-site fit and score margin over all 25 windows"
+  observed_sites.tsv: "window coordinates, matching covariates, fitted flag and best score per known site"
+  observed_meme.txt.gz: "gzip of the exact observed MEME model and run output"
+  null.tsv: "one row per full matched control fit and genomic scan"
+  control_windows.tsv.gz: "sampled coordinates, covariates and best score per pseudo-site"
+  summary.json: "SHA-256 of each input, fit statistics, null comparison and empirical P"
+  SHA256SUMS: "SHA-256 of the manifest and packaged outputs"
+notes:
+  - "The match audit added tandem telomere status because an initial repeat-coverage-only draw included tandem telomere windows absent from the observed set. Only the final matched draw is used for inference."
+  - "Discovery and scanning used the corrected nxOscTipu1.2 FASTA. The 1.1 repeat BED was lifted through the recorded edits. The same fixed site table and background frequencies were used throughout."
+  - "The null model introduces exact core copies at sampled positions and retains the native genomic flanks. Repeat annotation refers to native coordinates."
+  - "The test addresses in-sample sequence specificity in the assembled reference. Copy-specific cleavage and molecular function are separate questions."

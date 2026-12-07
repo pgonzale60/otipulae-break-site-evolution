@@ -1,0 +1,6 @@
+isolate	lineage	healed_reads_at_III:16940-16948	insert_bp_before_telomere	A_probe_max_strict/relaxed	B_probe_max	C_probe_max	short_read_zero_run	verdict
+JU1094	NML	66	1bp x66	0/0	0/0	0/0	q20 zero run 15050-16943, ends at the telomere junction	other: direct telomere addition at the A boundary III:16944, no FAM10 or other non-CEW1 sequence (not A-like)
+BC4783	NML	0	NA	0/0	0/0	0/0	anyq zero run 15883-16385 (contains 16304)	unresolved: no healed read at III:16944 and no A/B/C/D probe read; III-L end structure unknown
+JU1881	LL	0	NA	0/0	0/0	0/0	see iiil_shortreads	unresolved: no healed read at III:16944 and no A/B/C/D probe read; III-L end structure unknown
+JU1355	LL	0	NA	0/0	0/0	0/0	see iiil_shortreads	unresolved: no healed read at III:16944 and no A/B/C/D probe read; III-L end structure unknown
+PS320	LL	0	NA	0/0	0/0	0/0	see iiil_shortreads	unresolved: no healed read at III:16944 and no A/B/C/D probe read; III-L end structure unknown

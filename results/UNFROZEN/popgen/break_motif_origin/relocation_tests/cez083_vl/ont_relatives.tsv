@@ -1,0 +1,21 @@
+isolate	n_reads_mapped_mq10_ctg5_30kb	reads_over_left_flank_end	reads_over_right_flank_start	reads_spanning_block_continuous	reads_left_to_right_flank_without_block	reads_telomere_at_healed_point	example_span_reads	example_join_reads
+CEZ-010	417	0	0	0	0	0		
+CEZ-047	1492	0	0	0	0	0		
+CEZ-061	390	0	1	0	0	1		
+CEZ-077	587	0	0	0	0	0		
+CEZ-083	863	3	35	2	0	33	SRR24686393.58563,SRR24686393.21816	
+CEZ-107	716	0	5	0	0	6		
+CEZ-119	758	0	0	0	0	0		
+CEZ-138	1686	2	70	1	0	70	SRR24686388.194596	
+CEZ-144	832	2	26	2	0	23	SRR24686387.228854,SRR24686387.126556	
+CEZ-156	796	0	1	0	0	1		
+CEZ-166	3328	0	1	0	0	1		
+CEZ-224	934	0	15	0	0	15		
+CEZ-253	750	1	1	0	1	0		SRR24686423.117803
+CEZ-263	413	0	0	0	0	0		
+CEZ-274	1350	0	4	0	0	6		
+DF5062	2056	0	3	0	0	4		
+DF5103	1121	0	0	0	0	0		
+DF5110	1193	0	0	0	0	0		
+DF5111	1610	0	20	0	0	23		
+DF5123	1258	0	7	0	0	0		

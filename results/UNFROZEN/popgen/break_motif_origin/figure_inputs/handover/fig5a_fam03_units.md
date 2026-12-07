@@ -1,0 +1,11 @@
+# fig5a_fam03_units.tsv (Figure 5A, FAM03 units at other ends)
+Five isolates with a near-complete FAM03 unit at a contig tip of another end: CEZ-083 IV-L, CEZ-138 I-L, DF5062 III-L, DF5110 III-L, DF5111 I-R (cbm_isolate_sites/REPORT.md §4; flank_blast_calls.tsv call unit_one_flank = exactly these five). Isolate assemblies (germline T2T); end = contig + arm side.
+Columns: assembly; end; contig; start; end_coord; length_bp = end_coord-start; distance_to_tip_bp (nearest contig end to the span); unit_loci_cov (site_relations/fam03/flank_blast_unit_loci.tsv, contig:unit_cov@bin_start, binned unit coverage of the 5.1-kb unit); best_copy*, = CEW1 copy with highest unit_cov in flank_blast_calls.tsv on that contig (unit_cov, distal_cov); unit_hits_span = FAM03_unit rows of unit_hits.tsv on that contig (start-end(block_bp, identity)); source.
+Coordinates: source blastn coordinates (1-based, sstart/send) in the isolate's own assembly; unit_hits.tsv starts are PAF 0-based.
+Span = min start..max end of flank-blast hits (>=1 kb) that overlap a CEW1 copy's 5.1-kb unit segment by >=500 bp, within 25 kb of the contig end, all six CEW1 copies pooled. Hits at 86-97% identity are fragmented, so the span (2.2-6.9 kb) is a lower bound for a "near-complete" unit; unit_loci_cov 0.96-1.00 is the evidence for near-completeness (>=85% coverage, >=85% identity).
+## Discrepancies with draft
+1. "9-kb FAM03 unit": the FAM03 unit in CEW1 is 5.06-5.09 kb (unit_hits.tsv q 0-5063/5086; flank_blast_queries.tsv unit segment 2001-7086). 9.086 kb is the blast WINDOW (2 kb distal flank + 5.1 kb unit + 2 kb interior flank). Draft/spec "9-kb" is the window or needs rewording; the X-L duplication is 21.6 kb.
+2. DF5111 is on I-R, ~4.6 kb (blast span) / 6.6 kb (unit_hits FAM03_unit span 8,814,667-8,819,506) from the contig tip; REPORT says "about 10 kb from the tip". Not at the tip like the other four (tips: 1.4-6.7 kb in CEZ-083, CEZ-138, DF5062, DF5110).
+3. No isolate has a unit between its own CEW1 flanks; in CEZ-083, DF5062 distal_cov of the best copy is 0 (interior side only). CEZ-077 and CEZ-119 (about a fifth of a unit) are excluded.
+4. DF5111 also has partial units starting its X contig (5-1,728) and ending a V contig (2,537,207-2,539,244); not listed here.
+Script: scripts/popgen/figure_handover/fig5_copies_units.py.

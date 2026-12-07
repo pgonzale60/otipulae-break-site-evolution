@@ -1,0 +1,127 @@
+genome	copy	best_contig	distal_cov	unit_cov	interior_cov	call	flank_gap_bp	end_bp	core_seq	core_mm
+CEW1	I-L.3	I	1.00	1.00	1.00	present	0		AATAATAGGGCTTTGGCTAGGCCACAGCCTAAA	0
+CEW1	III-R.2	III	1.00	1.00	1.00	present	0		TTTAGGCTGTGGCCTAGCCAATGCCCTATTATT	0
+CEW1	V-R.2	V	1.00	1.00	1.00	present	0		TTTAGGCTGTGGCCTAGCCAATGCCCTATTATT	0
+CEW1	X-L.2	X	1.00	1.00	1.00	present	0		AATAATAGGGCATTGGCTAGGCCACAGCCTAAA	0
+CEW1	X-L.3	X	1.00	1.00	1.00	present	0		AATAATAGGGCATTGGCTAGGCCACAGCCTAAA	0
+CEW1	X-R.2	X	1.00	1.00	1.00	present	0		TTTAGGCTGTGGCCTAGCCAATGCCCTATTATT	0
+CEZ-010	I-L.3		0.00	0.00	0.00	flanks_absent				
+CEZ-010	III-R.2		0.00	0.00	0.00	flanks_absent				
+CEZ-010	V-R.2	V	0.00	0.00	0.59	flank_off_end		161322		
+CEZ-010	X-L.2	X	0.00	0.00	0.62	flank_off_end		9151365		
+CEZ-010	X-L.3		0.00	0.00	0.00	flanks_absent				
+CEZ-010	X-R.2	III	0.00	0.00	0.30	flanks_absent				
+CEZ-047	I-L.3	III	0.11	0.05	1.00	no_unit_past_flank		5618		
+CEZ-047	III-R.2	IV	0.00	0.05	1.00	truncated		4585		
+CEZ-047	V-R.2	V	0.00	0.05	0.59	flank_off_end		2756031		
+CEZ-047	X-L.2	X	0.00	0.00	0.82	truncated		1577		
+CEZ-047	X-L.3	III	0.00	0.04	0.00	flanks_absent				
+CEZ-047	X-R.2	II	0.00	0.00	0.46	flanks_absent				
+CEZ-061	I-L.3		0.00	0.00	0.00	flanks_absent				
+CEZ-061	III-R.2	I	0.00	0.00	0.86	no_unit_past_flank		10500		
+CEZ-061	V-R.2	I	0.16	0.00	0.00	flanks_absent				
+CEZ-061	X-L.2	III	0.00	0.00	0.46	flanks_absent				
+CEZ-061	X-L.3		0.00	0.00	0.00	flanks_absent				
+CEZ-061	X-R.2	V	0.00	0.00	0.92	flank_off_end		2625937		
+CEZ-077	I-L.3	V	0.13	0.05	0.00	flanks_absent				
+CEZ-077	III-R.2	V	0.00	0.05	0.00	flanks_absent				
+CEZ-077	V-R.2	III	0.21	0.00	0.05	flanks_absent				
+CEZ-077	X-L.2	X	0.00	0.00	0.46	flanks_absent				
+CEZ-077	X-L.3	V	0.00	0.06	0.00	flanks_absent				
+CEZ-077	X-R.2	III	0.00	0.00	0.62	flank_off_end		8379146		
+CEZ-083	I-L.3	IV	0.85	0.67	0.00	unit_one_flank		11414689		
+CEZ-083	III-R.2	IV	0.00	0.71	0.98	unit_one_flank		1223		
+CEZ-083	V-R.2	II	0.00	0.00	0.07	flanks_absent				
+CEZ-083	X-L.2	X	0.00	0.00	0.62	no_unit_past_flank		7274		
+CEZ-083	X-L.3	IV	0.00	0.69	0.00	flanks_absent				
+CEZ-083	X-R.2	III	0.00	0.00	0.93	flank_off_end		8441982		
+CEZ-107	I-L.3	IV	0.05	0.02	0.00	flanks_absent				
+CEZ-107	III-R.2	IV	0.00	0.06	1.00	truncated		1265		
+CEZ-107	V-R.2	V	0.18	0.05	0.60	flank_off_end		2850217		
+CEZ-107	X-L.2	X	0.00	0.00	0.62	truncated		4446		
+CEZ-107	X-L.3		0.00	0.00	0.00	flanks_absent				
+CEZ-107	X-R.2	II	0.00	0.00	0.76	flank_off_end		7919844		
+CEZ-119	I-L.3	IV	0.13	0.05	0.00	flanks_absent				
+CEZ-119	III-R.2	IV	0.00	0.05	0.16	flanks_absent				
+CEZ-119	V-R.2	IV	0.20	0.06	0.05	flanks_absent				
+CEZ-119	X-L.2	X	0.00	0.00	0.62	no_unit_past_flank		5571		
+CEZ-119	X-L.3	IV	0.00	0.06	0.00	flanks_absent				
+CEZ-119	X-R.2	IV	0.00	0.05	0.63	flank_off_end		1000835		
+CEZ-138	I-L.3	I	0.96	0.73	0.00	unit_one_flank		8855772	AATAGCAGGGCATTGGCTAGGCCACAGCCTAAA	3
+CEZ-138	III-R.2	II	0.00	0.06	1.00	truncated		2649		
+CEZ-138	V-R.2	V	0.00	0.00	0.59	flank_off_end		2789378		
+CEZ-138	X-L.2	X	0.00	0.00	0.46	flanks_absent				
+CEZ-138	X-L.3	I	0.00	0.72	0.00	flanks_absent			AATAGCAGGGCATTGGCTAGGCCACAGCCTAAA	2
+CEZ-138	X-R.2	V	0.00	0.00	0.35	flanks_absent				
+CEZ-144	I-L.3		0.00	0.00	0.00	flanks_absent				
+CEZ-144	III-R.2	IV	0.00	0.05	0.98	truncated		1074		
+CEZ-144	V-R.2	V	0.00	0.00	0.59	flank_off_end		2784386		
+CEZ-144	X-L.2	X	0.00	0.00	0.69	flank_off_end		11254835		
+CEZ-144	X-L.3		0.00	0.00	0.00	flanks_absent				
+CEZ-144	X-R.2	I	0.00	0.00	0.36	flanks_absent				
+CEZ-156	I-L.3	X	0.11	0.05	1.00	no_unit_past_flank		10392		
+CEZ-156	III-R.2	X	0.00	0.04	0.30	flanks_absent				
+CEZ-156	V-R.2	V	0.00	0.05	0.59	flank_off_end		2787083		
+CEZ-156	X-L.2	X	0.00	0.04	0.82	no_unit_past_flank		10715		
+CEZ-156	X-L.3	X	0.00	0.04	0.00	flanks_absent				
+CEZ-156	X-R.2	II	0.00	0.00	0.46	flanks_absent				
+CEZ-166	I-L.3	II	0.05	0.00	0.00	flanks_absent				
+CEZ-166	III-R.2	II	0.00	0.05	1.00	no_unit_past_flank		7427		
+CEZ-166	V-R.2	II	0.00	0.06	0.60	no_unit_past_flank		17473		
+CEZ-166	X-L.2	X	0.00	0.00	0.69	flank_off_end		11256837		
+CEZ-166	X-L.3		0.00	0.00	0.00	flanks_absent				
+CEZ-166	X-R.2	III	0.00	0.00	0.93	flank_off_end		8415656		
+CEZ-224	I-L.3		0.00	0.00	0.00	flanks_absent				
+CEZ-224	III-R.2		0.00	0.00	0.00	flanks_absent				
+CEZ-224	V-R.2	V	0.00	0.00	0.59	flank_off_end		2768921		
+CEZ-224	X-L.2	X	0.00	0.00	0.62	truncated		2523		
+CEZ-224	X-L.3		0.00	0.00	0.00	flanks_absent				
+CEZ-224	X-R.2	V	0.00	0.00	0.35	flanks_absent				
+CEZ-253	I-L.3		0.00	0.00	0.00	flanks_absent				
+CEZ-253	III-R.2		0.00	0.00	0.00	flanks_absent				
+CEZ-253	V-R.2	II	0.00	0.00	0.07	flanks_absent				
+CEZ-253	X-L.2	III	0.00	0.00	0.46	flanks_absent				
+CEZ-253	X-L.3		0.00	0.00	0.00	flanks_absent				
+CEZ-253	X-R.2	IV	0.00	0.00	0.62	no_unit_past_flank		73291		
+CEZ-263	I-L.3		0.00	0.00	0.00	flanks_absent				
+CEZ-263	III-R.2	I	0.00	0.05	0.92	no_unit_past_flank		27118		
+CEZ-263	V-R.2	V	0.00	0.00	0.59	flank_off_end		258355		
+CEZ-263	X-L.2	X	0.00	0.00	0.82	no_unit_past_flank		14327		
+CEZ-263	X-L.3		0.00	0.00	0.00	flanks_absent				
+CEZ-263	X-R.2	II	0.00	0.00	0.46	flanks_absent				
+CEZ-274	I-L.3		0.00	0.00	0.00	flanks_absent				
+CEZ-274	III-R.2		0.00	0.00	0.00	flanks_absent				
+CEZ-274	V-R.2	V	0.00	0.00	0.59	flank_off_end		2779430		
+CEZ-274	X-L.2	X	0.00	0.00	0.62	no_unit_past_flank		12090		
+CEZ-274	X-L.3		0.00	0.00	0.00	flanks_absent				
+CEZ-274	X-R.2	IV	0.00	0.00	0.30	flanks_absent				
+DF5062	I-L.3	III	0.88	0.87	0.00	unit_one_flank		9674399		
+DF5062	III-R.2	V	0.00	0.05	0.98	truncated		1263		
+DF5062	V-R.2	V	0.17	0.09	0.14	flanks_absent				
+DF5062	X-L.2	X	0.00	0.00	0.64	no_unit_past_flank		17361		
+DF5062	X-L.3	III	0.00	0.88	0.00	flanks_absent				
+DF5062	X-R.2	III	0.00	0.88	0.63	unit_one_flank		8402873		
+DF5103	I-L.3	X	0.00	0.00	0.39	flanks_absent				
+DF5103	III-R.2	X	0.00	0.05	0.98	no_unit_past_flank		7125		
+DF5103	V-R.2	V	0.00	0.00	0.59	flank_off_end		2758084		
+DF5103	X-L.2	X	0.00	0.00	0.82	no_unit_past_flank		12919		
+DF5103	X-L.3		0.00	0.00	0.00	flanks_absent				
+DF5103	X-R.2	IV	0.00	0.00	0.62	flank_off_end		2575538		
+DF5110	I-L.3	X	0.00	0.00	0.74	truncated		916		
+DF5110	III-R.2	III	1.00	0.79	0.00	unit_one_flank		9574421		
+DF5110	V-R.2	III	0.70	0.75	0.06	unit_one_flank		9573787		
+DF5110	X-L.2	III	1.00	0.82	0.46	unit_one_flank		9573787		
+DF5110	X-L.3	III	1.00	0.82	0.00	unit_one_flank		9573787		
+DF5110	X-R.2	III	1.00	0.82	0.01	unit_one_flank		9573787		
+DF5111	I-L.3	X	0.79	0.52	0.31	unit_one_flank		11185198		
+DF5111	III-R.2	I	1.00	0.93	0.00	unit_one_flank		8816237	TTTAGGCTGTGGCCTAGCCAATGCCCTATTATT	0
+DF5111	V-R.2	V	0.00	0.15	1.00	truncated		3554		
+DF5111	X-L.2	I	1.00	0.96	0.47	unit_one_flank		8816329	AATAATAGGGCATTGGCTAGGCCACAGCCTAAA	0
+DF5111	X-L.3	I	1.00	0.96	0.00	unit_one_flank		8816329	AATAATAGGGCATTGGCTAGGCCACAGCCTAAA	0
+DF5111	X-R.2	I	1.00	0.97	0.01	unit_one_flank		8816329	TTTAGGCTGTGGCCTAGCCAATGCCCTATTATT	0
+DF5123	I-L.3	X	0.00	0.00	0.26	flanks_absent				
+DF5123	III-R.2		0.00	0.00	0.00	flanks_absent				
+DF5123	V-R.2	IV	0.00	0.05	0.54	no_unit_past_flank		34453		
+DF5123	X-L.2	X	0.00	0.00	0.49	flanks_absent				
+DF5123	X-L.3		0.00	0.00	0.00	flanks_absent				
+DF5123	X-R.2		0.00	0.00	0.00	flanks_absent				

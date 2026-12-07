@@ -1,0 +1,52 @@
+{
+  "analysis": "Analysis 9c native flank rescue",
+  "question_issue": 98,
+  "native_sample_source": "registered issue353_cbm_hunt native ONT BAMs",
+  "genome_frame": "nxOscTipu1.2 for the reference and all reported deletion intervals",
+  "anchor_projection_preset": "minimap2 -t 2 -cx asm20 --eqx -N 15 -p 0.65",
+  "junction_remap_preset": "minimap2 -t 4 -cx map-ont --eqx -N 50 -p 0.20 -s 50 -m 30",
+  "independent_genome_remap_preset": "minimap2 -t 4 -cx map-ont --eqx -N 20",
+  "diagnostic_flanks_bp": [
+    100,
+    60
+  ],
+  "template_flanks_bp": [
+    1200,
+    5000
+  ],
+  "minimap2_local": "2.31-r1302",
+  "inputs_sha256": {
+    "scripts/popgen/cbm_native_loss.py": "f68dfcd33286e996965dfb88640c94339faecedf74f73b03a9844ad6f97165d6",
+    "scripts/popgen/cbm_loss_junction_models.py": "f1cfa050233858934583df8a46bb1b0058f00eb5987927408d9c8ddae2f6414d",
+    "scripts/popgen/cbm_matched_loss_fetch.sh": "f20853240d96b2a16bd3ee1f386c210ad22cbac4beed73cbd3dc048f0873fe74",
+    "scripts/popgen/cbm_matched_loss_calls.py": "a967c3840f8dac12722416137fece78323da3f7526d4c2ee47db04870691143a",
+    "scratch/cbm-history/nxOscTipu1.2.fa.gz": "0ab603497f984f907835ed6b7fbd550730637ffeb2ee2aae576e8979d0cd6fcb",
+    "results/UNFROZEN/popgen/break_motif_origin/site_history/analysis9/matched_loss/catalog.tsv": "9e3998b68a6313c29ce5767aa2b689ee0ef00d00384435f8873f7b768bce319b",
+    "results/UNFROZEN/popgen/break_motif_origin/site_history/analysis9/matched_loss/genotypes.tsv": "ead8c7334403baba3b9088df9fd0082cd45f1ae3690f2862fa57c338e597c585",
+    "results/UNFROZEN/popgen/break_motif_origin/cbm_isolate_sites/site_events.tsv": "691be552d9af2a5e5d8bcedb40df0b48877c4bcf0075e7685b070b8e5351e410",
+    "scratch/cbm-history/native-rescue/sources.tsv": "c0eecd27ef4d7059479d036ebb8e573535756b2d2237a951670b8cd22ce1760e",
+    "scratch/cbm-history/native-rescue/native_manifest.tsv": "7cd4ee630f1e64caf49f5753c70e770790ce0ede913b854eb1925eedf39c9750",
+    "scratch/cbm-history/native-rescue/anchors.fa": "4615e8c1e8310d0e7258c0314d65d801303b09a7da7d4e6d2fcc400d9a003c83",
+    "scratch/cbm-history/native-rescue/projections.paf": "f247dd61f7802ffe9e7a353372c8c1e41bda47851a9bd4bcd898b964f02b7667",
+    "scratch/cbm-history/native-rescue/projections.log": "292ce8e929e2744eb86d9400059f76ff2a50d6832663aeed8219de014369fc8d",
+    "scratch/cbm-history/native-rescue/native_calls/calls.stream.tsv": "203b7faa123023bbc345e7d859642bbcc5c99303c66bc76d8c6bb0ef7f276b8c",
+    "scratch/cbm-history/native-rescue/native_calls/fetch.log": "4c252ce0f1a4335e71c4ea95b77faf4e6e771a734838b3d59f6836cbda55a572",
+    "scratch/cbm-history/native-rescue/junction_reads.fa.gz": "9187be47e4e4c0fdaef2415e4bbe5e3ee32726f469f8a92fcc1a5cf2e8cb5570",
+    "scratch/cbm-history/native-rescue/expanded_reads.fa.gz": "a30dde11674f1b256599fad790557dcfa6a2de91e6041cc83583a093877d89fa",
+    "scratch/cbm-history/native-rescue/union_reads.fa.gz": "3d55bf02cd203ce67b187afe64c92c65e131572040c7210c2942a7c762e43d35",
+    "scratch/cbm-history/native-rescue/union_models.paf": "5eb1a706783fd7c87a651e97db4699335c7e5dbfb46693fff5d25e89027dc627",
+    "scratch/cbm-history/native-rescue/union_genome.paf": "c3ff9f2425d65612d11c814d7f2cd3d6181b460e39527062c94d755e21443b98"
+  },
+  "outputs_sha256": {
+    "breakpoint_event_audit.tsv": "8e3e998808882d19fcd26d2e6f026ba5ab74eac5ebe3c26ff3ae2ce49cdb7c82",
+    "junction_evidence_long_100bp.tsv": "5562d25b6e3788d47683eaa8e83f09e4cdaa061c612808be0c345ac4cc5d4d7b",
+    "junction_evidence_long_60bp.tsv": "cf4e5dfebb50013627c098b53029a88e3307576339a3ed1caf68046907ad0ec9",
+    "junction_evidence_union_100bp.tsv": "fe83ab546008dcd040117d42048a4d74e65c9c0437c20ba3853d89b2a32bb3b1",
+    "junction_evidence_union_60bp.tsv": "e73ccb0eac99ca209d2bd422a9c44a5a0a90abbd534616f35a04bfc36bd8eb4c",
+    "junction_models.tsv": "7872a4efb22b25da55ae4aeb0fc3d21aeae097aaf1943c68fb5178453fc27b50",
+    "junction_models_long.tsv": "028491bfc5f21f8a557d2b8e43888d81768435eb6390ceee3a923d8bd7d85f1f",
+    "junction_read_evidence.tsv": "6c4aac3ce400971130b28d1f065f8acac3b195e85eb8f1adbb489fdd8d752dfb",
+    "native_projections.tsv": "d2ad995186b2429ec3b64ed9fca47d7911d8a53f41961afa527babab6a9f81b9",
+    "native_rescue.tsv": "14721ab5fc87b4af3aaaad141ebd65c4157bb054f8d6f0faad447df30cc728c3"
+  }
+}

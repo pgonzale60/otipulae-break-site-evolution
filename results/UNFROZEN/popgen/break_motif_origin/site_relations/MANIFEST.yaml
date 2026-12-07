@@ -1,0 +1,26 @@
+analysis: site_relations (how the 25 CEW1 break sites relate to each other and to the isolates)
+issue: "pgonzale60/PDE_origin#98"
+scripts:
+  - {path: scripts/popgen/cbm_site_relations.py, role: "Farm22: pairwise homology of +-3 kb / +-10 kb windows of the 25 sites (minimap2 asm20); pairs.tsv in each end's frame"}
+  - {path: scripts/popgen/cbm_end_selfdup.py, role: "Farm22: within-end duplications (end 100 kb self-alignment); selfdup.tsv"}
+  - {path: scripts/popgen/cbm_end_synteny_onset.py, role: "Farm22: where each isolate's V and X left ends start to align to CEW1; synteny_onset.tsv"}
+  - {path: scripts/popgen/cbm_unit_distribution.py, role: "Farm22: V-L unit, X-L unit and FAM03 unit against CEW1 and the germline T2T assemblies; unit_hits.tsv"}
+  - {path: scripts/popgen/cbm_fam03_structure.py, role: "Farm22: terminal repeats, flanks and six-frame ORFs of the FAM03 unit; fam03/"}
+  - {path: scripts/popgen/cbm_fam03_domains.sh, role: "Farm22: Pfam-A hmmscan of the ORFs and RepeatMasker 4.1.8 / Dfam 3.9 nematode on I:9,000-21,000; fam03/orfs.domtbl, fam03/repeatmasker_I_9k_21k.out"}
+  - {path: scripts/popgen/cbm_fam03_earlgrey.py, role: "Farm22: the six FAM03 windows against the CEW1 EarlGrey combined library (blastn) and its filteredRepeats.gff3 (nxOscTipu1.1), family distribution and distal neighbours; fam03/earlgrey_*.tsv"}
+  - {path: scripts/popgen/cbm_fam03_flank_blast.py, role: "Farm22: each CEW1 FAM03 copy (2 kb distal flank, 5.1 kb unit, 2 kb interior flank) blastn against nxOscTipu1.2 and the 20 germline T2T assemblies; per copy x genome call, core 33-mer and unit loci; fam03/flank_blast_*.tsv. Run: bsub -q normal -n 4 -M 8000 python3 cbm_fam03_flank_blast.py site_ids.tsv variant_table.tsv genomes_t2t.tsv $SCRATCH/Oscheius_tipulae/fam03_flank_blast (LSF 495866; 494504 was the same search before the one-flank calls were split)"}
+  - {path: scripts/popgen/cbm_xl2_tip_blast.py, role: "Farm22: the contig run tipward of the X-L.2 interior flank in the 7 no_unit_past_flank isolates (flank_blast_calls.tsv), blastn against nxOscTipu1.2 and against itself, telomere hexamers at the tip; fam03/xl2_tip/{tips.tsv,tips.fa,hits_cew1.tsv,hits_self.tsv}. Run: bsub -q normal -n 4 -M 4000 python3 cbm_xl2_tip_blast.py flank_blast_calls.tsv genomes_t2t.tsv $SCRATCH/Oscheius_tipulae/xl2_tip_blast/out (LSF 499473)"}
+  - {path: scripts/popgen/cbm_xl_joint_reads.py, role: "Farm22: ONT reads (delfies_t2t/bam/<isolate>.ont.sorted.bam, the isolate's one ONT run) with any record on the X-L tip run, realigned whole to nxOscTipu1.2 (minimap2 map-ont); per read fold / healed / other_tip / uncut / short_tip / overlapping_arms / no_arm and fold-gap telomere content; fam03/xl_joint/{reads,summary}.tsv (rows of both runs). Run: bsub -q normal -n 4 -M 8000 python3 cbm_xl_joint_reads.py tips.tsv ISOLATES $TOL/Oscheius_tipulae/analysis/delfies_t2t/bam $SCRATCH/Oscheius_tipulae/xl_joint_reads/out[2]; ISOLATES CEZ-274,DF5062 (LSF 502223, out) and CEZ-119,CEZ-083 (LSF 504867, out2)"}
+  - {path: scripts/popgen/cbm_hal_lift.py, role: "Farm22: lift the 25 sites (+-250 bp) and the V-L / X-L units from CEW1 to every leaf, or to HAL_TARGETS (internal nodes), of cohort.hal; hal_lift/"}
+  - {path: scripts/popgen/cbm_grs_mask.py, role: "local: (site, leaf) pairs whose distal side is assembled and read-supported; grs_mask/mask.tsv, mask_by_site.tsv"}
+  - {path: scripts/popgen/cbm_site_stage.py, role: "local: stage per site from the testable pairs on the HAL tree; grs_mask/site_stage.tsv"}
+inputs:
+  hal: "$TOL/Oscheius_tipulae/analysis/popgen_cactus/run_20261120T132620Z_tipulae_cactus_retry2/cohort.hal (21 verified assemblies; CEW1 leaf is nxOscTipu1.1-based, coordinates are moved there through a whole-assembly asm5 alignment)"
+  t2t_assemblies: "$TOL/Oscheius_tipulae/analysis/delfies_t2t/ref/<isolate>.germline_t2t.fa (20 isolates)"
+  grs_mask/inputs: "end_profiles.json.gz from popgen_cactus_figures/run_20261121T040933Z_cactus_figures_adaptive (250 bp ONT depth bins from each tip, numbers only), contig_aliases.tsv and hal_tree.nwk of the HAL run"
+  t6_all21_ends: "../t6_ont_validation/t6_all21_ends.tsv (assembled GRS length and anchoring per strain and end)"
+notes:
+  - "Absence in an assembly is never read as absence in the genome: the verified and T2T assemblies carry GRS only partly. grs_mask.tsv separates `testable_*` pairs from `not_testable_*` ones; only testable pairs enter site_stage.tsv."
+  - "Distance to the leaf tip, support (median relative ONT depth >= 0.1 over the 2 kb before the projected site, >= 80% of bins above zero) and the 1 kb minimum are choices of cbm_grs_mask.py. `testable_unaligned_proj` positions the site from the canonical site of that end by its CEW1 distance: a coarse position, collinearity of the distal GRS is assumed."
+  - "A both-sided Cactus ancestor counts as evidence only with a homologous leaf other than CEW1 below it: ancestors above CEW1 reconstruct CEW1-only sequence too."
+  - "The V-L unit relatives and FAM03 distribution use the T2T assemblies, whose ends are germline-patched where ONT reads allowed; Dfam has no Oscheius library, so no RepeatMasker hit is weak evidence. The CEW1 EarlGrey library (fam03/earlgrey_*) is the species-specific test."

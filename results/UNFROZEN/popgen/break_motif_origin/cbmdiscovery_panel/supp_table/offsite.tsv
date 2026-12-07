@@ -1,0 +1,15 @@
+anchor	class	c_telo	c_germ	coherence	n_placements	call_class	compartment	nearest_site	nearest_site_bp	best_pwm	max_called_within_50	max_candidate_weight_within_50
+anchor_59	PDE	1335	145	0.97	2	known_site	eliminated	V-L.3	33	46.97	3	2906.0
+anchor_89	PDE	56	48	0.9812	1	no_endseq	eliminated	I-L.2	2656	-39.95	0	38.0
+anchor_90	PDE	54	94	0.9985	3	no_endseq	eliminated	X-R.2	3900	-36.48	0	20.0
+anchor_104	PDE	27	23	0.9853	6	no_endseq	eliminated	IV-L.3	3532	-15.62	0	65.0
+anchor_177	PDE	21	235	0.9972	6	known_site	eliminated	X-R.2	7	31.19	3	8202.3
+anchor_103	PDE	21	61	0.9853	4	no_endseq	eliminated	III-R.2	1474	-39.38	0	99.0
+anchor_74	PDE	25	167	0.9935	9	no_endseq	eliminated	X-L.3	5135	-26.46	0	0.0
+anchor_76	PDE	25	50	0.9986	4	no_endseq	eliminated	IV-L.3	9649	-27.76	0	21.0
+anchor_157	PDE	19	182	0.8756	1	no_endseq	retained	V-R.1	3521618	-26.37	0	22.0
+anchor_151	PDE	32	160	0.992	6	weak_endseq	eliminated	I-L.3	283	-40.04	0	316.9
+anchor_77	PDE	40	79	0.9746	2	no_endseq	eliminated	IV-L.3	883	-20.99	0	21.3
+anchor_117	PDE	46	12	1.0	1	no_endseq	eliminated	V-R.2	2934	-20.99	0	0.0
+anchor_95	PDE	15	40	0.9847	2	no_endseq	eliminated	X-L.2	6103	-29.54	0	50.0
+anchor_123	LOWCOH	25	13	0.6486	1	no_endseq	eliminated	II-L.1	3640	-12.24	0	0.0

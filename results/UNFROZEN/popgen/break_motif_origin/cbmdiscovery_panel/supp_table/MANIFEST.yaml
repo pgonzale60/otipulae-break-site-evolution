@@ -1,0 +1,21 @@
+analysis: "cbmdiscovery_supp_table (supplementary table for the cbmdiscovery Methods; CEW1 against the 25 END-seq break sites, and panel recovery per site)"
+issue: "pgonzale60/PDE_origin#98 (tracker item: analysis 1b)"
+date: "2026-12-01"
+script: {path: scripts/popgen/cbm_panel_supp_table.py, host: local (reads committed tables only)}
+command: >
+  cbm_panel_supp_table.py results/UNFROZEN/popgen/break_motif_origin/cbmdiscovery_panel
+  results/UNFROZEN/popgen/break_motif_origin/site_ids/site_ids.tsv
+  results/UNFROZEN/popgen/break_motif_origin/cbmdiscovery_panel/supp_table
+inputs:
+  panel: {path: "../ (queries.tsv, site_recovery.tsv)", pipeline: "pgonzale60/cbmdiscovery v1.0.0, DOI 10.5281/zenodo.24704959 (see ../MANIFEST.yaml)"}
+  offsite_triage: {path: ../offsite_triage/offsite_triage.tsv, sha256: cbc870ab09d05daad4981790b6ba12c69db900a318568e4097aff836d8beb8dc}
+  site_ids: {path: ../../site_ids/site_ids.tsv}
+outputs:
+  sites.tsv: {sha256: 0f67f18f22991526f6804a68148289604880d84ced8318925435014a2af65a12, rows: "25 END-seq sites: CEW1 status (unique / multi_copy / missed), CEW1 anchor and read support, samples of 43 recovering the site under strict, relaxed, relaxed+low-coherence and own-frame placement"}
+  offsite.tsv: {sha256: 2b835ac66db5c4f8393379ff5b4c8ba816599f41514984c62513bf8e0027dbcb, rows: "14 CEW1 calls not placed uniquely on a site: triage class, compartment, nearest site and distance over all top-set placements, best 1.2 PWM score, END-seq summits and candidate weight within 50 bp (maxima over placements)"}
+results:
+  cew1: "27 calls (25 PDE_BREAK_SITE windows, 2 LOW_COHERENCE_JUNCTION anchors). Sites: 13 unique, 8 through two multi-copy windows (anchor_59: V-L.1, V-L.3; anchor_177: the six FAM03 sites), 4 missed (IV-L.2, IV-L.3, V-L.2, V-L.4)."
+  offsite: "2 known_site (multi-copy), 1 weak_endseq, 11 no_endseq"
+notes:
+  - "Per-isolate recovery is ../isolate_recovery.tsv (43 samples) and is used unchanged as the second part of the supplementary table."
+  - "multi_copy credit requires END-seq support at the placement (triage known_site), not family membership; site_recovery.tsv family_level_any_top counts any top alignment in the family and is not used here."

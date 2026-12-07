@@ -1,0 +1,6 @@
+group	n	n_within_200bp	null_mean	obs_over_null	p_enrich	p_deplete	median_nearest_sfe_bp
+all_nonint	454	6					9326
+clean_1	356	3					12950.5
+SHARED|OTHER_ENDS	143	0					7933.5
+SHARED|PRIVATE	240	4					19255
+OTHER_ENDS|PRIVATE	71	2					5540.0

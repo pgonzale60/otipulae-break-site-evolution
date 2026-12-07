@@ -1,0 +1,67 @@
+s6_name	contig	pos_nxOscTipu1.2	endseq_alternative	compartment	s6_n_strains	site_relation	site_id	nearest_site	nearest_site_bp	copy_of_family	closest_site_kmer	closest_site_kmer_mismatches	score_flank	k_weakest_site	s6_fimo60	panel_isolates_unique	panel_new_isolates_unique
+common_01	V	25769		grs	24	site	V-L.3	V-L.3	2	FAM12	V-L.1	0	46.97	0	True	0	0
+common_02	I	20982	chrI-L-a1	grs	24	site	I-L.2	I-L.2	6	FAM02	I-L.2	0	42.41	0	True	2	1
+common_03	X	8797839		retained	8	off		X-R.1	2377942		X-R.1	17	-40.21	8	False	5	0
+common_04	IV	26260	chrIV-L-a2	grs	12	site	IV-L.3	IV-L.3	4	FAM10	IV-L.3	0	35.86	0	True	4	1
+common_05	I	4999258		retained	5	off		I-R.1	3861763		IV-L.1	17	-42.5	8	False	3	0
+common_06	IV	9169644		retained	3	off		IV-R.1	2010409		V-R.1	15	-42.24	8	False	4	4
+common_07	IV	1912423		retained	6	off		IV-L.1	1872633		III-R.2	15	-37.93	8	False	12	9
+common_08	IV	1092617		retained	2	off		IV-L.1	1052827		V-L.1	18	-42.7	8	False	2	0
+common_09	III	9377927		retained	3	off		III-R.1	218528		I-L.1	18	-41.92	8	False	3	0
+common_10	X	11096628		retained	3	off		X-R.1	79153		I-R.1	16	-46.54	9	False	2	0
+common_11	X	1419752		retained	4	off		X-L.1	1367904		I-L.3	14	-31.74	7	False	4	0
+common_12	III	131230		retained	2	off		III-L.1	114926		II-L.1	16	-31.15	7	False	2	0
+common_13	II	424607		retained	3	off		II-L.1	399424		III-R.1	16	-31.37	7	False	1	0
+common_14	IV	1666226		retained	3	off		IV-L.1	1626436		IV-L.2	15	-26.3	7	False	0	0
+common_15	III	16943		retained	2	off		III-L.1	639		V-L.1	16	-39.66	8	False	0	0
+common_16	IV	7054209		retained	4	off		IV-R.1	4125844		X-R.1	15	-26.94	7	False	0	0
+common_17	II	9006313	chrII-R-a1	grs	12	site	II-R.2	II-R.2	2	FAM06	II-R.2	0	36.13	0	True	1	0
+common_18	V	680710		retained	3	off		V-L.1	650040		III-R.2	16	-39.41	10	False	0	0
+common_19	X	25124	chrX-L-a2	grs	8	site	X-L.3	X-L.3	2	FAM03	III-R.2	0	28.06	1	True	0	0
+common_20	X	46702	chrX-L-a1	grs	9	site	X-L.2	X-L.2	2	FAM03	III-R.2	0	28.06	1	True	0	0
+common_21	I	8864794		grs	5	off		I-R.1	3773		IV-R.1	16	-37.24	8	False	0	0
+common_22	IV	33045	chrIV-L-a1	grs	9	site	IV-L.2	IV-L.2	4	FAM06	IV-L.2	0	38.26	0	True	0	0
+common_23	I	8861742		grs	5	off		I-R.1	721		IV-R.1	14	-19.4	6	False	0	0
+common_24	V	21240	chrV-L-a2	grs	7	site	V-L.4	V-L.4	4	FAM10	IV-L.3	0	35.86	0	True	2	1
+common_25	II	20781		grs	5	off		II-L.1	4402		IV-R.1	16	-34.41	8	False	0	0
+common_26	V	7390632		retained	4	off		V-R.1	3393064		II-L.1	16	-38.99	8	False	0	0
+common_27	I	2410722		retained	4	off		I-L.1	2383534		I-L.1	17	-42.04	8	False	0	0
+common_28	II	8676544		retained	4	off		II-R.1	323336		X-R.1	15	-42.51	9	False	0	0
+common_29	V	26131	chrV-L-a1	grs	4	site	V-L.2	V-L.2	4	FAM10	IV-L.3	0	35.86	0	True	0	0
+common_30	I	15427		grs	2	near_site		I-L.3	296		IV-L.1	16	-42.28	8	False	0	0
+common_31	I	15133	chrI-L-a2	grs	4	site	I-L.3	I-L.3	2	FAM03	I-L.3	0	31.19	0	True	0	0
+common_32	III	9618092	chrIII-R-a1	grs	8	site	III-R.2	III-R.2	2	FAM03	III-R.2	0	28.06	1	True	0	0
+common_33	V	10790667	chrV-R-a1	grs	8	site	V-R.2	V-R.2	2	FAM03	III-R.2	0	28.06	1	True	0	0
+common_34	III	1531041		retained	3	off		III-L.1	1514737		III-L.1	15	-31.16	7	False	0	0
+common_35	IV	9547338		retained	2	off		IV-R.1	1632715		I-L.2	16	-33.68	8	False	1	0
+common_36	X	40659		grs	2	off		X-L.2	6041		I-L.2	15	-29.54	7	False	0	0
+common_37	I	14098		grs	2	off		I-L.3	1033		II-R.1	15	-19.18	6	False	0	0
+common_38	IV	25031		grs	2	off		IV-L.3	1225		II-R.1	14	-20.99	6	False	0	0
+common_39	II	9007807		grs	2	off		II-R.2	1492		IV-L.3	18	-45.3	9	False	0	0
+common_40	IV	16612		grs	2	off		IV-L.3	9644		II-L.1	15	-27.76	7	False	0	0
+common_41	V	10801883		grs	1	off		V-R.2	11214		II-L.1	15	-27.76	7	False	0	0
+common_42	III	5458923		retained	2	off		III-R.1	4137532		I-L.1	14	-31.73	7	False	0	0
+common_43	IV	8699		grs	2	off		IV-L.3	17557		I-L.2	16	-46.28	9	False	0	0
+common_44	X	11282656	chrX-R-a1	grs	6	site	X-R.2	X-R.2	2	FAM03	III-R.2	0	28.06	1	True	0	0
+common_45	I	8885278		grs	5	off		I-R.1	24257		IV-L.2	12	-8.61	5	False	0	0
+common_46	I	8861664		grs	3	off		I-R.1	643		IV-R.1	14	-19.4	6	False	0	0
+common_47	II	9005735		grs	3	off		II-R.2	580		IV-L.1	18	-39.67	9	False	0	0
+common_48	IV	11182118		grs	3	off		IV-R.1	2065		I-L.2	14	-18.49	6	False	0	0
+common_49	X	11298175		grs	1	off		X-R.2	15517		II-L.1	15	-27.76	7	False	0	0
+common_50	X	11288939		grs	3	off		X-R.2	6281		I-L.3	11	-2.49	4	False	0	0
+common_51	V	10792524		grs	4	off		V-R.2	1855		IV-L.1	12	-1.5	4	False	0	0
+common_52	X	1493691		retained	3	off		X-L.1	1441843		III-R.2	17	-38.04	8	False	0	0
+common_53	IV	19328		grs	2	off		IV-L.3	6928		I-L.1	18	-46.85	9	False	0	0
+common_54	I	8864706		grs	3	off		I-R.1	3685		I-L.3	12	-10.67	5	False	0	0
+common_55	IV	233345		retained	3	off		IV-L.1	193555		I-L.1	17	-37.26	8	False	0	0
+common_56	IV	31552		grs	2	off		IV-L.2	1489		IV-L.3	17	-42.74	9	False	0	0
+common_57	I	8882505		grs	2	off		I-R.1	21484		X-R.1	16	-35.55	8	False	0	0
+common_58	X	11309193		grs	2	off		X-R.2	26535		X-R.1	14	-28.82	7	False	0	0
+common_59	V	10799166		grs	2	off		V-R.2	8497		I-L.1	18	-46.85	9	False	0	0
+common_60	IV	11178057		retained	2	off		IV-R.1	1996		I-L.1	14	-26.42	7	False	0	0
+common_61	IV	281938		retained	2	off		IV-L.1	242148		I-L.2	15	-24.36	6	False	0	0
+common_62	V	7389038		retained	2	off		V-R.1	3394658		II-R.2	16	-35.59	8	False	0	0
+common_63	II	20634		grs	2	off		II-L.1	4549		IV-L.1	15	-36.36	8	False	0	0
+common_64	IV	26194		grs	2	near_site		IV-L.3	62	FAM10	IV-L.3	0	35.86	0	False	4	1
+common_65	IV	25892		grs	2	near_site		IV-L.3	364		III-L.1	16	-18.01	6	False	1	0
+common_66	V	10793075		grs	2	off		V-R.2	2406		II-R.1	14	-20.99	6	False	0	0

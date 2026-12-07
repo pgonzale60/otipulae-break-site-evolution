@@ -1,0 +1,6 @@
+dataset	compartment	shared_isolates	loci	positive_state	opposite_state	unresolved
+TE_detected_only	GRS	21	83	408	83	1252
+TE_detected_only	arm_1Mb	21	633	3325	633	9335
+TE_detected_only	centre	21	2377	12542	2377	34998
+TE_detected_only	subtelo_200kb	21	151	1037	151	1983
+CEW1_CBM	chromosome_ends	21	25	82	9	434

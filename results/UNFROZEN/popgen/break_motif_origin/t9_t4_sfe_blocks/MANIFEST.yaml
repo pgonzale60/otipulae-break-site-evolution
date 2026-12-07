@@ -1,0 +1,92 @@
+analysis: t9_t4_sfe_blocks
+issue: 98
+items: [T9, T4, L2]
+tracking_issue: 329
+date: "2026-11-26"
+script: scripts/popgen/t9_t4_sfe_blocks.py
+run_command: "python3 scripts/popgen/t9_t4_sfe_blocks.py --s6 <mmc7.xlsx>"
+inputs:
+  - name: Dockendorff et al. 2022 Table S6 (mmc7.xlsx, sheet "Table S6. 399 SFEs"; not committed)
+    path: ~/Downloads/1-s2.0-S0960982222016918-mmc7.xlsx (local copy passed via --s6)
+    source_url: https://ars.els-cdn.com/content/image/1-s2.0-S0960982222016918-mmc7.xlsx
+    md5: eee2d78a9a48ed3b9d3c2fa2ea068d40
+  - path: results/UNFROZEN/popgen/break_motif_origin/t9_t4_sfe_blocks/inputs/boundaries.tsv
+    source: /lustre/scratch122/tol/teams/blaxter/users/pg17/analyses/popgen_break_motif_origin/grs_character/blocks/ (21-isolate panel)
+    md5: 3f24acb0bf449895468aaf2aebedcd72
+  - path: results/UNFROZEN/popgen/break_motif_origin/t9_t4_sfe_blocks/inputs/interend_blocks.tsv
+    source: grs_character/blocks/ (21-isolate panel; not used by the script, kept for reference)
+    md5: 14064725ce93062b4f3d78ab8b32cb89
+  - path: results/UNFROZEN/popgen/break_motif_origin/t9_t4_sfe_blocks/inputs/cassette_a_hits.tsv
+    source: grs_character/cassettes/ (58 hits; used for CEW1 copy coordinates only)
+    md5: 83d501e7fc76e5ac546f9f82b5e0a7a0
+  - path: results/UNFROZEN/popgen/break_motif_origin/t9_t4_sfe_blocks/inputs/cew1_endunitA_copies_flank100.tsv
+    source: /lustre/scratch122/tol/teams/blaxter/users/pg17/tol_nematodes/Oscheius_tipulae/analysis/delfies_ont/ref/nxOscTipu1.1.primary.fa (copies at V:21086-21388, V:26053-26279, IV:26101-26404, +/-100 bp flank)
+    md5: 7d6d3234900865c31b5799b4efba8242
+  - path: results/UNFROZEN/popgen/break_motif_origin/t9_t4_sfe_blocks/inputs/sfe_hits_ge23.raw.tsv
+    source: /lustre/scratch122/tol/teams/blaxter/users/pg17/tol_nematodes/Oscheius_tipulae/analysis/popgen_break_motif_origin/t9_t4_sfe_blocks/fimo/*.fimo.txt (FIMO output filtered to score >= 23.1743)
+    md5: 6e3664d6ded6aa000e3c17af94f0f266
+  - path: results/UNFROZEN/popgen/break_motif_origin/t9_t4_sfe_blocks/inputs/contig_lengths.tsv
+    source: per-genome FASTA (21 genomes, cohort per_isolate verified_genome.fa; CEW1 primary.fa) via awk
+    md5: c0439f6e9a7301b82a1fab103605364c
+  - genome panel: CEW1 = delfies_ont/ref/nxOscTipu1.1.primary.fa; CEZ-010..CEZ-274 and DF5062..DF5123 = popgen_prototype_cbms/run_20261119T195008Z_cohort/per_isolate/<S>/<S>.verified_genome.fa (DF re-patched genomes from run_20261125_df_fix not located; block calls may differ for DF strains)
+  - SFE motif: configs/motifs/nxOscTipu1.1.sfe_foci_r50.meme; background: m1_fimo_specificity/nxOscTipu1.1.bg0.txt
+parameters:
+  fimo: "fimo --text --thresh 1e-4 --bfile nxOscTipu1.1.bg0.txt nxOscTipu1.1.sfe_foci_r50.meme <genome.fa>"
+  T_sfe: 23.1743   # lowest END-seq alternative score (m1_fimo_specificity/endseq_alternatives_recovery.tsv)
+  window_bp: 200
+  null: "1000 draws, seed 20260101; genome-wide uniform and +/-50 kb uniform per boundary"
+  boundary_set: "boundaries.tsv rows with type != internal and contig_pos set (n=454)"
+  alt_site_identity: "global NW alignment, match +1 / mismatch -1 / gap -2; identity = matches / alignment length"
+  alt_group_threshold: 0.85  # single linkage
+  copy_identity: "best ungapped identity of each 50-nt S6 sequence against the +/-100 bp flanked copy, both strands"
+lsf_jobs:
+  - id: 224880
+    status: failed (exit 2; run_fimo.sh set A from $0 gave '.', genomes.tsv not found; no output)
+  - id: 225021
+    status: "Exited/Done: 21/21 'Successfully completed' (array t9fimo[1-21]); outputs in Farm22 analysis/popgen_break_motif_origin/t9_t4_sfe_blocks/fimo/"
+outputs:
+  - t9_boundary_sfe_distance.tsv
+  - t9_summary.tsv
+  - t9_canonical_break_sfe.tsv
+  - t4_altsite_groups.tsv
+  - t4_altsite_identity_matrix.tsv
+  - t4_endunitA_vs_altsites.tsv
+  - t4_strain_overlap.tsv
+results_summary:
+  T9:
+    note: "Shared-block boundaries are NOT enriched within 200 bp of SFE hits genome-wide; the local (+/-50 kb) null is the relevant comparison. Small counts."
+    all_nonint_n: 454
+    all_within_200bp: 6  # t9_summary.tsv group all_nonint, column n_within_200bp
+    all_local50kb_null_mean: 1.915  # null_local50kb_mean; p_enrich_local50kb 0.011
+    all_median_nearest_sfe_bp: 9326  # median_nearest_sfe_bp
+    clean1_n: 356
+    clean1_within_200bp: 3  # group clean_1; local null 1.325, p_enrich_local50kb 0.15
+    SHARED_OTHER_ENDS_n: 143
+    SHARED_OTHER_ENDS_within_200bp: 0  # local null 0.997, p_deplete_local50kb 0.362
+    SHARED_PRIVATE_n: 240
+    SHARED_PRIVATE_within_200bp: 4  # local null 0.571, p_enrich_local50kb 0.003
+    OTHER_ENDS_PRIVATE_n: 71
+    OTHER_ENDS_PRIVATE_within_200bp: 2  # local null 0.31, p_enrich_local50kb 0.029
+    six_boundaries_within_200bp: "CEW1 I-L 27301 (99 bp to hit 27170-27202), CEW1 V-L 26001 and 26051 (hits 26111-26143), CEW1 X-L 51751 and 52001 (hit 51829-51861), DF5123 I-R 8609521 (hit 8609638-8609670); t9_boundary_sfe_distance.tsv cols nearest_sfe_dist_bp, within_window"
+    canonical_breaks_with_sfe_hit_ge_T: "12/12 (nearest_sfe_dist_bp = 0 in t9_canonical_break_sfe.tsv; hit intervals of 33 bp straddle each canonical break)"
+  T4_L2:
+    s6_endseq_alt_sites: 12  # t4_altsite_groups.tsv rows
+    group_G4_sites: [common_19, common_20, common_31, common_32, common_33, common_44]  # 6 sites; intra-group identity 0.98-1.0 (identity matrix)
+    group_G2_sites: [common_04, common_24, common_29]  # 3 sites; intra-group identity 0.922 (identity matrix)
+    other_sites: "G3 common_17 + common_22 (identity 0.923); G1 common_02 (singleton); inter-group identity G2 vs G4 0.481-0.491"
+    endunitA_copies_CEW1: 3  # cew1_endunitA_copies_flank100.tsv (V:21086-21388, V:26053-26279, IV:26101-26404)
+    G2_sites_inside_copy: "common_24 in copy1 (V:21239), common_29 in copy2 (V:26130), common_04 in copy3 (IV:26257) -> 3/3 G2 sites; t4_altsite_groups.tsv col in_endunitA_copy"
+    G4_sites_inside_copy: 0/6  # t4_altsite_groups.tsv
+    copy_exact_match_own_G2_site: "1.0 ungapped identity of the S6 50-mer to the copy containing it; 0.922 to the two other G2 sequences (t4_endunitA_vs_altsites.tsv best_ungapped_identity_flank100, site_inside_copy)"
+    best_identity_G4_to_copies: 0.51  # common_31 vs copy flank, t4_endunitA_vs_altsites.tsv
+    copy_max_fimo_ge_T: 36.6881  # copy_max_fimo_ge_T, all three copies
+    strain_columns_S6_felix: 23  # S6 cols 13-37 minus CEW1, CEW1_germ
+    panel_isolates: 21
+    name_level_overlap: [DF5062]  # the only shared name besides CEW1 (reference, not a Felix column)
+caveats:
+  - "Only mmc7 (Table S6) is local; Dockendorff Figure 5 and other supplements not used."
+  - "Table S6 strain columns are matched by name only; no genotype or sample identity check."
+  - "DF5062-DF5123 genomes are cohort per_isolate, not the re-patched run_20261125_df_fix assemblies; block calls for DF strains may change."
+  - "Boundary count is small per group; genome-wide null overstates enrichment because GRS ends are SFE-rich; local null used for interpretation."
+  - "Copy identity is computed on CEW1 copies only; other strains' copy sequences not extracted."
+  - "[INFERENCE] G2/G4 grouping mirrors the L2 description (6 + 3); the 0.85 threshold is a choice, the matrix values are not threshold dependent in this data."

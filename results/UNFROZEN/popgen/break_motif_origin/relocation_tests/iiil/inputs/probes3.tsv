@@ -1,0 +1,56 @@
+probe	kind	length	junction_index0	isolate	coordinates	note
+IIIL_CEZ-047_deletion_1	derived_deletion_junction	80	40	CEZ-047	ENA|JASJZQ010000004|JASJZQ010000004.1:oriented 17145-17224 (strand +, contig_len 9667885)	junction between oriented base 17184 and 17185; first CEW1 base after the junction = III:16303
+IIIL_CEZ-047_deletion_2	derived_deletion_junction	80	25	CEZ-047	ENA|JASJZQ010000004|JASJZQ010000004.1:oriented 17160-17239 (strand +, contig_len 9667885)	junction between oriented base 17184 and 17185; first CEW1 base after the junction = III:16303
+IIIL_CEZ-047_deletion_3	derived_deletion_junction	80	55	CEZ-047	ENA|JASJZQ010000004|JASJZQ010000004.1:oriented 17130-17209 (strand +, contig_len 9667885)	junction between oriented base 17184 and 17185; first CEW1 base after the junction = III:16303
+IIIL_CEZ-047_deletion_4	derived_deletion_junction	100	70	CEZ-047	ENA|JASJZQ010000004|JASJZQ010000004.1:oriented 17115-17214 (strand +, contig_len 9667885)	junction between oriented base 17184 and 17185; first CEW1 base after the junction = III:16303
+IIIL_CEZ-077_deletion_1	derived_deletion_junction	80	40	CEZ-077	ENA|JASJZO010000005|JASJZO010000005.1:oriented 18600-18679 (strand +, contig_len 9658723)	junction between oriented base 18639 and 18640; first CEW1 base after the junction = III:16307
+IIIL_CEZ-077_deletion_2	derived_deletion_junction	80	25	CEZ-077	ENA|JASJZO010000005|JASJZO010000005.1:oriented 18615-18694 (strand +, contig_len 9658723)	junction between oriented base 18639 and 18640; first CEW1 base after the junction = III:16307
+IIIL_CEZ-077_deletion_3	derived_deletion_junction	80	55	CEZ-077	ENA|JASJZO010000005|JASJZO010000005.1:oriented 18585-18664 (strand +, contig_len 9658723)	junction between oriented base 18639 and 18640; first CEW1 base after the junction = III:16307
+IIIL_CEZ-077_deletion_4	derived_deletion_junction	100	70	CEZ-077	ENA|JASJZO010000005|JASJZO010000005.1:oriented 18570-18669 (strand +, contig_len 9658723)	junction between oriented base 18639 and 18640; first CEW1 base after the junction = III:16307
+IIIL_CEZ-107_collinear_start_1	derived_collinear_start_junction	80	40	CEZ-107	ENA|JASJZM010000003|JASJZM010000003.1:oriented 19743-19822 (strand +, contig_len 9671175)	junction between oriented base 19782 and 19783; first CEW1 base after the junction = III:16943
+IIIL_CEZ-107_collinear_start_2	derived_collinear_start_junction	80	25	CEZ-107	ENA|JASJZM010000003|JASJZM010000003.1:oriented 19758-19837 (strand +, contig_len 9671175)	junction between oriented base 19782 and 19783; first CEW1 base after the junction = III:16943
+IIIL_CEZ-107_collinear_start_3	derived_collinear_start_junction	80	55	CEZ-107	ENA|JASJZM010000003|JASJZM010000003.1:oriented 19728-19807 (strand +, contig_len 9671175)	junction between oriented base 19782 and 19783; first CEW1 base after the junction = III:16943
+IIIL_CEZ-107_collinear_start_4	derived_collinear_start_junction	100	70	CEZ-107	ENA|JASJZM010000003|JASJZM010000003.1:oriented 19713-19812 (strand +, contig_len 9671175)	junction between oriented base 19782 and 19783; first CEW1 base after the junction = III:16943
+IIIL_CEZ-144_deletion_1	derived_deletion_junction	80	40	CEZ-144	ENA|JASJZJ010000004|JASJZJ010000004.1:oriented 3564-3643 (strand +, contig_len 9634878)	junction between oriented base 3603 and 3604; first CEW1 base after the junction = III:16303
+IIIL_CEZ-144_deletion_2	derived_deletion_junction	80	25	CEZ-144	ENA|JASJZJ010000004|JASJZJ010000004.1:oriented 3579-3658 (strand +, contig_len 9634878)	junction between oriented base 3603 and 3604; first CEW1 base after the junction = III:16303
+IIIL_CEZ-144_deletion_3	derived_deletion_junction	80	55	CEZ-144	ENA|JASJZJ010000004|JASJZJ010000004.1:oriented 3549-3628 (strand +, contig_len 9634878)	junction between oriented base 3603 and 3604; first CEW1 base after the junction = III:16303
+IIIL_CEZ-144_deletion_4	derived_deletion_junction	100	70	CEZ-144	ENA|JASJZJ010000004|JASJZJ010000004.1:oriented 3534-3633 (strand +, contig_len 9634878)	junction between oriented base 3603 and 3604; first CEW1 base after the junction = III:16303
+IIIL_CEZ-156_deletion_1	derived_deletion_junction	80	40	CEZ-156	ENA|JASJZI010000005|JASJZI010000005.1:oriented 13674-13753 (strand +, contig_len 9613126)	junction between oriented base 13713 and 13714; first CEW1 base after the junction = III:16303
+IIIL_CEZ-156_deletion_2	derived_deletion_junction	80	25	CEZ-156	ENA|JASJZI010000005|JASJZI010000005.1:oriented 13689-13768 (strand +, contig_len 9613126)	junction between oriented base 13713 and 13714; first CEW1 base after the junction = III:16303
+IIIL_CEZ-156_deletion_3	derived_deletion_junction	80	55	CEZ-156	ENA|JASJZI010000005|JASJZI010000005.1:oriented 13659-13738 (strand +, contig_len 9613126)	junction between oriented base 13713 and 13714; first CEW1 base after the junction = III:16303
+IIIL_CEZ-156_deletion_4	derived_deletion_junction	100	70	CEZ-156	ENA|JASJZI010000005|JASJZI010000005.1:oriented 13644-13743 (strand +, contig_len 9613126)	junction between oriented base 13713 and 13714; first CEW1 base after the junction = III:16303
+IIIL_CEZ-166_deletion_1	derived_deletion_junction	80	40	CEZ-166	ENA|JASJZH010000003|JASJZH010000003.1:oriented 19468-19547 (strand +, contig_len 9696630)	junction between oriented base 19507 and 19508; first CEW1 base after the junction = III:16303
+IIIL_CEZ-166_deletion_2	derived_deletion_junction	80	25	CEZ-166	ENA|JASJZH010000003|JASJZH010000003.1:oriented 19483-19562 (strand +, contig_len 9696630)	junction between oriented base 19507 and 19508; first CEW1 base after the junction = III:16303
+IIIL_CEZ-166_deletion_3	derived_deletion_junction	80	55	CEZ-166	ENA|JASJZH010000003|JASJZH010000003.1:oriented 19453-19532 (strand +, contig_len 9696630)	junction between oriented base 19507 and 19508; first CEW1 base after the junction = III:16303
+IIIL_CEZ-166_deletion_4	derived_deletion_junction	100	70	CEZ-166	ENA|JASJZH010000003|JASJZH010000003.1:oriented 19438-19537 (strand +, contig_len 9696630)	junction between oriented base 19507 and 19508; first CEW1 base after the junction = III:16303
+IIIL_DF5062_collinear_start_1	derived_collinear_start_junction	80	40	DF5062	JASJZC010000003.1:oriented 72685-72764 (strand +, contig_len 1737370)	junction between oriented base 72724 and 72725; first CEW1 base after the junction = III:18611
+IIIL_DF5062_collinear_start_2	derived_collinear_start_junction	80	25	DF5062	JASJZC010000003.1:oriented 72700-72779 (strand +, contig_len 1737370)	junction between oriented base 72724 and 72725; first CEW1 base after the junction = III:18611
+IIIL_DF5062_collinear_start_3	derived_collinear_start_junction	80	55	DF5062	JASJZC010000003.1:oriented 72670-72749 (strand +, contig_len 1737370)	junction between oriented base 72724 and 72725; first CEW1 base after the junction = III:18611
+IIIL_DF5062_collinear_start_4	derived_collinear_start_junction	100	70	DF5062	JASJZC010000003.1:oriented 72655-72754 (strand +, contig_len 1737370)	junction between oriented base 72724 and 72725; first CEW1 base after the junction = III:18611
+IIIL_DF5111_collinear_start_1	derived_collinear_start_junction	80	40	DF5111	ENA|JASJYZ010000003|JASJYZ010000003.1:oriented 17023-17102 (strand +, contig_len 9566303)	junction between oriented base 17062 and 17063; first CEW1 base after the junction = III:19366
+IIIL_DF5111_collinear_start_2	derived_collinear_start_junction	80	25	DF5111	ENA|JASJYZ010000003|JASJYZ010000003.1:oriented 17038-17117 (strand +, contig_len 9566303)	junction between oriented base 17062 and 17063; first CEW1 base after the junction = III:19366
+IIIL_DF5111_collinear_start_3	derived_collinear_start_junction	80	55	DF5111	ENA|JASJYZ010000003|JASJYZ010000003.1:oriented 17008-17087 (strand +, contig_len 9566303)	junction between oriented base 17062 and 17063; first CEW1 base after the junction = III:19366
+IIIL_DF5111_collinear_start_4	derived_collinear_start_junction	100	70	DF5111	ENA|JASJYZ010000003|JASJYZ010000003.1:oriented 16993-17092 (strand +, contig_len 9566303)	junction between oriented base 17062 and 17063; first CEW1 base after the junction = III:19366
+IIIL_CEW1_continuous_at_16166	cew1_continuous_empty_site	80	40	CEW1	III:16126-16205	CEW1 sequence continuous across III:16166 (absent from carriers of the deletion junction at III:16303)
+IIIL_CEW1_continuous_at_16265	cew1_continuous_empty_site	80	40	CEW1	III:16225-16304	CEW1 sequence continuous across III:16265 (absent from carriers of the deletion junction at III:16307)
+IIIL_CEW1_continuous_at_16943	cew1_continuous_empty_site	80	40	CEW1	III:16903-16982	CEW1 sequence continuous across III:16943 (absent from carriers of the collinear_start junction at III:16943)
+IIIL_CEW1_continuous_at_16110	cew1_continuous_empty_site	80	40	CEW1	III:16070-16149	CEW1 sequence continuous across III:16110 (absent from carriers of the deletion junction at III:16303)
+IIIL_CEW1_continuous_at_16031	cew1_continuous_empty_site	80	40	CEW1	III:15991-16070	CEW1 sequence continuous across III:16031 (absent from carriers of the deletion junction at III:16303)
+IIIL_CEW1_continuous_at_16100	cew1_continuous_empty_site	80	40	CEW1	III:16060-16139	CEW1 sequence continuous across III:16100 (absent from carriers of the deletion junction at III:16303)
+IIIL_CEW1_continuous_at_18611	cew1_continuous_empty_site	80	40	CEW1	III:18571-18650	CEW1 sequence continuous across III:18611 (absent from carriers of the collinear_start junction at III:18611)
+IIIL_CEW1_continuous_at_19366	cew1_continuous_empty_site	80	40	CEW1	III:19326-19405	CEW1 sequence continuous across III:19366 (absent from carriers of the collinear_start junction at III:19366)
+IIIL_CEW1_III-L.1_site	cew1_canonical_site	80	40	CEW1	III:16264-16343	III-L.1 (III:16304) with 40 bp either side (canonical allele)
+IIIL_CEZ-274_site_allele	assembly_site_allele	80	40	CEZ-274	ENA|JASJZD010000003|JASJZD010000003.1:oriented 1065-1144	assembly allele at III-L.1 (motif degraded, k=4) with 40 bp either side
+IIIL_DF5123_site_allele	assembly_site_allele	80	40	DF5123	ENA|JASJYY010000021|JASJYY010000021.1:oriented 6917-6996	assembly allele at III-L.1 (motif degraded, k=4) with 40 bp either side
+CUT_A_CEZ-107	cut_junction	80	40			assembly healed junction q104 (distal 40 | retained 40)
+CUT_B_DF5062	cut_junction	80	40			assembly healed junction q48771 (distal 40 | retained 40)
+CUT_C_DF5111	cut_junction	80	40			assembly healed junction q6651 (distal 40 | retained 40)
+CUT_CEW1_I-L.3	cut_junction	80	40			CEW1 I-L.3 cut position +-40 (forward strand)
+CUT_CEW1_III-R.2	cut_junction	80	40			CEW1 III-R.2 cut position +-40 (forward strand)
+CUT_CEW1_IV-L.3	cut_junction	80	40			CEW1 IV-L.3 cut position +-40 (forward strand)
+CUT_CEW1_V-L.2	cut_junction	80	40			CEW1 V-L.2 cut position +-40 (forward strand)
+CUT_CEW1_V-L.4	cut_junction	80	40			CEW1 V-L.4 cut position +-40 (forward strand)
+CUT_CEW1_V-R.2	cut_junction	80	40			CEW1 V-R.2 cut position +-40 (forward strand)
+CUT_CEW1_X-L.2	cut_junction	80	40			CEW1 X-L.2 cut position +-40 (forward strand)
+CUT_CEW1_X-L.3	cut_junction	80	40			CEW1 X-L.3 cut position +-40 (forward strand)
+CUT_CEW1_X-R.2	cut_junction	80	40			CEW1 X-R.2 cut position +-40 (forward strand)

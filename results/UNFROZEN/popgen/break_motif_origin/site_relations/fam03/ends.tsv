@@ -1,0 +1,5 @@
+copy	first_vs_last_300bp	align_matches	align_block
+I-L.3_copy	direct	0	0
+I-L.3_copy	inverted	0	0
+X-L.3_copy	direct	0	0
+X-L.3_copy	inverted	0	0

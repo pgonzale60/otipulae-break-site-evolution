@@ -1,0 +1,8 @@
+isolate	telomeric_clips_at_IV:39780-39800_(healed IV-L.1)	non_telomeric_clusters_(side:pos:reads:partner)
+JU1094	1	L:39948:29:IV:39kbx23,unmappedx6; R:39862:11:IV:39kbx9,unmappedx2; L:39802:7:unmappedx2,V:1063kbx1
+JU178	0	L:39948:23:IV:39kbx19,unmappedx4; R:39862:9:IV:39kbx9
+JU177	0	L:39802:35:unmappedx11,I:2410kbx6; R:39803:3:V:7389kbx1,IV:7054kbx1; R:39941:3:unmappedx3
+JU2551	1	R:39922:38:unmappedx32,IV:8561kbx3; L:39802:22:unmappedx6,V:7390kbx5
+JU993	15	none
+JU1796	50	L:39789:3:unmappedx52,X:0kbx1
+JU170	8	none

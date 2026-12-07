@@ -1,0 +1,17 @@
+analysis: site_ids (systematic CBM site IDs, CEW1 nxOscTipu1.2)
+issue: "pgonzale60/PDE_origin#98"
+script: scripts/popgen/cbm_site_ids.py
+command: "cbm_site_ids.py inputs/loci_nxOscTipu1.2.tsv inputs/rank25_retrained.txt inputs/cbm_hunt_families.tsv site_ids.tsv"
+scheme: >
+  ID = <end>.<n>; n counts outward from the canonical site of that end by distance (canonical = .1).
+  IDs are frozen once assigned; a newly found site takes the next free number. Canonical,
+  END-seq alternative and S6 label are attributes, not name parts. Names used before this table
+  (chr*_ref, chr*-a1/a2, common_01, FAM_*) are retired; older outputs that carry them map by end and coordinate.
+inputs:
+  loci_nxOscTipu1.2.tsv: "copy of $SCRATCH/Oscheius_tipulae/popgen_6a/endseq/peaks/loci_1.2.tsv (Farm22); mid_1.2 = END-seq locus midpoints lifted to nxOscTipu1.2"
+  rank25_retrained.txt: "copy of $SCRATCH/Oscheius_tipulae/popgen_6a/motif/rank25_retrained.txt (cew1_fimo_rank25.py, PWM retrained on 1.2)"
+  cbm_hunt_families.tsv: "copy of ../cbm_hunt/families.tsv (family clustering computed on nxOscTipu1.1, not recomputed on 1.2)"
+notes:
+  - "family numbers are assigned in site-ID order; copies_in_25 > 1 marks sites whose END-seq reads cannot be assigned per copy by R1 5' ends (see scripts/popgen/README.md)"
+  - "s6_label (Dockendorff et al. 2022 Table S6) is filled only for labels recorded in this repo and matched by coordinate (common_24 V:21,239, common_29 V:26,130, common_01); blank otherwise [INFERENCE: coordinate match within 3 bp]"
+  - "endseq_alternative = was listed as a CEW1 END-seq alternative in the original analysis; false for common_01, which was class other_GRS. All 25 have END-seq ends on 1.2."

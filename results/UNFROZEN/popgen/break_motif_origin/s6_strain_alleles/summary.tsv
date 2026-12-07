@@ -1,0 +1,11 @@
+kind	read_set	pairs	scored	kmer_differs_from_cew1	ge_weakest_site	k_le2	median_score	max_score	struct_clip_pairs
+site	germ20	575	140	36	121	124	36.13	50.23	140
+site	germall	575	187	56	160	166	35.86	50.23	140
+site	healed	575	333	213	3	4	-48.8	35.86	140
+site	span20	575	102	16	100	102	37.74	50.23	140
+site	spanall	575	139	28	136	139	36.13	50.23	140
+s6_off	germ20	431	209	113	0	1	-30.24	10.42	189
+s6_off	germall	431	279	144	0	1	-32.17	10.42	189
+s6_off	healed	431	147	0	0	0	-42.43	-2.49	189
+s6_off	span20	431	137	55	0	0	-36.43	-11.72	189
+s6_off	spanall	431	200	97	0	0	-37.325	-11.39	189

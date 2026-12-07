@@ -1,0 +1,45 @@
+isolate	lineage	chrom_mean_depth	A_CEZ-107_probe_max	B_DF5062_probe_max	C_DF5111_probe_max	D_deletion_probe_max	D_best_isolate_probe	CEW1_III-L.1_site_reads	CEW1_continuous_probe_max	CEZ-274_allele	DF5123_allele	arrangement_call
+BC4783	NML	56.101	0	0	0	0		0	68	0	0	none_of_the_probes
+CEW1	SML	225.996	0	0	0	0		29	349	0	0	CEW1_III-L.1_site
+CEZ-010	NML	40.424	0	0	0	0		1	45	0	0	none_of_the_probes
+CEZ-047	NML	27.239	0	0	0	0		6	23	0	0	CEW1_III-L.1_site
+CEZ-061	NML	33.341	0	0	0	0		0	18	0	0	none_of_the_probes
+CEZ-077	NML	47.928	0	0	0	0		2	29	0	0	none_of_the_probes
+CEZ-083	NML	31.245	0	0	0	0		3	27	0	0	none_of_the_probes
+CEZ-107	NML	33.741	27	0	0	0		0	10	0	0	A_FAM10_tip
+CEZ-119	NML	26.066	0	0	0	0		1	29	0	0	none_of_the_probes
+CEZ-138	NA		0	0	0	0		0	32	0	0	none_of_the_probes
+CEZ-144	NML	50.824	0	0	0	0		2	34	0	0	none_of_the_probes
+CEZ-156	NML	53.917	0	0	0	0		6	51	0	0	CEW1_III-L.1_site
+CEZ-166	NML	132.141	0	0	0	0		4	124	0	0	none_of_the_probes
+CEZ-224	NML	32.368	0	0	0	0		0	19	0	0	none_of_the_probes
+CEZ-253	NML	47.045	0	0	0	0		1	41	0	0	none_of_the_probes
+CEZ-263	NML	61.922	0	0	0	0		3	42	0	0	none_of_the_probes
+CEZ-274	NML	41.188	0	0	0	0		0	28	0	0	none_of_the_probes
+DF5062	LL	134.835	0	92	0	0		0	32	0	0	B_X-L_mosaic
+DF5103	NML	107.118	0	0	0	0		3	110	0	0	none_of_the_probes
+DF5110	NML	99.703	0	0	0	0		1	121	0	0	none_of_the_probes
+DF5111	SML	105.576	0	0	51	0		0	18	0	0	C_X-L_mosaic
+DF5123	SML	127.693	0	0	0	0		1	100	0	0	none_of_the_probes
+JU1005	SML	60.726	0	0	0	0		0	91	0	0	none_of_the_probes
+JU1094	NML	41.89	0	0	0	0		0	47	0	0	none_of_the_probes
+JU1355	LL	25.66	0	0	0	0		0	27	0	0	none_of_the_probes
+JU136	SML	45.172	0	0	0	0		9	94	0	0	CEW1_III-L.1_site
+JU1425	LL	57.781	0	0	0	0		2	78	0	0	none_of_the_probes
+JU1431	SML	27.232	0	0	0	0		1	27	0	0	none_of_the_probes
+JU149	LL	59.669	0	0	0	0		2	71	0	0	none_of_the_probes
+JU1642	LL	45.933	0	0	0	0		0	38	0	0	none_of_the_probes
+JU170	LL	38.626	0	0	0	0		0	24	0	0	none_of_the_probes
+JU1768	LL	51.005	0	0	0	0		0	28	0	0	none_of_the_probes
+JU177	NML	68.959	0	0	0	0		0	79	0	0	none_of_the_probes
+JU178	NML	31.027	0	0	0	0		2	42	0	0	none_of_the_probes
+JU1796	LL	44.061	0	0	0	0		0	57	0	0	none_of_the_probes
+JU1881	LL	76.866	0	0	0	0		0	14	0	0	none_of_the_probes
+JU1916	LL	32.546	0	0	0	0		0	33	0	0	none_of_the_probes
+JU2551	NML	28.972	0	0	0	0		0	34	0	0	none_of_the_probes
+JU495	LL	58.636	46	0	0	0		0	44	0	0	A_FAM10_tip
+JU730	LL	44.129	0	0	0	0		1	58	0	0	none_of_the_probes
+JU737	LL	35.127	0	0	0	0		1	59	0	0	none_of_the_probes
+JU75	outgroup		0	0	0	0		0	0	0	0	none_of_the_probes
+JU993	excluded	33.007	0	0	0	0		0	31	0	0	none_of_the_probes
+PS320	LL	33.725	0	0	0	0		0	19	0	0	none_of_the_probes

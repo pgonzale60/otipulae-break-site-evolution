@@ -1,0 +1,32 @@
+analysis: relocation_tests/cez083_vl
+issue: 444
+date: 2026-12-04
+scripts:
+  - scripts/popgen/relocation_cez083_vl.py   # stages landmarks, kmers, asm, ont, ill, tests
+  - scripts/popgen/relocation_cez083_vl.lsf.sh   # MODE=asm|ont|ill
+git: HEAD a86b29414798729eaf9f6c8e7181140c5fffe7a6 on feat/issue-444-relocation-tests, scripts uncommitted at run time
+inputs:
+  - CEZ-083 assembly: $TOL/Oscheius_tipulae/analysis/popgen_prototype_cbms/run_20261119T195008Z_cohort/per_isolate/CEZ-083/CEZ-083.verified_genome.fa (contig JASJZN010000005, 1-60,000 extracted)
+  - CEZ-083 ONT BAM: $SCRATCH/Oscheius_tipulae/issue353_cbm_hunt/ont_bam/CEZ-083.ont.sorted.bam (contig region 1-60,000)
+  - reference: $SCRATCH/Oscheius_tipulae/popgen_6a/ref/nxOscTipu1.2.primary.fa
+  - ../../cbm_hunt/inputs/genomes21.tsv, ../../site_ids/site_ids.tsv, configs/motifs/nxOscTipu1.2.cbm_hit_r25.meme, ../../site_history/site_history.tsv, ../../break_matrix_illumina/matrix_42x12.tsv
+  - Illumina: $TOL/Oscheius_tipulae/genomic_data/<iso>/illumina/*.fastq.gz (42 panel + JU75)
+  - ONT: genomes21.tsv ont_dir (20 isolates)
+commands:
+  - "local: relocation_cez083_vl.py landmarks, kmers (minimap2 2.31 local); Farm22 container samtools_minimap2_python for the rest"
+  - "MODE=asm bsub -J r083asm[1-21] ...; MODE=ont bsub -J r083ont[1-20] ...; MODE=ill bsub -J r083ill[1-43] ... (flags in the lsf script header)"
+  - "Farm22 head (container python): relocation_cez083_vl.py asm (with --genome) and ont; local: ill, tests"
+  - work dir: $SCRATCH/Oscheius_tipulae/relocation_tests/cez083_vl
+lsf:
+  - {job: 640524, array: asm 1-21, status: all 21 Successfully completed}
+  - {job: 640526, array: ont 1-20, status: all 20 Successfully completed}
+  - {job: 640527, array: ill 1-43, status: all 43 Successfully completed}
+outputs:
+  - cez083_vl_tests.tsv, vl_arrangement_by_isolate.tsv, asm_relatives.tsv, ont_relatives.tsv
+  - landmarks.json, heal_reads.tsv, motif_char.tsv, contig_layout_vs_cew1.tsv, block_vs_sources.tsv, block_vs_own_source.tsv, own_iv_r.json, flank_divergence.tsv, tsd_scan.tsv
+  - kmers.tsv, kmer_patterns.txt, queries.fa, ivr_slice.fa, mini_ref.fa
+notes:
+  - an earlier interactive minimap2 pass (asm_paf/) on the head node was discarded and replaced by LSF 640524
+  - Illumina arrangement uses exact 31-mer counts (JV retained-side junction); JL/JR/CONT reported but not used for calls
+  - own IV-R copy over the block interval is not assembled in any isolate (IV-R alignment ends at IV:11,180,160 in CEZ-083)
+  - CEZ-138 has no Illumina; arrangement from ONT only. JU75 unclassified (control k-mers absent)

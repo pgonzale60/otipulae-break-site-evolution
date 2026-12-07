@@ -1,0 +1,4 @@
+cbm_repeat_copy	pident	aln_bp	copy_len	qstart	qend	chrom	start	end	evalue
+copy1_V:21086-21388	94.12	306	303	1	303	IV	26101	26404	2.51e-134
+copy2_V:26053-26279	93.89	229	227	2	227	IV	26178	26404	4.37e-98
+copy3_IV:26101-26404	100.0	304	304	1	304	IV	26101	26404	2.69e-159

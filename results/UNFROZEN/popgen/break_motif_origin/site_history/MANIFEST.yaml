@@ -1,0 +1,114 @@
+analysis: 'site_history 9a + 9b part (#98 analysis 9: history of every CBM; existing outputs plus 2b strain alleles, HAL orthology, cbmdiscovery window and 9b CEZ/DF isolate genotyping layers)'
+issue: pgonzale60/PDE_origin#98
+date: '2026-12-03'
+script: scripts/popgen/cbm_site_history.py
+command: python3 scripts/popgen/cbm_site_history.py  (local, seconds)
+inputs:
+  sites:
+    path: site_ids/site_ids.tsv
+    sha256: ef33168662172284f66f78957fe7405a2e86afff5643c6cc788d5b82c18ac0b5
+  panscan:
+    path: frame_1p2/panscan_1p2.tsv
+    sha256: baadc98803e9bef90ee0be5eb14d8732e5d07464d9b340611483dc86e8866224
+  asm_members:
+    path: cbm_hunt/locus_x_isolate.tsv
+    sha256: efe9a72f5a804ee0c623ceebd7548a7f61e411081220f0e83ed9d1e3eb77ce1b
+  asm_scores_1p2:
+    path: frame_1p2/genome_loci_1p2.tsv
+    sha256: ab1e9b806d8418d2e4267ccfd28cedb0b2fb36cf43513615604d11c7af1bcaa6
+  genomes21:
+    path: cbm_hunt/inputs/genomes21.tsv
+    sha256: ecf817ddab0b4c0f65a3f2ff0b57bd6aa82f0fe02c4afb9a9ff256b956c50123
+  matrix:
+    path: break_matrix_illumina/matrix_42x12.tsv
+    sha256: 2037466375396f77a09a608cbd79db954e39358d4b76193aa191a12d12458223
+  t6:
+    path: t6_t7b_rerun/t6_252_break_calls.tsv
+    sha256: 53efe3d4ebe08b8500727dab770c8a25f67b2dc90d67ff2b056c9932ec3e452f
+  cbmd_queries:
+    path: cbmdiscovery_panel/queries.tsv
+    sha256: a2c5a7216f5cae7fcd6da59e254ab5fcd6a5d50f2738541f8b79a89bf61edb77
+  cbmd_samples:
+    path: cbmdiscovery_panel/isolate_recovery.tsv
+    sha256: 10d742c4857286c2dfd83ad68107404ced83433dccbfd8fc56338b60e1e89afe
+  s6:
+    path: s6_reanalysis/s6_sites.tsv
+    sha256: bd859d9792e403d694f1d98a233a2a651ce0542629a8d6a28523b67dc9083479
+  derived:
+    path: derived_healed_carriers/derived_healed_table.tsv
+    sha256: d93e78b818729d924e21c5600c35bb24113abf90250c04e699ba9091b48e5c9f
+  lineage:
+    path: ../lineage_pi_dstat/isolate_lineage.tsv
+    sha256: 9f48ce008b2474617664a7a18bafcfb3ab1c74a2e9585abfcdf32df610cf545c
+  edits:
+    path: frame_1p2/inputs/edits_nxOscTipu1.1_to_1.2.tsv
+    sha256: c98af2161e45f1575a601b6c598246557cd6bfa4a20c1aa8b91664f54891623a
+  alleles_2b:
+    path: s6_strain_alleles/strain_allele_scores.tsv
+    sha256: 4903041977dee6bb160bde6d30320f3ccf025ee48b5f3b8b3bf15679cce30779
+  hal_lift:
+    path: site_relations/hal_lift/lift_summary.tsv
+    sha256: 4f5b5bb15e80750c998a4965f074fb5834f909d0187ad0ee1d2aeb2f35bb3d7f
+  cbmd_windows:
+    path: cbmdiscovery_panel/inputs/query.fa
+    sha256: 1685fe883d974530d93997d3e66e695d66475a811fb915537773ee40c9bc7e16
+  cbmd_ownframe:
+    path: cbmdiscovery_panel/inputs/ownframe.tsv
+    sha256: 48421c00da5955efb53472ea7aa6d266c51fce13092d4eeb0fe63dd864ed44bc
+  isolate_sites:
+    path: cbm_isolate_sites/site_isolate_long.tsv
+    sha256: 2180a138bcbdb89cd62e81dcb91eea2186640099ff0cb416e7bc3cb56a365cc8
+    note: 9b genotyping of the 20 CEZ/DF isolates (assemblies, ONT spanning reads, Illumina span20 and germall, own-assembly ONT at the canonical sites; PRs #393-#396 and the own layer)
+  gains9b:
+    path: cbm_isolate_sites/gains.tsv
+    sha256: a0a0e9c1e3fd6d5c7fdd0e2a55ef924b96aee641e33435615e6439bb5266972e
+    note: own-assembly healed reads at loci of class nearest_site_allele_in_reads (cbm_locus_healed.py; PR #398); feeds use_own_asm
+parameters:
+  weakest_site: 28.06
+  use_bp: usage position (lifted 1.1 -> 1.2) within 100 bp of the site 33-mer start
+  min_healed: 'use_own_asm positive at >= 2 own-assembly healed reads (all read sets)'
+  join_bp: assembly member to frame_1p2 genome-scan locus within 20 bp
+  top_nc_min_reads: 2
+  reads_callable: panscan status conserved or variant_motif_retained; II-R.2 excluded (off-register window)
+  reads2b: span20 (MAPQ >= 20); multi-copy sites fall back to spanall (family-level)
+  seq_precedence: reference, 9b ONT deletion, #347 reads, 2b reads, 9b Illumina span20, 9b ONT allele (nxOscTipu1.2 or own assembly), cbmdiscovery window >= weakest site, 9b cew1_partial_reads (Illumina germall or own-assembly ONT; not over an unrefuted assembly allele >= weakest site), 9b asm_refuted, assembly
+  hal_leaf_relabel: 'cohort.hal DF leaves carry pre-#294 labels: DF5062->DF5103, DF5103->DF5110, DF5110->DF5111, DF5111->DF5123, DF5123->JU75'
+outputs:
+  site_history.tsv: 'one row per (site_id, isolate): 25 sites x 43 panel isolates + outgroup JU75; orthology (hal_*), sequence (asm_*, reads_*, reads2b_*, window_score_1p2, iso9b_*, ilmn9b_*, ont9b_*, asm9b_refuted, seq_call, seq_src) and usage (use_* per source, use_call) layers kept separate'
+  coverage.tsv: 'per site: isolates by seq_call and use_call'
+  isolates.tsv: isolate, lineage and which sources cover it
+  windows.tsv: 'every cbmdiscovery panel window (579): 1.2 score, best 33-mer, nearest site 33-mer, own-frame placement, category'
+  nonsite_motif_breaks.tsv: 'off-site windows carrying a motif, collapsed by 33-mer (17: 16 family_multicopy, 1 family_elsewhere)'
+  table2_site_summary.tsv: 'Table 2 (main text): one row per CEW1 site, counts over the 20 CEZ/DF isolates by matrix code class (CEW1 allele, CEW1 up to the cut, variant, variant below 28.06, deleted, unresolved, unknown), usage, refuted assembly alleles, deletion breakpoints; script scripts/popgen/cbm_table2_site_history.py (local, seconds); table2_site_summary.md is the markdown rendering'
+results_summary:
+  cells: '1,075 panel cells (25 x 43): sequence known 491 (25 reference, 219 intact reads [57 #347, 129 2b, 35 9b span20; 2 below: DF5062 FAM10], 124 cbmdiscovery window, 12 9b ONT, 61 9b cew1_partial_reads [48 Illumina germall, 13 own-assembly ONT], 9 deleted, 1 asm_refuted, 38 assembly); unknown 584. The own-assembly ONT layer added 14 cells (13 unknown, 1 below_asm: CEZ-263 II-L.1); 3 of them (I-L.1 CEZ-061, CEZ-083, CEZ-253) come from the contig-end placement. 9b Illumina now covers all 20 CEZ/DF isolates (CEZ-138 and DF5062 added, PR after #409).'
+  dockendorff_strains: 'the 22 unassembled strains (BC4783, JU*, PS320) had no sequence in 9a; now all 22 have >= 1 site: 205 of 550 cells (123 from 2b spanning reads, 82 window)'
+  reads_2b: '129 cells, all >= weakest site; 23 carry a 33-mer differing from CEW1. Where 2b and #347 both call (DF5062, 9 sites) the scores agree.'
+  deleted: '9 cells, every >= 2 spanning ONT read lacks the site +-40 bp (ont9b_deletion, nxOscTipu1.2): DF5123 IV-L.1 (IV:34872-42666, 7/7), CEZ-061 V-L.1 (V:30364-30779, 9/11 exact), IV-L.3 in CEZ-077/107/144/166 (IV:25933-26710; CEZ-166 also 4.8 kb), V-L.3 in DF5062/CEZ-047/CEZ-156 (left end varies). Usage not_detected at 6; used at IV-L.3 CEZ-107 (top_nc, 2 reads) and V-L.3 DF5062/CEZ-156 (family-level). V-L.3 CEZ-047 replaces a family-level #347 intact call (FAM12 reads pool with V-L.1).'
+  asm_refuted: '17 cells where 9b Illumina reads read CEW1 at a substituted position of the assembly allele (asm9b_refuted, motif positions); the call moves to a read, ONT or window source, or to cew1_partial_reads / asm_refuted. Includes the assembly-low cells CEZ-156 I-R.1 (20.87), DF5110 IV-L.1 (24.21), DF5111 II-L.1 (23.32), CEZ-263 V-L.1 and CEZ-274 X-R.1.'
+  below_weakest: 'reads: DF5062 FAM10 26.79 (V-L.2/V-L.4, known). Assembly: 6 cells, none read-checked: CEZ-119 X-R.1 21.83 (changes past the cut, positions 23/32/33), DF5123 IV-R.1 22.28, CEZ-274 X-L.1 19.08, CEZ-047 and CEZ-156 IV-L.3 (FAM10), CEZ-138 X-L.1 (< 12). CEZ-263 II-L.1 is now cew1_partial_reads (own-assembly ONT)'
+  usage: 'used 663; not_detected 412 (mostly cbmdiscovery/S6 negatives at alternatives: not absence). use_own_asm turns X-L.1 CEZ-047 to used (63 ONT + 6 Illumina healed reads at its misassembled copy; PR #398); the own-assembly ONT layer (healed reads at the located canonical site, positive only) turns 6 more: I-R.1 CEZ-047, II-L.1 CEZ-061, III-L.1 CEZ-047 and CEZ-061, III-R.1 CEZ-061, X-L.1 CEZ-077; the contig-end placement 3 more: I-L.1 CEZ-144 (4 healed reads at a locus 3 retained-side mismatches from CEW1: weak), IV-L.1 CEZ-138 and DF5110'
+  orthology: 'HAL (nxOscTipu1.1 frame): both_sides 23 cells, interior_only 155, unaligned 261, not_in_hal 575 (true DF5062 and unassembled isolates)'
+  outgroup: 'JU75 = HAL leaf DF5123; hal_* filled, sequence not examined. FAM10/JU75 flank jobs (87165, 87353; $SCRATCH/Oscheius_tipulae/break_catalogue_fam10) finished, not yet folded: only 3 site flanks (I-L.1, IV-R.1, X-L.1 right) hit nxOscSpeh2, mostly MAPQ 0'
+gaps_for_9b:
+- 'Done (9b): CEZ/DF span-read genotyping (cbm_isolate_sites) and own-assembly ONT at the canonical sites. Left there: 584 unknown cells; I-L.1 placed by its motif at chromosome I contig ends in 10 isolates, unplaced in 8 (no motif-like 33-mer near a chromosome I contig end)'
+- 'JU75 orthologs: flank hits sparse; protein-level or relaxed search needed for polarity'
+- '2b spanning reads call 139 of 575 Dockendorff strain x site pairs; the rest has no spanning germline reads (unknown, not absent)'
+- 'per-copy calls for FAM03 (6), FAM10 (3), FAM06 (3), FAM12 (2), FAM02 (2): family level only from short reads'
+- 'tree: lineage labels only; per-end haplotype trees (p2c) or genome-wide tree still to attach'
+- layers 5 (flank TE/TSD) and 6 (age bracket) not yet in the table
+- the 6 below-weakest assembly cells above, and the 25 own-frame conflicts (analysis 1)
+notes:
+- Assembly members are cbm_hunt core-spanning seed matches (post-#294 pairing); no member is not absence.
+- CEW1 rows come from nxOscTipu1.2, not the cbm_hunt nxOscTipu1.1 members.
+- 'Identical copies: seed assignment in cbm_hunt is arbitrary, so per-site sequence and usage at copies_in_25 > 1 are family-level.'
+table2:
+  script: scripts/popgen/cbm_table2_site_history.py
+  command: python3 scripts/popgen/cbm_table2_site_history.py  (local, seconds)
+  inputs:
+    site_ids: {path: ../site_ids/site_ids.tsv, sha256: ef33168662172284f66f78957fe7405a2e86afff5643c6cc788d5b82c18ac0b5}
+    site_x_isolate: {path: ../cbm_isolate_sites/site_x_isolate.tsv, sha256: 860b7f3c1892a34122607e774035772082730236b26780c0a56cfeeb4453bef8}
+    isolate_alleles: {path: ../cbm_isolate_sites/isolate_alleles.tsv, sha256: 19e212d1ad120c020f3f9b597b851c50b8021e3f491825e4687a9fc6dfed1aec}
+    site_events: {path: ../cbm_isolate_sites/site_events.tsv, sha256: 691be552d9af2a5e5d8bcedb40df0b48877c4bcf0075e7685b070b8e5351e410}
+    site_history: {path: site_history.tsv, sha256: 7fd8d06a71a961f507f9d28e77d24e30eaec7908c158a3dc7cadfe23c6dfdd73}
+  results_summary: '500 cells (25 x 20 CEZ/DF isolates): sequence known 266 (132 CEW1 allele, 80 CEW1 up to the cut, 21 variant of which 3 below 28.06, 9 deleted, 24 unresolved [13 ~, 8 o, 3 x]); unknown 234; used 265 (family-level at multi-copy sites); 20 (site, isolate) assembly alleles refuted by reads (site_events.tsv; site_history asm9b_refuted lists 17 cells, a different count)'

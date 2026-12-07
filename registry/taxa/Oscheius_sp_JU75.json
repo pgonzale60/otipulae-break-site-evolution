@@ -1,0 +1,133 @@
+{
+  "taxon_id": "Oscheius_sp_JU75",
+  "genus": "Oscheius",
+  "species": "sp. 3/D",
+  "ncbi_taxid": null,
+  "clade_group": "Oscheius_Auanema_Rhabditis",
+  "pde_status": "PDE_POSITIVE",
+  "evolutionary_role": "FOCAL_INGROUP",
+  "karyotype_n": 6,
+  "repro_mode": "HERMAPHRODITE",
+  "isolates": [
+    {
+      "isolate_id": "JU75",
+      "strain_name": "JU75",
+      "tolids": [
+        "nxOscSpeh2"
+      ],
+      "assemblies": [
+        {
+          "assembly_id": "nxOscSpeh2.primary",
+          "scope_tier": "COHORT23_CURATION",
+          "level": "CHROMOSOME",
+          "curation_status": "Curated",
+          "insdc_accession": null,
+          "lustre_fasta_path": "/lustre/scratch122/tol/teams/blaxter/users/pg17/tol_nematodes/Oscheius_sp_JU75/assembly/curated/nxOscSpeh2.1/nxOscSpeh2.1.primary.fa.gz",
+          "chromosomes": [
+            "I",
+            "II",
+            "III",
+            "IV",
+            "V",
+            "X"
+          ],
+          "telomere_repeat": "TTAGGC",
+          "alignments": [
+            {
+              "tolid": "nxOscSpeh2",
+              "bam": "/lustre/scratch122/tol/teams/blaxter/users/pg17/tol_nematodes/Oscheius_sp_JU75/analysis/nxOscSpeh2.1/read_mapping/nxOscSpeh2.1.hifi.sorted.bam",
+              "bai": "/lustre/scratch122/tol/teams/blaxter/users/pg17/tol_nematodes/Oscheius_sp_JU75/analysis/nxOscSpeh2.1/read_mapping/nxOscSpeh2.1.hifi.sorted.bam.bai"
+            }
+          ]
+        }
+      ],
+      "sequencing_datasets": [
+        {
+          "dataset_id": "nxOscSpeh2_JU75_hifi",
+          "assay": "WGS",
+          "platform": "PACBIO_HIFI",
+          "source_type": "SANGER_IRODS",
+          "source_uris": [
+            "/seq/pacbio/r64230e_20230118_134107/7_G01/demultiplex.bc1003_BAK8A_OA--bc1003_BAK8A_OA.bam"
+          ],
+          "lifecycle_state": "UNSTAGED",
+          "batches": [
+            "marks_cohort",
+            "pg_phd_cohort"
+          ],
+          "lustre_scratch_path": "/lustre/scratch122/tol/teams/blaxter/users/pg17/tol_nematodes/Oscheius_sp_JU75/genomic_data/nxOscSpeh2"
+        },
+        {
+          "dataset_id": "nxOscSpeh2_JU75_rnaseq",
+          "assay": "RNA_SEQ",
+          "platform": "ILLUMINA_PE",
+          "source_type": "SANGER_IRODS",
+          "source_uris": [
+            "/seq/illumina/runs/47/47503/lane2/plex26/47503_2#26.cram"
+          ],
+          "lifecycle_state": "UNSTAGED",
+          "batches": [
+            "cohort23_rnaseq",
+            "pg_phd_cohort"
+          ],
+          "lustre_scratch_path": "/lustre/scratch122/tol/teams/blaxter/users/pg17/tol_nematodes/Oscheius_sp_JU75/transcriptomic_data/nxOscSpeh2"
+        },
+        {
+          "dataset_id": "nxOscSpeh2_JU75_hic",
+          "assay": "HIC",
+          "platform": "ILLUMINA_PE",
+          "source_type": "SANGER_IRODS",
+          "source_uris": [
+            "/seq/illumina/runs/44/44566/lane2/plex5/44566_2#5.cram"
+          ],
+          "lifecycle_state": "STAGED_ON_SCRATCH",
+          "batches": [
+            "marks_cohort",
+            "pg_phd_cohort"
+          ],
+          "lustre_scratch_path": "/lustre/scratch122/tol/teams/blaxter/users/pg17/tol_nematodes/Oscheius_sp_JU75/genomic_data/nxOscSpeh2/hic"
+        },
+        {
+          "dataset_id": "nxOscSpeh2_JU75_illumina",
+          "assay": "WGS",
+          "platform": "ILLUMINA_PE",
+          "source_type": "SANGER_IRODS",
+          "source_uris": [
+            "/seq/illumina/runs/43/43525/lane1/plex11/43525_1#11.cram"
+          ],
+          "lifecycle_state": "UNSTAGED",
+          "batches": [
+            "illumina_wgs_43525_lane1"
+          ],
+          "bioproject": "PRJEB36817",
+          "biosample": "SAMEA12276576"
+        }
+      ]
+    }
+  ],
+  "primary_tolid": "nxOscSpeh2",
+  "workspace_root": "/lustre/scratch122/tol/teams/blaxter/users/pg17/tol_nematodes/Oscheius_sp_3_D",
+  "analysis_paths": {
+    "cbmdiscovery": "/lustre/scratch122/tol/teams/blaxter/users/pg17/tol_nematodes/Oscheius_sp_3_D/analysis/cbmdiscovery",
+    "earlgrey": "/lustre/scratch122/tol/teams/blaxter/users/pg17/tol_nematodes/Oscheius_sp_3_D/analysis/earlgrey"
+  },
+  "raw_data_sources": {
+    "hifi": "/seq/pacbio/r64230e_20230118_134107/7_G01/demultiplex.bc1003_BAK8A_OA--bc1003_BAK8A_OA.bam",
+    "source_type": "SANGER_IRODS",
+    "rnaseq": "/seq/illumina/runs/47/47503/lane2/plex26/47503_2#26.cram"
+  },
+  "cohorts": [
+    "cohort23_rnaseq",
+    "core_34_pde",
+    "core_phd",
+    "marks_cohort",
+    "pg_phd_cohort"
+  ],
+  "pipeline_status": {
+    "cbmdiscovery": "NOT_RUN",
+    "earlgrey": "NOT_RUN"
+  },
+  "aliases": [
+    "Oscheius_sp_3_D"
+  ]
+}

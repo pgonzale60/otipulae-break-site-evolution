@@ -1,0 +1,9 @@
+carrier	junction_read_coord_I	contig_source	right_flank_I_start	right_flank_q	right_flank_pident	insert_end_20bp	flank_start_20bp_cew1	right_junction_microhomology_bp	right_junction_direct_repeat_bp	left_flank_I_end	left_flank_q_end	left_flank_pident	left_flank_len	insert_length_bp	cew1_interval_replaced	cew1_interval_len	insert_start_20bp	insert_end_20bp_left_view	left_junction_microhomology_bp	tsd_len_bp	tsd_seq	boundaries
+CEZ-047	32199	clip	27196	4994	94.8	GTTCTCCATTCTTAGGCTTG	CTAAAAAAATGTGTCAACTG	0	0													one_chrI_flank_distal_end_is_telomere_or_unresolved
+CEZ-138	32199	asm	27196	16163	94.8	GTTCTCCATTCTTAGGCTTG	CTAAAAAAATGTGTCAACTG	0	0	26438	3740	90.5	74	12422	I:26439-27195	757	GAGAGAGAGAGAGAGAGACC	GTTCTCCATTCTTAGGCTTG	0	0		two_chrI_flanks
+CEZ-156	32199	asm	27196	25833	94.8	GTTCTCCATTCTTAGGCTTG	CTAAAAAAATGTGTCAACTG	0	0													one_chrI_flank_distal_end_is_telomere_or_unresolved
+CEZ-263	32199	asm	27196	7684	94.8	GTTCTCCATTCTTAGGCTTG	CTAAAAAAATGTGTCAACTG	0	0													one_chrI_flank_distal_end_is_telomere_or_unresolved
+DF5062	31293	clip	27317	28589	93.9	CACCATTGCCAGAAAAACGA	AAATTTTTTTGACCCTTATC	0	0													one_chrI_flank_distal_end_is_telomere_or_unresolved
+DF5103	28205	clip	27927	2790	100.0	GAGCCTAAGCCTAAGCCTAA	GCCGCCACCTCCGAACGAGC	0	0													one_chrI_flank_distal_end_is_telomere_or_unresolved
+DF5111	32199	clip	32199	15240	98.7	TTCAAAAGTCAAGGAAGCGA	TATACAATATTTATCTGTAA	0	0	27015	12886	92.5	53	2353	I:27016-32198	5183	TGTTGGAACAAGCATAATTA	TTCAAAAGTCAAGGAAGCGA	0	0		two_chrI_flanks
+DF5123	32199	asm	32199	25767	98.1	TTCAAAAGTCAAGGAAGCGA	TATACAATATTTATCTGTAA	0	0	27015	23413	100.0	49	2353	I:27016-32198	5183	TGTTGGAACAAGCATAATTA	TTCAAAAGTCAAGGAAGCGA	0	0		two_chrI_flanks

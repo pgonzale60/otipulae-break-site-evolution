@@ -1,0 +1,15 @@
+mode	region	control	shared_strata	motif_deleted	motif_callable	te_deleted	te_callable
+half	near_boundary	classified_te	1	1	1	1	1
+half_unique	near_boundary	classified_te	1	1	1	1	1
+mq20_two	near_boundary	classified_te	11	1	11	2	19
+mq20_two	near_boundary	unknown_te	19	0	19	1	48
+mq20_two_unique	near_boundary	classified_te	10	1	10	2	14
+mq20_two_unique	near_boundary	unknown_te	17	0	17	1	44
+mq30	near_boundary	classified_te	4	1	4	2	6
+mq30	near_boundary	unknown_te	11	0	11	1	30
+mq30_unique	near_boundary	classified_te	4	1	4	2	5
+mq30_unique	near_boundary	unknown_te	10	0	10	1	27
+primary	near_boundary	classified_te	4	1	4	2	6
+primary	near_boundary	unknown_te	11	0	11	1	30
+primary_unique	near_boundary	classified_te	4	1	4	2	5
+primary_unique	near_boundary	unknown_te	10	0	10	1	27

@@ -1,0 +1,27 @@
+analysis: cez047_mix_check (#98; is the CEZ-047 culture mixed with CEZ-061, which would explain the shared V-L.1 deletion in 2 of 6 CEZ-047 ONT reads?)
+issue: pgonzale60/PDE_origin#98
+date: '2026-12-05'
+scripts: scripts/popgen/cez047_mix_check.py (select private SNPs; tally reads), scripts/popgen/cez047_mix_check.lsf.sh, scripts/popgen/vl1_deletion_anchor.py (V-L.1 deletion reads vs the V-L tandem duplication)
+commands:
+  - for I in CEZ-047 CEZ-061; do samtools view $TOL/Oscheius_tipulae/analysis/delfies_ont/bam/$I.ont.sorted.bam V:29000-32000 | python3 vl1_deletion_anchor.py $I; done > vl1_deletion_anchor.tsv   (Farm22 login node, samtools 1.20 container)
+  - bsub -J cez047_tally -q normal -n 1 -M 8000 "bash cez047_mix_check.lsf.sh"   (Farm22, $SCRATCH/Oscheius_tipulae/cez047_mix_check; LSF 928519, Successfully completed; mapping jobs 927986/927990 killed, replaced by the registered alignments)
+inputs:
+  joint_call: /lustre/scratch122/tol/teams/blaxter/users/pg17/analyses/popgen_lineage_pi_dstat/run_20261126T005224Z/call_full/joint.vcf.gz (43 isolates, nxOscTipu1.1; see results/UNFROZEN/popgen/lineage_pi_dstat/MANIFEST.yaml)
+  illumina_bams: same run, bam/<ISO>.bam (minimap2 -ax sr, MAPQ >= 20)
+  ont_bams: $TOL/Oscheius_tipulae/analysis/delfies_ont/bam/<ISO>.ont.sorted.bam (registered full_reads bam; minimap2 2.28 -ax map-ont to nxOscTipu1.1)
+parameters: biallelic SNPs, QUAL >= 30, outside 200 kb of chromosome ends; donor 1/1 with DP >= 5, every other isolate except CEZ-047 0/0 with DP >= 3 (at most 2 missing); CEZ-047 unconstrained. Pileup bcftools 1.20 mpileup -a AD -B -q 20, base quality 20 (Illumina) or 10 (ONT); sites with >= 5 informative reads.
+outputs:
+  sites_CEZ-061.tsv: 1,241 CEZ-061-private SNPs
+  sites_CEZ-274.tsv: 1,968 CEZ-274-private SNPs (control donor)
+  vl1_deletion_anchor.tsv: ONT reads (nxOscTipu1.1) spanning the V-L.1 deletion interval, class, alignment end past the duplication end (V:30,903)
+  tally.tsv: per donor set x isolate x platform, reference and donor-allele reads, pooled and median fractions
+results_summary:
+  positive_controls: donor alleles in the donor's own reads 0.996 (Illumina), 0.958-0.966 (ONT)
+  cez061_alleles_in_cez047: Illumina 0.0010 (28 of 28,972 reads; CEZ-274 background 0.0011); ONT 0.0092 (481 of 52,093)
+  cez274_alleles_in_cez047: Illumina 0.0017; ONT 0.0054 (control: CEZ-047 ONT carries more stray alleles of any donor than CEZ-061 ONT, 0.0028)
+  verdict: no CEZ-061 admixture in the CEZ-047 Illumina prep; at most ~0.4% excess in the ONT prep, against the ~33% that 2 of 6 reads would need. P(>= 2 of 6 reads at 0.01) ~ 0.0015. The V-L.1 deletion reads are not explained by a CEZ-061 mixture.
+  vl1_anchoring: on the CEW1 alignment CEZ-047 has 6 MAPQ-60 reads across the interval, 2 with the 416-bp deletion (V:30,364, as in all 11 CEZ-061 reads) and 4 intact; every read aligns 1.5-15.5 kb past the duplication end into single-copy sequence, so both alleles are at V-L.1, not misplaced V-L.3 reads.
+  two_haplotypes: the deletion reads (CEZ-047 and CEZ-061 alike) align to CEW1 V only from V:29,786; outward they continue in pieces of other ends (supplementary alignments at I:21,421, V:27,204, II:9,004,283, telomere repeat). The intact CEZ-047 reads align from V:28,615-29,074 and continue outward into II:24,203. CEZ-047 therefore carries two V-L arrangements, one shared with CEZ-061.
+notes:
+  - Whether CEZ-047 individuals are heterozygous or the culture holds two lines is not resolved by bulk reads.
+  - Read counts here differ from cbm_isolate_sites (issue353 own-assembly BAMs, 6 CEZ-047 / 11 CEZ-061 reads); the registered CEW1 alignment gives the same 2 deletion / 4 intact split for CEZ-047.

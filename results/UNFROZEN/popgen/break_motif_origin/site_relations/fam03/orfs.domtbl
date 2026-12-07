@@ -1,0 +1,18 @@
+#                                                                            --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name        accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+PHP_C                PF13263.9     56 I-L.3_copy|+3|1298   -             91      0.02   14.7   0.1   1   1   8.1e-05       1.6    8.6   0.1    19    32    70    83    65    85 0.87 PHP-associated
+MARF1_LOTUS          PF19687.2    210 I-L.3_copy|-2|1072   -             91     0.029   14.1   0.0   1   1   1.8e-06     0.034   13.8   0.0    19    71    31    84    28    90 0.88 MARF1 LOTUS domain
+DUF3890              PF13029.9     84 X-L.3_copy|-1|745    -             96      0.18   12.4   0.0   1   1   1.3e-05      0.25   12.0   0.0    40    82     5    45     2    47 0.83 Domain of unknown function (DUF3890)
+MARF1_LOTUS          PF19687.2    210 X-L.3_copy|-2|1072   -             91     0.062   13.0   0.0   1   1   3.8e-06     0.074   12.7   0.0    19    71    31    84    28    90 0.88 MARF1 LOTUS domain
+DUF1373              PF07117.14   212 X-L.3_copy|-2|1415   -             89      0.12   12.0   0.3   1   1   7.6e-06      0.15   11.7   0.3   175   207    47    81    41    86 0.86 Protein of unknown function (DUF1373)
+#
+# Program:         hmmscan
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SCAN
+# Query file:      /lustre/scratch122/tol/teams/blaxter/users/pg17/nf_scratch/Oscheius_tipulae/cbm_site_relations/fam03/orfs.faa
+# Target file:     /lustre/scratch122/tol/teams/blaxter/users/pg17/nf_scratch/Oscheius_tipulae/cbm_site_relations/fam03/pfam/Pfam-A.hmm
+# Option settings: /usr/local/bin/hmmscan --domtblout /lustre/scratch122/tol/teams/blaxter/users/pg17/nf_scratch/Oscheius_tipulae/cbm_site_relations/fam03/orfs.domtbl --noali --domE 1e-3 --cpu 4 /lustre/scratch122/tol/teams/blaxter/users/pg17/nf_scratch/Oscheius_tipulae/cbm_site_relations/fam03/pfam/Pfam-A.hmm /lustre/scratch122/tol/teams/blaxter/users/pg17/nf_scratch/Oscheius_tipulae/cbm_site_relations/fam03/orfs.faa 
+# Current dir:     /nfs/users/nfs_p/pg17
+# Date:            Mon Nov 30 08:54:09 2026
+# [ok]

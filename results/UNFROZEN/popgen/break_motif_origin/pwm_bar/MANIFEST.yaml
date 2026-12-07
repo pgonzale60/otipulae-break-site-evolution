@@ -1,0 +1,69 @@
+analysis: pwm_bar (#98; narrow-target claim at lower bars, descent-corrected and functional-allele PWMs, width and leave-one-family-out tests)
+issue: "pgonzale60/PDE_origin#98"
+date: "2026-12-05"
+branch: feat/issue-98-pwm-bar
+scripts:
+  - {path: scripts/popgen/cbm_min_substitutions.py, role: "min-substitution scan; added CBM_EXTRA_BARS, CBM_LIST_K (default 3, 1 for b2_weighted_w33) and listed_windows.tsv; scan logic unchanged"}
+  - {path: scripts/popgen/cbm_pwm_bar_nearest.py, role: "nearest site/family (Hamming) of listed windows"}
+  - {path: scripts/popgen/cbm_pwm_bar.lsf.sh, role: "Farm22 wrapper: scan + nearest per PWM"}
+  - {path: scripts/popgen/cbm_pwm_refit.py, role: "MEME refits (all12 control, one canonical per 33-mer family, 5 picks); local, meme 5.5.9"}
+  - {path: scripts/popgen/cbm_pwm_bar_models.py, role: "functional alleles, b2/weighted/Henikoff matrices, widths 33/30/30b, LOFO folds; local"}
+  - {path: scripts/popgen/cbm_pwm_bar_lofo.py, role: "LOFO negatives scan"}
+  - {path: scripts/popgen/cbm_pwm_bar_lofo.lsf.sh, role: "Farm22 wrapper for the LOFO scan"}
+  - {path: scripts/popgen/cbm_pwm_bar_ic.py, role: "per-position information content"}
+  - {path: scripts/popgen/cbm_pwm_bar_tables.py, role: "summary tables from runs/"}
+  - {path: scripts/popgen/cbm_lofo_reference.py, role: "LOFO with the published MEME fit (ZOOPS, w 33, genome background) refitted per fold, held-out sites and genome scored in one pass; local, meme 5.5.9, genome copied from Farm22 (sha256 checked)"}
+inputs:
+  genome: {path: "$SCRATCH/Oscheius_tipulae/popgen_6a/ref/nxOscTipu1.2.primary.fa", sha256: 7bbc821bde65e346c533361382d3a2c56b316f23beb7e6a363bf37758c1a2f09}
+  reference_motif: {path: inputs/nxOscTipu1.2.cbm_hit_r25.meme, sha256: 64241287ab720417b0e7654cbb8cb612120b0d4a02b6fc84046fc43d57fb1dee}
+  site_ids: {path: inputs/site_ids.tsv, sha256: ef33168662172284f66f78957fe7405a2e86afff5643c6cc788d5b82c18ac0b5}
+  hit_windows: {path: inputs/hit_windows_1.2.fa, sha256: 3a6a9fc184dc7bb4f59ae3ec4d7ab95783ee6c108e80021af20ae178376ea4bc}
+  background: {path: inputs/genome_bg_m0.txt, sha256: 0121ac0216dc095ec0455350bfb5e451e394f123d32529dc2a48e97e4e14aeaf}
+  families: {path: inputs/families_1p2.tsv, sha256: af84da02f70a42fea8c44e989ba6bd0f5cedef6e29b601d8d34b429defc59d84}
+  variant_table: {path: inputs/variant_table.tsv, sha256: 76e0be7ff24d5b74c8175afbb0d95204b0e774c86e52f938c587bebb7886107c, note: "CEW1 33-mers of the 25 sites, PWM orientation (from cbm_isolate_sites)"}
+  isolate_alleles: {path: inputs/isolate_alleles.tsv, sha256: 19e212d1ad120c020f3f9b597b851c50b8021e3f491825e4687a9fc6dfed1aec}
+  site_isolate_long: {path: inputs/site_isolate_long.tsv, sha256: 2180a138bcbdb89cd62e81dcb91eea2186640099ff0cb416e7bc3cb56a365cc8}
+  somatic_end_calls: {path: inputs/somatic_end_calls.tsv, sha256: 49bf5ee65b6a8ff5039970b38d1a38d632cc752b82f08a38c377d3b54c428ffc, note: "site_usage_matrix/somatic_end"}
+  ivl_allele: {path: inputs/df5110_33mer_allele.tsv, sha256: 8e58098ae4fd9582d5521300a4fb5f2d27c3ced454f9d4ca3a4803fccac71b07}
+  alleles_scored: {path: inputs/alleles.tsv, sha256: 77e8fb654163aa9eefbefad12d3b49c4ecbb16e744d71a8c7b607ca9e83896f7}
+commands:
+  - "python3 scripts/popgen/cbm_pwm_refit.py <OUT>; python3 scripts/popgen/cbm_pwm_bar_models.py <OUT>; python3 scripts/popgen/cbm_pwm_bar_ic.py <OUT>/ic_per_position.tsv NAME=MEME ..."
+  - "Farm22 ($SCRATCH/Oscheius_tipulae/popgen_6a/pwm_bar), per run: bsub -q normal -n 1 -M 3000|8000 ... bash scripts/cbm_pwm_bar.lsf.sh NAME MEME BARS (bars in models/model_bars.tsv; reference_w33 bars 26.79,24.21,21.83)"
+  - "LOFO: bash scripts/cbm_pwm_bar_lofo.lsf.sh {flank,kmer33}_{w33,w30}; python3 scripts/popgen/cbm_pwm_bar_tables.py <OUT>"
+  - "Reference LOFO (local, 2026-12-06): python3 scripts/popgen/cbm_lofo_reference.py <OUT>/inputs nxOscTipu1.2.primary.fa <OUT>/lofo_reference"
+lsf_jobs:
+  rep_I-L.1: 852727
+  rep_I-R.1: 852730
+  rep_III-R.1: 852731
+  rep_V-L.1: 852733
+  rep_V-R.1: 852734
+  orig (first run, bars 26.79 24.21; superseded by reference_w33): 852726
+  b2_weighted_w33: "866880 (CBM_LIST_K=1; first attempt 854551 killed: low bar lists too many windows for the quadratic merge)"
+  b2_weighted_w30: 854553
+  b2_weighted_w30b: 854555
+  b2_kmer33_w33: 854557
+  b2_kmer33_w30: 854560
+  b2_kmer33_w30b: 854562
+  b2_henikoff_w33: 854565
+  b2_henikoff_w30: 854566
+  b2_henikoff_w30b: 854569
+  reference_w33: 854571
+  reference_w30: 854574
+  reference_w30b: 854577
+  onefam_I-L.1_w33: 854579
+  onefam_I-L.1_w30: 854582
+  onefam_I-L.1_w30b: 854583
+  lofo_flank_w33: 854585
+  lofo_flank_w30: 854587
+  lofo_kmer33_w33: 854589
+  lofo_kmer33_w30: 854591
+outputs:
+  REPORT.md: verdict and tables
+  tables/: kmin_by_bar.tsv, k_le1_windows.tsv (with nearest site/family), run_summary.tsv, model_width_summary.tsv
+  runs/<run>/: per-PWM Farm22 outputs (kmin_distribution, thresholds, site_scores, top_scores, extra_sequences, listed_windows[_annot], nearest_loci, single_mutations)
+  b2/: functional_alleles.tsv, excluded_variants.tsv; models/: MEME files per model and width, allele scores, model_bars.tsv
+  lofo/, lofo_results/: fold matrices and scan results; refit/: MEME fits; ic_per_position.tsv
+  lofo_reference/: lofo_reference.tsv (sha256 15547b8f0819c77f26b7318de8cea1b10c72185a827dc137025ab52f35a29086), site_scores.tsv (sha256 933be0540501c4dd27a9c9be60cd7ce4e9c44a5360cf44c2d8fb6d9b3d96d623), fits/<fold>/{train.fa,meme.txt}
+notes:
+  - "Run runs/rep_* and runs/orig use the matrix text from MEME (-text); runs/onefam_I-L.1_* use the same probabilities rewritten."
+  - "runs with CBM_LIST_K=3 list k<=3 windows; b2_weighted_w33 lists k<=1 only (k0/k1/k2 counts come from the full distribution either way)."

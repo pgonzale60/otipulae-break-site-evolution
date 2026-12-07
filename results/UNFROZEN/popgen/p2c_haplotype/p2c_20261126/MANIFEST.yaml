@@ -1,0 +1,60 @@
+run_id: p2c_20261126
+issue: "#325 (part of #98)"
+code:
+  script: scripts/popgen/p2c_haplotype_divergence.py
+  build_script: scripts/popgen/run_p2c_build_reference.sh
+  remap_script: scripts/popgen/run_p2c_haplotype_remap.sh
+  commit: 778b338 (worktree branch feat/issue-325-p2c-haplotype-rerun)
+  farm22_copy: /lustre/scratch122/tol/teams/blaxter/users/pg17/p2c_src/PDE_origin  # git-archive copy, commit 89c49a2, file md5 of p2c_haplotype_divergence.py c9d8234d (identical to 778b338)
+inputs:
+  cew1_primary_fasta: /lustre/scratch122/tol/teams/blaxter/users/pg17/tol_nematodes/Oscheius_tipulae/assembly/curated/nxOscTipu1.1/nxOscTipu1.1.primary.fa.gz
+  carrier_end_contigs: /lustre/scratch122/tol/teams/blaxter/users/pg17/tol_nematodes/Oscheius_tipulae/analysis/popgen_prototype_cbms/run_20261119T195008Z_cohort/per_isolate/<strain>/<strain>.verified_ends.fa
+  carrier_end_contigs_DF5103: /lustre/scratch122/tol/teams/blaxter/users/pg17/tol_nematodes/Oscheius_tipulae/analysis/popgen_prototype_cbms/run_20261125_df_fix/per_isolate/DF5103/DF5103.verified_ends.fa
+  illumina_reads: /lustre/scratch122/tol/teams/blaxter/users/pg17/tol_nematodes/Oscheius_tipulae/genomic_data/<strain>/illumina/<ACC>_{1,2}.fastq.gz
+  strains_tsv: results/UNFROZEN/popgen/p2c_haplotype/strains.tsv  # 42 unique isolates; DF5062 duplicate SRR21641108 dropped
+  loci_spec: results/UNFROZEN/popgen/p2c_haplotype/loci_spec.tsv
+  motif_pwm: configs/motifs/nxOscTipu1.1.sfe_foci_r50.meme
+  group_mapping: results/UNFROZEN/popgen/p2c_haplotype/p2c_20261126/group_mapping.tsv  # copy of origin/dev results/UNFROZEN/popgen/break_motif_origin/derived_healed_carriers/group_mapping.tsv, md5 8f4cad879d1f597356a611cd355f5947
+  reference_build_provenance: /lustre/scratch122/tol/teams/blaxter/users/pg17/tol_nematodes/Oscheius_tipulae/analysis/popgen_p2c_haplotype/p2c_20261126/reference/build.provenance.tsv
+parameters:
+  mapper: minimap2 2.28 -ax sr --MD
+  mapq_min: 20
+  base_quality_min: 20
+  excluded_flags: "0x904 (unmapped, secondary, supplementary)"
+  genotype_tool: samtools mpileup -B -q 20 -Q 20 -f reference -l regions.bed  # bcftools image corrupt, not used
+  min_depth: 5
+  callable_depth: "5 <= depth <= 3 x median depth (positive depths, per isolate)"
+  hom_alt_fraction: 0.8   # alt base count >= 0.8 x depth and alt != ref
+  indel_mask_bp: 5        # +/-5 bp around any indel-bearing pileup position masked
+  window_bp: 5000
+  callable_min_bp: 1000   # divergence NA below this
+  cew1_window_limit_bp: 120000
+  carrier_contig_window_limit: full length
+  motif_window_bp: 300    # PWM +/- flank for break-site locus search
+  divergence_definition: homozygous-ALT SNVs / callable bp per window (x100 = divergence_pct)
+  motif_integrity: spanning = read fully covers motif interval; exact = no mismatch/indel in interval; variant = at least one
+lsf_jobs:
+  reference_build: 249426            # DONE; adds .fai (earlier build 227415 superseded)
+  remap_genotype_array: 249443[1-42] # all 42 sidecars written; logs have no errors
+  aggregate: run on Farm22 interactively (python3, group_mapping passed as --groups)
+  superseded: 227415, 228844[1-42], 242251, 242974, 227637 (mismatch-based divergence; outputs in per_isolate_v1_mismatch)
+outputs:
+  divergence: p2c_divergence_per_isolate_window.tsv   # 10,500 rows; md5 f2bb9122783b192f7a0a57a9f48dc9f5
+  motif_integrity: p2c_motif_integrity_per_isolate.tsv  # 420 rows
+  motif_loci: p2c_motif_loci.tsv
+results_summary:
+  - CEW1 self, I 25001-30000 (divergence_pct): 0.0000 (homalt_snv 0 / callable_bp 4915)
+  - DF5110, I 25001-30000: 2.4914 (58 / 2328)
+  - JU177, I 25001-30000: 1.0167 (14 / 1377)
+  - JU1005, I 25001-30000: 0.0000 (0 / 2779)
+  - JU136, I 25001-30000: 0.0000 (0 / 4398)
+  - DF5103__I-L 1-5000 (callable_bp >= 1000 only): DF5110 0.0000 (0 / 1828); DF5103 0.0000 (0 / 1888); BC4783 0.0000 (0 / 1462)
+  - Motif spanning / exact / variant, 42 isolates each: CEW1_I-L 70/26/44 (21 isolates spanning); CEW1_III-L 125/111/14 (27); CEW1_V-L 13/0/13 (8); CEZ-047_I-L 47/0/47 (2); CEZ-061_V-L 28/10/18 (13); CEZ-107_III-L 572/476/96 (38); CEZ-107_V-L 258/114/144 (27); DF5103_I-L 0/0/0 (0); CEZ-083_V-L 0; CEZ-144_V-L 0
+caveats:
+  - Divergence is homozygous-ALT only; the earlier mismatch-based numbers (CEW1 0.46%, DF5110 3.89%) counted heterozygous and error sites and are superseded.
+  - Tracker expectation (I-L NML flank 0.07-0.08%) not reproduced; no value at 0.07-0.08% in I 25001-30000 [INFERENCE: method difference].
+  - DF5103_I-L spanning zero for every isolate, including DF5103. Cause: DF5103 motif sequence also occurs on CEZ-047__I-L; reads at the motif are MAPQ 0-21 on DF5103__I-L and MAPQ 60 on CEZ-047__I-L (bg_473, two-contig test). [INFERENCE: identical sequence in both contigs.]
+  - CEZ-144_V-L and CEZ-107_III-L share a 73 bp block (~49977-50050) identical in both source assemblies, containing the 33-mer at 49987 (score 37.35). Origin not determined.
+  - Callable bp is reported for every value; NA where callable < 1000.
+  - DF5062 duplicate SRR21641108 dropped; SRR24686397 kept.
+  - Farm22 $WF clone has drift from another user; code run from the git-archive copy above.

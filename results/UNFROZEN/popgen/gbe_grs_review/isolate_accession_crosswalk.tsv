@@ -1,0 +1,45 @@
+isolate	assembly_accession_analysed	illumina_runs	ont_runs	use
+CEW1	GCA_013425905.1	SRR21641100	SRR12179520	break calls and population analysis
+DF5123	GCA_037178795.1	SRR24686392	SRR24686416	assembly accession corrected by read-to-assembly pairing
+CEZ-166	GCA_037178975.1	SRR24686402	SRR24686425	break calls and population analysis
+CEZ-107	GCA_037179095.1	SRR24686408	SRR24686390	break calls and population analysis
+CEZ-047	GCA_037179185.1	SRR24686412	SRR24686426	break calls and population analysis
+DF5110	GCA_037178805.1	SRR24686395	SRR24686418	assembly accession corrected by read-to-assembly pairing
+CEZ-253	GCA_037178945.1	SRR24686400	SRR24686423	break calls and population analysis
+CEZ-224	GCA_037178965.1	SRR24686401	SRR24686424	break calls and population analysis
+CEZ-156	GCA_037178995.1	SRR24686403	SRR24686386	break calls and population analysis
+CEZ-119	GCA_037179075.1	SRR24686407	SRR24686389	break calls and population analysis
+CEZ-077	GCA_037179085.1	SRR24686410	SRR24686404	break calls and population analysis
+DF5111	GCA_037178765.1	SRR24686394	SRR24686417	assembly accession corrected by read-to-assembly pairing
+DF5103	GCA_037178875.1	SRR24686396	SRR24686419	assembly accession corrected by read-to-assembly pairing
+CEZ-274	GCA_037178915.1	SRR24686398	SRR24686421	break calls and population analysis
+CEZ-144	GCA_037178985.1	SRR24686405	SRR24686387	break calls and population analysis
+CEZ-083	GCA_037179065.1	SRR24686409	SRR24686393	break calls and population analysis
+CEZ-061	GCA_037179145.1	SRR24686411	SRR24686415	break calls and population analysis
+CEZ-010	GCA_037179165.1	SRR24686413	SRR24686427	break calls and population analysis
+CEZ-263	GCA_037178905.1	SRR24686399	SRR24686422	break calls and population analysis
+DF5062	GCA_037178855.1	SRR24686397;SRR21641108	SRR24686420	assembly accession corrected by read-to-assembly pairing
+JU178	NA	SRR21641103	NA	break calls and population analysis
+JU177	NA	SRR21641105	NA	break calls and population analysis
+JU737	NA	SRR21641111	NA	break calls and population analysis
+JU1916	NA	SRR21641115	NA	break calls and population analysis
+JU170	NA	SRR21641127	NA	break calls and population analysis
+JU1881	NA	SRR21641116	NA	break calls and population analysis
+JU495	NA	SRR21641118	NA	break calls and population analysis
+JU1768	NA	SRR21641126	NA	break calls and population analysis
+JU1425	NA	SRR21641104	NA	break calls and population analysis
+JU1005	NA	SRR21641107	NA	break calls and population analysis
+JU1355	NA	SRR21641109	NA	break calls and population analysis
+JU2551	NA	SRR21641110	NA	break calls and population analysis
+JU136	NA	SRR21641120	NA	break calls and population analysis
+JU1094	NA	SRR21641125	NA	break calls and population analysis
+JU993	NA	SRR21641113	NA	break calls only; excluded from population statistics for contamination
+JU149	NA	SRR21641124	NA	break calls and population analysis
+BC4783	NA	SRR21641112	NA	break calls and population analysis
+JU730	NA	SRR21641114	NA	break calls and population analysis
+PS320	NA	SRR21641119	NA	break calls and population analysis
+JU1642	NA	SRR21641121	NA	break calls and population analysis
+JU1796	NA	SRR21641122	NA	break calls and population analysis
+JU1431	NA	SRR21641123	NA	break calls and population analysis
+CEZ-138	GCA_037179045.1	NA	SRR24686388	ONT only
+JU75 (outgroup)	NA	SRR24686391	NA	GCA_037178755.1 is deposited as DF5123 and is excluded from the O. tipulae assemblies

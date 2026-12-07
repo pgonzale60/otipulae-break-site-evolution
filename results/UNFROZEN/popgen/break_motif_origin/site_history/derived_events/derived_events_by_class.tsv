@@ -1,0 +1,5 @@
+class	min_origins	n_isolate_ends	by_state
+site loss	2	2	IV-L IV-L.1 deletion (DF5123)=1; V-L CEZ-061 V-L.1 deletion=1
+rearranged-unmoved	1	5	IV-L IV-L.1 rearranged allele=1
+copy/relocation	13	19	I-L FAM10 arr.1 (I:32,199)=3; I-L FAM10 arr.2 (I:31,293)=2; I-L FAM10 arr.3 (I:28,205)=1; III-L type A (FAM10 copy)=2; III-L type B (FAM03 X-L)=1; III-L type C (X-L block)=1; V-L shared CEZ arrangement=2; V-L DF5110 I-L segment=1
+unresolved	8	8	I-L other-unplaced=3; III-L no-site telomere (JU1094)=1; III-L unresolved=4

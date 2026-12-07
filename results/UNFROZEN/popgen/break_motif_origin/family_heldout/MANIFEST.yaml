@@ -1,0 +1,28 @@
+analysis: family_heldout (#98 analysis 7; held-out specificity of the 1.2 CBM PWM by sequence family, and the Srinivasan 2026 models side by side)
+issue: "pgonzale60/PDE_origin#98"
+date: "2026-12-01"
+script: scripts/popgen/cbm_family_heldout.py
+command: "python3 scripts/popgen/cbm_family_heldout.py <nxOscTipu1.2.primary.fa>  (local, ~2 min; meme 5.5.9, blastn 2.17.0+)"
+inputs:
+  genome_1p2: {path: "$SCRATCH/Oscheius_tipulae/popgen_6a/ref/nxOscTipu1.2.primary.fa (local copy)", sha256: 7bbc821bde65e346c533361382d3a2c56b316f23beb7e6a363bf37758c1a2f09}
+  hit_windows: {path: inputs/hit_windows_1.2.fa, sha256: 3a6a9fc184dc7bb4f59ae3ec4d7ab95783ee6c108e80021af20ae178376ea4bc, note: "copy of $SCRATCH/Oscheius_tipulae/popgen_6a/motif/hit_meme_1.2/work/R25_oriented.pass1/train.fa: the 12 canonical training windows of the 1.2 PWM (F01-F12 = canonical sites in contig, position order; checked against the site 33-mers)"}
+  background: {path: inputs/genome_bg_m0.txt, sha256: 0121ac0216dc095ec0455350bfb5e451e394f123d32529dc2a48e97e4e14aeaf, note: "copy of hit_meme_1.2/work/genome_bg_m0.txt"}
+  motif_1p2: {path: configs/motifs/nxOscTipu1.2.cbm_hit_r25.meme, sha256: 64241287ab720417b0e7654cbb8cb612120b0d4a02b6fc84046fc43d57fb1dee}
+  motif_pal12: {path: configs/motifs/nxOscTipu1.1.sfe_pal12.meme, sha256: 337dfe55f9c5853b96634e74bd46102d31ba0ffd4565f36860cd146d07d0ba1d, note: "29-bp palindromic PWM, MEME -mod oops -pal on the 12 canonical sites of nxOscTipu1.1"}
+  sites: {path: site_ids/site_ids.tsv, sha256: ef33168662172284f66f78957fe7405a2e86afff5643c6cc788d5b82c18ac0b5}
+  srinivasan_consensus: "TTTAGGTTTGGGCTTAGCCAAAGCCCAAA (Srinivasan et al. 2026 bioRxiv 10.64898/2026.03.06.709695, Fig. 1B/E; docs/literature/nihpp-2026.03.06.709695v1.pdf)"
+parameters: {meme: "-dna -nmotifs 1 -mod zoops -minw 8 -maxw 40 -bfile genome_bg_m0.txt (foci_motif.py R25_oriented)", site_pad_bp: 50, merge_bp: 50, family_flank: "33-mer +-50 bp, blastn -task blastn -dust no, >= 85% over >= 60 bp spanning the core within 4 bp", family_kmer33: "<= 5 mismatches", srinivasan_gap: "30-mers with spacer base 17 removed, as their Fig. 1A gap"}
+outputs:
+  families_1p2.tsv: "flank and 33-mer families of the 25 sites on 1.2 against the 1.1 families"
+  folds.tsv: "one row per fold: held-out sites, MEME width/consensus/E-value, best non-site window, worst held-out score and margin"
+  heldout_scores.tsv: "each held-out site: score, best non-site of its fold, margin, non-site loci scoring at or above it (merged within 50 bp)"
+  model_comparison.tsv: "1.2 PWM, sfe_pal12 PWM and Srinivasan consensus on the same genome and site set: worst site, best non-site, margin, non-site loci at or beyond the worst site"
+  srinivasan_consensus_sites.tsv: "fewest mismatches to the Srinivasan consensus per site (+-50 bp, both strands) and their Fig. 1A DI value"
+  srinivasan_consensus_genome.tsv: "sites and non-site loci within k mismatches of the consensus"
+  pal12_sites.tsv: "sfe_pal12 score of each site"
+notes:
+  - "Fold `none` reproduces the 1.2 PWM (consensus TTWTTTKAGGYTTGGGCYVRGCCRAAGCCMAAA, E = 4.9e-72, best non-site 12.98 at I:8,315,236, weakest site 28.06)."
+  - "Flank families on 1.2 equal the 1.1 families. 33-mer families are coarser: I-L.1, I-R.1, II-R.2, III-R.1, IV-L.2, V-L.1, V-L.3, V-R.1 link at <= 5 mismatches (single linkage), so that group is also held out as one fold (5 canonical sites; trained on 7). The `kmer33:FAM06+1` fold (II-R.1 alone) has the same training set as `flank:FAM06`."
+  - "Srinivasan DI values are on 1.1 and for their junction-aligned window; ours take the best window within +-50 bp on 1.2, so they are <= DI except at III-R, V-L and V-R, where 1.2 corrects the motif. Exact agreement at I-L, I-R, III-L, IV-R and X-R checks the transcription of the consensus."
+  - "sfe_pal12 was trained on 1.1 and scored on 1.2: its canonical sites are in-sample, so its margin is an upper bound for that model."
+  - "MEME work directories (work/) are not kept; reruns are deterministic."

@@ -1,0 +1,28 @@
+analysis: cbmdiscovery_offsite_triage (CEW1 cbmdiscovery calls not assigned to one of the 25 break sites)
+issue: "pgonzale60/PDE_origin#98 (tracker item: analysis 1b)"
+date: "2026-12-01"
+script: {path: scripts/popgen/cbm_panel_offsite_triage.py, commit: 6de135d, host: "Farm22 login node (deployed $WF/PDE_origin)"}
+command: >
+  cbm_panel_offsite_triage.py results/UNFROZEN/popgen/break_motif_origin/cbmdiscovery_panel
+  results/UNFROZEN/popgen/break_motif_origin/site_ids/site_ids.tsv configs/motifs/nxOscTipu1.2.cbm_hit_r25.meme
+  $SCRATCH/Oscheius_tipulae/popgen_6a/ref/nxOscTipu1.2.primary.fa
+  $SCRATCH/Oscheius_tipulae/popgen_6a/endseq/peaks/endseq_nxOscTipu1.2.
+  $SCRATCH/Oscheius_tipulae/cbmdiscovery_stage1/offsite_triage/offsite_triage.tsv
+inputs:
+  panel: {path: "../ (queries.tsv, inputs/query_vs_1.2.relaxed.paf)"}
+  site_ids: {path: ../../site_ids/site_ids.tsv}
+  motif: {path: configs/motifs/nxOscTipu1.2.cbm_hit_r25.meme, sha256: 64241287ab720417b0e7654cbb8cb612120b0d4a02b6fc84046fc43d57fb1dee}
+  genome: {path: "$SCRATCH/Oscheius_tipulae/popgen_6a/ref/nxOscTipu1.2.primary.fa", sha256: 7bbc821bde65e346c533361382d3a2c56b316f23beb7e6a363bf37758c1a2f09}
+  endseq_peaks: {path: "$SCRATCH/Oscheius_tipulae/popgen_6a/endseq/peaks/endseq_nxOscTipu1.2.peaks.tsv", sha256: 41b3f3f68ce87d83d26b0501c7939716cce05da3d61a822e91642861ae367bbc}
+  endseq_candidates: {path: "$SCRATCH/Oscheius_tipulae/popgen_6a/endseq/peaks/endseq_nxOscTipu1.2.candidates.tsv", sha256: 616c264808be9c1becc0987b49edca4c1fecee12634e498ede283fa0292ec398}
+outputs:
+  offsite_triage.tsv: {sha256: cbc870ab09d05daad4981790b6ba12c69db900a318568e4097aff836d8beb8dc, rows: "one per top-set placement of each call; call_class is the best class over the call's placements"}
+results:
+  calls: 14 (13 PDE_BREAK_SITE windows, 1 LOW_COHERENCE_JUNCTION anchor; CEW1, 245x)
+  known_site: "2 multi-copy windows on known sites, END-seq summit within 15 bp of the window midpoint: anchor_59 (V-L.1/V-L.3, FAM12), anchor_177 (the six FAM03 sites). The panel scoring leaves multi-copy windows unassigned, so its CEW1 count (13/25) is a lower bound; with family-level credit 21/25 (missing IV-L.2 and the FAM10 sites IV-L.3, V-L.2, V-L.4)."
+  weak_endseq: "1: anchor_151, 180-280 bp from the FAM03 motif in each copy; no called summit; candidate weight 317 at X:11,282,374 (sites carry 1,450-8,200)."
+  no_endseq: "11: no called END-seq summit within 50 bp, candidate weight <= 99, 1.2 PWM score <= -12 within +-100 bp. 10 are in eliminated sequence 0.9-9.6 kb distal of the nearest site (nearest placement), 7 of them multi-copy windows in repeats shared between ends or in the X-L ~829 bp tandem array; 1 is in the retained core (anchor_157, V:7,262,078)."
+notes:
+  - "c_telo does not separate the classes: the no_endseq calls have 15-56 telomeric reads, but the FAM03 known-site window has 21 and II-R.2 31. c_telo/c_germ and coherence overlap as well, so no single cbmdiscovery filter removes the no_endseq calls without losing true sites."
+  - "END-seq measures cuts in embryos; a WGS junction without END-seq support can be a library chimera with telomeric repeat, a rare healing event below the END-seq caller, or a misplaced read. This analysis does not distinguish them."
+  - "Window midpoint as break position: validated on the known-site windows only."

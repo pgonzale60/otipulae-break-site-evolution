@@ -1,0 +1,26 @@
+site_id	canonical	mismatches_1p2	srinivasan_DI_1p1
+I-L.1	True	5	5
+I-L.2	False	8	
+I-L.3	False	6	
+I-R.1	True	5	5
+II-L.1	True	4	6
+II-R.1	True	9	11
+II-R.2	False	8	
+III-L.1	True	9	9
+III-R.1	True	4	3
+III-R.2	False	7	
+IV-L.1	True	7	8
+IV-L.2	False	7	
+IV-L.3	False	6	
+IV-R.1	True	5	5
+V-L.1	True	5	4
+V-L.2	False	6	
+V-L.3	False	5	
+V-L.4	False	6	
+V-R.1	True	5	4
+V-R.2	False	7	
+X-L.1	True	8	12
+X-L.2	False	7	
+X-L.3	False	7	
+X-R.1	True	8	8
+X-R.2	False	7	

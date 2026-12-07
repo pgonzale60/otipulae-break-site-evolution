@@ -1,0 +1,28 @@
+compartment	feature_class	n_blocks	blocks_with_class	block_bp	block_frac	rest_of_compartment_bp	rest_frac	fold
+GRS	Helitron	91	29	210200	0.1269	1131637	0.2886	0.44
+GRS	PIF1_helicase	91	2	210200	0.0208	1131637	0.0525	0.4
+GRS	Helitron_Rep	91	5	210200	0.0246	1131637	0.0474	0.52
+GRS	Helitron_protein_other	91	16	210200	0.0892	1131637	0.2032	0.44
+GRS	Tandem	91	25	210200	0.0425	1131637	0.1256	0.34
+GRS	Telomeric	91	10	210200	0.0008	1131637	0.1439	0.01
+GRS	DNA	91	5	210200	0.0099	1131637	0.018	0.55
+GRS	LINE	91	5	210200	0.0188	1131637	0.0057	3.29
+GRS	any_TE	91	41	210200	0.1822	1131637	0.3434	0.53
+retained	Helitron	23	5	39842	0.4751	291700	0.0815	5.83
+retained	PIF1_helicase	23	4	39842	0.1409	291700	0.0243	5.79
+retained	Helitron_Rep	23	6	39842	0.1876	291700	0.0163	11.5
+retained	Helitron_protein_other	23	8	39842	0.4248	291700	0.0616	6.89
+retained	Tandem	23	4	39842	0.0372	291700	0.0103	3.63
+retained	Telomeric	23	2	39842	0.0006	291700	0.0163	0.03
+retained	DNA	23	12	39842	0.1898	291700	0.0444	4.28
+retained	LINE	23	0	39842	0.0	291700	0.0199	0.0
+retained	any_TE	23	15	39842	0.7634	291700	0.1562	4.89
+unverified	Helitron	3	0	8157	0.0	39087	0.0139	0.0
+unverified	PIF1_helicase	3	0	8157	0.0	39087	0.0239	0.0
+unverified	Helitron_Rep	3	0	8157	0.0	39087	0.0167	0.0
+unverified	Helitron_protein_other	3	0	8157	0.0	39087	0.1443	0.0
+unverified	Tandem	3	0	8157	0.0	39087	0.0709	0.0
+unverified	Telomeric	3	0	8157	0.0	39087	0.0	
+unverified	DNA	3	1	8157	0.0166	39087	0.1064	0.16
+unverified	LINE	3	1	8157	0.0147	39087	0.0	
+unverified	any_TE	3	2	8157	0.0313	39087	0.2238	0.14

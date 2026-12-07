@@ -1,0 +1,40 @@
+analysis: part_b_df_fix_rebuild
+issue: 98
+date: "2026-11-25"
+panel: 21 O. tipulae isolates (CEW1 + 15 CEZ-* from run_20261119T195008Z_cohort + 5 re-paired/re-patched DF5062-DF5123 from run_20261125_df_fix; PR #295 merged)
+farm22_root: /lustre/scratch122/tol/teams/blaxter/users/pg17/nf_scratch/Oscheius_tipulae/part_b_rebuild/out
+summary:
+  audit252_full_cew1_masked:
+    rule: "full CEW1 mapping, MAPQ >= 20, N_MIN = 5, ±100 bp canonical window, >150 bp separation, R1 ±200 bp BED mask, distal-side strand-correct telomere repeat run (after Illumina adapter trimming) starting <=3 bp from junction at <=1 edit per 3 units covering >=90% of trimmed clip (min 12 bp) OR >=24 bp (4 units)"
+    canonical: 175
+    canonical_plus_alt: 6 (CEW1 I-L 20,950 [chrI-L-a1, 7], CEW1 II-R 9,006,150 [chrII-R-a1, 5], CEW1 IV-L 33,000 [chrIV-L-a1, 5], CEZ-107 IV-L 26,250 [chrIV-L-a2, 7], CEZ-156 IV-R 11,181,450 [6 reads, pure (TTAGGC)n], DF5110 I-L 20,950 [chrI-L-a1, 13])
+    canonical_low_mapq: 39 (>=5 canonical telomere-healed reads present at MAPQ < 20, <5 at MAPQ >= 20)
+    non_canonical: 2 (DF5123 IV-L at exact IV:33,039 [38 reads; Table S6 common_22 = chrIV-L-a1]; CEZ-138 ONT-only V-L at V:26,100 [chrV-L-a1, 12 reads])
+    unresolved: 30 (18 with 0 canonical reads; 12 with 1-4 canonical reads)
+    masked_hits_mq20: 26
+    wrong_side_mq20_excluded: 64
+    somatic_grs_retention: "0/252 (depth-based, independent of break-site calls)"
+    df5062_external_control:
+      verdict: "canonical/non-canonical state concordant at 12/12 ends; alternative sites in duplicated families undetectable at MAPQ >= 20 (reads present at MAPQ < 20)"
+      duplicated_alt_mappability: "X-L-a1/a2 (0/19, 0/21 at MQ>=20), V-L-a1/a2 (0/12, 0/15; common_24 V:21,239 and common_29 V:26,130 share identical Table S6 51-mers so reads cannot be placed uniquely), I-L-a1 (1/35)"
+      vl_status: "consistent, low mappability (canonical_low_mapq: 2 MQ>=20 / 60 all; top_nc_cnt = 0 under adapter-trimmed telomere-run rule)"
+  site_groups_diff:
+    pre_fix: 34
+    post_fix: 32
+    changed_ends: "I-L (6->4: DF5062/DF5103/DF5123 grouped together, shifted singletons gone), IV-L (4->5: DF5123 takes own_d=6,494 bp group previously assigned to DF5111; placed_d=33,039 on CEW1, 6,743 bp outward from canonical 39,782), IV-R (1->2: DF5062 singleton), X-L (4->3), X-R (5->4)"
+  cassette_a_diff:
+    total_hits: "58 -> 58"
+    placed_outward: "53/53 -> 53/53 (exact one-sided binomial p = 2^-53 = 1.11e-16; remaining 5/58 are on UNPLACED_CONTIG so tip orientation is NA)"
+    compartments: "IN_GRS 39->37, AT_VERIFIED_BREAK 7->9 (+2: DF5062 I-L [42,260-42,551, 6 bp from ver_brk_d=42,411] and DF5123 I-L [13,107-13,409, 3 bp from ver_brk_d=13,261]), UNPLACED_CONTIG 5->5, END_NO_VER_BREAK 6->6, RETAINED_SUBTELO 1->1"
+    weak_motif_ont_span_eq0: "65/79 (82.3%) -> 31/39 (79.5%)"
+  blocks_te_summary_diff:
+    note: "Total non-short blocks (excluding spans_break) rose 98 -> 117 (+19: +14 DF, +5 non-DF; 239.0 -> 258.2 kb, +19.2 kb) because re-pairing/re-patching the 5 DF assemblies restored verified DF GRS and subtelomeric sequence into the all-vs-all BLAST. Retained-block TE enrichment is expected by definition for shared inter-end blocks and is not a headline finding; GRS TE depletion (any_TE 0.53x, Helitron 0.44x) is the informative result."
+    unverified_blocks: "17 (27.4 kb) -> 3 (8.2 kb) [-14 blocks, -19.3 kb]"
+    grs_blocks: "70 (194.0 kb, any_TE fold 0.56, Helitron fold 0.58) -> 91 (210.2 kb, any_TE fold 0.53, Helitron fold 0.44) [+21 blocks, +16.3 kb]"
+    retained_blocks: "11 (17.6 kb) -> 23 (39.8 kb) [+12 blocks, +22.2 kb]"
+outputs:
+  - audit252_full_cew1_masked.tsv
+  - issue305_rejected_clips.tsv
+  - site_groups.tsv
+  - blocks_te_summary.tsv
+  - cassettes_summary.tsv

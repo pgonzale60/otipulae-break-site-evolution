@@ -1,0 +1,3 @@
+copy	start_side	seq	end_side	seq
+I-L.3_copy	upstream_of_start	GTAATGGCCTAAGCCTAAGC	downstream_of_end	CAGTGAGGAGGTGTTAATTA
+X-L.3_copy	upstream_of_start	ATCATCCAGGGTGGTAAGAG	downstream_of_end	GACTAACCTTAAGTCCTTCT

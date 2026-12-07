@@ -1,0 +1,4 @@
+window	junction_idx	pos0	side	n_reads
+WIN_DF5062_q48771_pm400	400	-	N_all_across_healed	730,0,91
+WIN_DF5062_q48771_pm400	400	400	distal_clip	89
+WIN_DF5062_q48771_pm400	400	401	distal_clip	2

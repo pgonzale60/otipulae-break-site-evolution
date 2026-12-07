@@ -1,0 +1,3 @@
+isolate	read	class	read_pos	kmer	mm	chrom	ref_pos	mapq	aln_gap	locus	anchor	anchor_ends
+CEZ-224	SRR24686424.48555	rev_healed	3713	TAAGCCGAAACCCAAT	1	V	26172	8	68	V-L.2	.	none
+CEZ-224	SRR24686424.206498	rev_healed	631	TAAGCCGAAACCCAAT	1	V	26135	3	0	V-L.2	V:2541465-2541699+ mapq60	interior

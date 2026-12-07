@@ -1,0 +1,10 @@
+isolate	mate_class	n_mates
+JU1094	IV:26-28.5 kb (IV-L.3 locus), MAPQ>=20	6
+JU1094	IV:26-28.5 kb (IV-L.3 locus), MAPQ<20	4
+JU1094	V-L.4 / V-L.2 FAM10 block copy (MAPQ<20)	2
+JU1094	mate unmapped (telomere/low complexity or absent)	1
+JU1094	elsewhere (V:1 kb, MAPQ <20)	1
+JU1916	IV:26-28.5 kb (IV-L.3 locus), MAPQ>=20	6
+JU1916	V-L.4 / V-L.2 FAM10 block copy (MAPQ<20)	4
+JU1916	V-L.4 / V-L.2 FAM10 block copy (MAPQ>=20)	1
+JU1916	mate unmapped (telomere/low complexity or absent)	1

@@ -1,0 +1,29 @@
+analysis: ivl_te_nest (#98; is the Helitron/RTE nest that CEW1 carries 0.3 kb inward of IV-L.1 present at the IV-L end of the 20 assembled isolates?)
+issue: pgonzale60/PDE_origin#98
+date: '2026-12-05'
+scripts:
+  farm22: scripts/popgen/ivl_te_nest.lsf.sh (1-kb tiles of CEW1 IV:36,001-62,000 plus the retained flank IV:39,810-40,100, nxOscTipu1.2, aligned with minimap2 2.28 -cx asm10 -N 10 -p 0.5 to every genome in genomes21.tsv; telomere hexamers at contig ends)
+  local: scripts/popgen/ivl_te_nest.py (classification; Earl Grey rows of the nest)
+commands:
+  - bsub < ivl_te_nest.lsf.sh   (Farm22, from $SCRATCH/Oscheius_tipulae/clade_ivl_check; LSF 903767, Successfully completed)
+  - python3 scripts/popgen/ivl_te_nest.py results/UNFROZEN/popgen/break_motif_origin/ivl_te_nest/inputs/paf data/freeze/W2/earlgrey/nxOscTipu1.1/nxOscTipu1.1.primary.filteredRepeats.gff3.gz results/UNFROZEN/popgen/break_motif_origin/ivl_te_nest
+inputs:
+  genomes: $SCRATCH/Oscheius_tipulae/issue353_cbm_hunt/genomes21.tsv (germline verified_genome.fa per isolate; DF isolates from run_20261125_df_fix, the corrected labels of #294; CEW1 row = nxOscTipu1.1). INSDC deposits are not used (DF label rotation).
+  reference: $SCRATCH/Oscheius_tipulae/popgen_6a/ref/nxOscTipu1.2.primary.fa
+  repeats: data/freeze/W2/earlgrey/nxOscTipu1.1/nxOscTipu1.1.primary.filteredRepeats.gff3.gz (O. tipulae annotation only)
+  paf: inputs/paf/<ISO>.tiles.paf, inputs/paf/<ISO>.contig_ends.tsv (contig, length, telomere hexamers in first and last 1 kb)
+outputs:
+  nest_annotation.tsv: Earl Grey rows IV:39,500-57,500 (nxOscTipu1.1)
+  nest_presence.tsv: per genome, IV-L anchor contig, nest tiles on it, the marker used and its distance, status
+parameters: see the docstring of ivl_te_nest.py (anchor tiles 57,001-61,001 at MAPQ >= 20; 15 nest tiles 41,001-55,001, primary hits within 25 kb telomere-ward; present >= 12, partial 2-11, absent <= 1 with a marker < 16 kb telomere-ward; marker = retained flank, else the IV:39,001-40,000 tile, else a telomeric contig end with >= 50 hexamers in its terminal 1 kb)
+results_summary:
+  nest_cew1: IV:40,109-56,866 (16.8 kb); Unknown RND-1_FAMILY-80 (Kimura 0.004), RC/Helitron RND-1_FAMILY-138 full length (consensus 1-7,407, three pieces, Kimura 0.02-0.04) with a full-length LINE/RTE-RTE RND-1_FAMILY-82 inserted in it (IV:41,458-44,531, consensus 1-3,081, Kimura 0.012)
+  cew1_control: present (15/15 tiles)
+  absent: 8 (CEZ-047, CEZ-061, CEZ-077, CEZ-119, CEZ-166, CEZ-274, DF5103, DF5110); 1.7-5.5 kb between IV:57 kb and the marker
+  partial: 1 (DF5111; 7/15 tiles, IV:40-42 kb and 44-50 kb; no RTE)
+  unresolved: 11 (contig stops before any marker, or no IV-L anchor; includes DF5123, whose IV-L.1 deletion ends inside the RTE at IV:42,658 per cbm_isolate_sites/REPORT.md)
+  retention_boundary: IV-L.1 in CEW1 and in all nine resolved isolates (site_usage_matrix/somatic_end/somatic_end_calls.tsv, branch feat/issue-98-site-usage-matrix; DF5110 on its rearranged allele)
+notes:
+  - Polarity (insertion in the CEW1 lineage vs loss elsewhere) is not tested; no outgroup assembly.
+  - A first pass on the INSDC DF5110 deposit (GCA_037178805.1) was discarded: the deposits carry the DF label rotation (#294).
+  - In the absent isolates the 290-bp retained flank does not align; the IV:39,001-40,000 tile does, 1.7-3.5 kb from IV:57 kb.

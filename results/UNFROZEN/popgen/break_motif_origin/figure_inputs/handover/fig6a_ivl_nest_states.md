@@ -1,0 +1,13 @@
+# fig6a_ivl_nest_states.tsv (Fig 6A ii)
+One row per genome in `ivl_te_nest/nest_presence.tsv` (CEW1 + 20 assemblies = 21 rows; the 11 whose IV-L end cannot be read have nest_state NA). Plot the 10 non-NA rows (CEW1 + 9).
+- nest_state: `status` of nest_presence.tsv (present / absent / partial; `unresolved` -> NA).
+- nest_interval_in_isolate: CEW1 = IV:40,115-56,882 in nxOscTipu1.2 (Earl Grey rows IV:40,109-56,866 are nxOscTipu1.1; shift +6/+16 by edits_nxOscTipu1.1_to_1.2). DF5111 = IV:40,115-48,978 (1.2), read from the 1-kb tile PAF (contig ENA|JASJYZ010000004.1 ~2,311-11,030, contiguous, then 751 bp to the IV:57 kb anchor at 11,781). Absent / unresolved = NA.
+- somatic_end_site / somatic_end_evidence: `site_usage_matrix/somatic_end/somatic_end_calls.tsv` (end == IV-L; somatic_end, somatic_count, somatic_p_lower, somatic_end_class), plus the IV-L.1 allele code in `cbm_isolate_sites/site_x_isolate.tsv`. Only these tables were used; no recomputation.
+- nest_evidence (extra column): tiles of 15 hit, marker and gap from nest_presence.tsv.
+Reconciliation
+- Readable set = exactly 10 (CEW1 + 9): matches the draft. Eight absent: CEZ-047, CEZ-061, CEZ-077, CEZ-119, CEZ-166, CEZ-274, DF5103, DF5110. Partial: DF5111. Matches draft.
+- All 10 have somatic_end = IV-L.1 (reads 199 CEW1; 13, 7, 10, 13, 44, 22, 54, 54 absent isolates; 30 DF5111). DF5110 is class canonical_site_rearranged_retained_side (reads counted on its own arrangement; 0 on the 1.2 frame).
+- DF5123 is NOT among the ten (nest 'unresolved': contig ends before a marker; its IV-L.1 region is deleted, deletion ends inside the RTE at IV:42,658). Its somatic end is IV-L.2 (66 reads, p_lower 0.83, class non_canonical_known_site; IV-L.1 count 0). So 'all ten break at IV-L.1' is true of the ten readable, but 'all isolates' would be false; the draft should not imply DF5123 is a tenth-isolate. CEZ-144 IV-L.1 not located (low expected count); it is unresolved for the nest too.
+Discrepancies
+- Coordinates: draft's IV:40,109-56,866 and '0.3 kb inward of IV-L.1' are nxOscTipu1.1 for the nest; IV-L.1 (39,790) in site_ids is 1.2. In 1.2 the nest is 40,115-56,882, 325 bp from IV-L.1; state the frame.
+- DF5111: ivl_te_nest/MANIFEST.yaml says 'no RTE'. The PAF shows the 1-kb tiles 39,810 to 48,978 chaining contiguously on contig 4, but the RTE tiles (IV:42,001-44,000) have MAPQ 0 (RTE is multi-copy), so they are not counted. The tables support 'carries part of it' (about 8.9 of 16.8 kb, the IV-L.1-proximal part), but not 'no RTE'; the RTE region is colinear and contiguous with 98% identity, so RTE presence is not excluded.

@@ -1,0 +1,40 @@
+analysis: t6_ont_validation
+issue: 98
+date: "2026-11-25"
+panel: 21 O. tipulae isolates (CEW1 + 15 CEZ-* + 5 re-paired/re-patched DF5062-DF5123; JU75 GCA_037178755.1 excluded)
+farm22_path: /lustre/scratch122/tol/teams/blaxter/users/pg17/tol_nematodes/Oscheius_tipulae/analysis/popgen_break_motif_origin/t6_ont_validation/t6_all21_ends.tsv
+assemblies:
+  cew1: nxOscTipu1.1 (GCA_013425905.1)
+  cez_15: run_20261119T195008Z_cohort (15 Chornobyl isolates)
+  df_5_repatched: run_20261125_df_fix (DF5062=GCA_037178855.1, DF5103=GCA_037178875.1, DF5110=GCA_037178805.1, DF5111=GCA_037178765.1, DF5123=GCA_037178795.1; PR #295)
+method_note: >
+  Per-isolate ONT reads mapped with minimap2 -ax map-ont -Y to each isolate's own
+  verified_genome.fa. Germline single-read anchoring requires >=1 primary MAPQ=60 read
+  spanning >=250 bp into GRS and >=1,000 bp into unique retained sequence. Ends with
+  grs_bp < 250 (74/252 = 29.4%) are untested for germline anchoring (not passed) and are
+  classified in `grs_status` as `no_break_found` (5, grs_bp = -1), `somatic_sequence_only`
+  (8, contig tip carries >=12 bp somatic telomere repeat at the break), or
+  `contig_ends_at_break` (61, contig terminates <250 bp from break without telomere repeat).
+  Somatic telomere-healed support (`healed_supported`) is strictly defined as >=1 verified
+  break-site telomere-healed read (`ver_ont_telo > 0 or ver_ill_telo > 0`), yielding
+  247/252 (98.0%; 247/247 ends with a located break, 0/5 with grs_bp = -1). Earlier CEZ
+  summary counts (111/112) used a >=500 bp GRS threshold; applying the unified >=250 bp
+  threshold adds 6 anchored 250-480 bp CEZ ends (117/118). CEZ-138 II-R (38,445 bp GRS,
+  0 MAPQ>=20 spanning reads, 1 MAPQ=17 chimeric/SA read to I-R, MAPQ 0-1 across the entire
+  GRS with 184 secondary alignments) is unresolved/unanchored and excluded from §2 content
+  counts. Germline-patched tips were constructed from the same ONT read sets used for
+  validation; the test verifies that a single molecule physically crosses the GRS-to-retained
+  join into unique chromosome sequence.
+summary:
+  cew1_ends_ge250bp: "12/12 (100.0%)"
+  cez_15_ends_ge250bp: "117/118 (99.2%; 111/112 at >=500 bp)"
+  df_5_repatched_ends_ge250bp: "46/48 (95.8%; DF5110 6/7)"
+  all_21_ends_ge250bp: "175/178 (98.3%)"
+  untested_ends_lt250bp: "74/252 (29.4%: 5 no_break_found, 8 somatic_sequence_only, 61 contig_ends_at_break)"
+  unanchored_ends_ge250bp: "3/178 (CEZ-138 II-R 38.4 kb excluded from §2 content; DF5062 V-R 294 bp; DF5110 II-R 2.1 kb)"
+  somatic_telomere_supported_ends: "247/252 (98.0%; strict ver_ont_telo > 0 or ver_ill_telo > 0)"
+  cez_15_shared_blocks_single_read_mq60: "35/49 (71.4%)"
+  cez_15_shared_blocks_tiling_mq60_supp: "45/49 (91.8%)"
+  cez047_13_5kb_terminal_duplicate_span: "0 reads crossing both flanks (not single-read anchored)"
+outputs:
+  - t6_all21_ends.tsv

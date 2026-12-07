@@ -1,0 +1,7 @@
+isolate	end	direction	source_contig	source_start_1	source_end_1	evaluated_bp	window_basis	finding
+DF5123	IV-L	outward in CEW1	IV	33039	39782	6744	CEW1 projection overestimates carrier sequence	Carrier 6494–8644 before 7792-bp deletion; homolog of GMR_IV.IVG6.1 is partial and frameshifted.
+JU1094	IV-L	outward in CEW1	IV	26261	39782	13522	CEW1 projection; local derived junction assembled	No carrier assembly for whole interval; gene integrity remains unresolved.
+CEZ-138	V-L	outward in CEW1	V	26100	30663	4564	CEW1 projection; carrier tip locally sequenced	Carrier 0–6361 before first colinear CEW1 block; homolog of GMR_V.VG5.1 has a frameshift.
+DF5103	I-L	provisionally outward	JASJZB010000001	3836	4956	1121	Carrier sequence; inferred canonical coordinate	No protein hit met the original reporting threshold.
+CEZ-083	V-L	provisionally outward	JASJZN010000005	13108	19477	6370	Carrier sequence; inferred canonical coordinate	Three protein homologues in the candidate window, including a disrupted OG0001161 hit.
+CEZ-138	I-L	unresolved	JASJZK010000001	11229	13251	2023	Carrier sequence; direction unresolved	Projected canonical coordinate 11229 is distal to the derived junction 13251 at a START tip; excluded from retention inference.

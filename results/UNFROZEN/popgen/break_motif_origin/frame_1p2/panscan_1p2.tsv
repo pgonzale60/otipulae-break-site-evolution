@@ -1,0 +1,547 @@
+isolate	site_1p1	group_1p1	site_id	window_1p2	edits_in_window	status_1p1	n_spanning_mq20	consensus_seq	cew1_window_score_1p2	consensus_score_1p2	consensus_ge_weakest_site	cew1_window_ge_weakest_site
+CEW1	chrI-L-a1	END-seq_alternative	I-L.2	I:20960-20992	0	conserved	10	TTTGGGCTCCGGCTTGGCCTAAGCCACAAATAA	42.41	42.41	True	True
+CEW1	chrI-L_ref	canonical	I-L.1	I:27172-27204	0	conserved	12	TTTTGGCTGCGGCCGAGCCCAAACCTAAAAAAA	49.58	49.58	True	True
+CEW1	chrI-R_ref	canonical	I-R.1	I:8861003-8861035	0	conserved	10	GTTTTTGGGGTTTGGGCCCGGCCAAAGCCCAAA	46.88	46.88	True	True
+CEW1	chrII-L_ref	canonical	II-L.1	II:25169-25201	0	conserved	8	TTTTGGTTTCGGCTTAGCCCAAGCCGAAAGTCC	37.74	37.74	True	True
+CEW1	chrII-R_ref	canonical	II-R.1	II:8999864-8999896	0	conserved	24	TAAAGTTAGGCCGAGGCCGAGCCCAAACCAAAT	29.44	29.44	True	True
+CEW1	chrIII-L_ref	canonical	III-L.1	III:16288-16320	0	conserved	25	ATTAGGCTGCGGCTCAGCCAATACCACAACAAA	35.68	35.68	True	True
+CEW1	chrIII-R_ref	canonical	III-R.1	III:9596439-9596470	1	no_coverage	0					
+CEW1	chrIV-R_ref	canonical	IV-R.1	IV:11180035-11180067	0	conserved	22	TATAATTGGGTGCGGGCCTAGCCAAAGCCCAAA	36.05	36.05	True	True
+CEW1	chrIV-L-a2	END-seq_alternative	IV-L.3	IV:26240-26272	0	conserved	19	ATATTTATGGTCTGGGCTTAGCCGAAACCCAAT	35.86	35.86	True	True
+CEW1	chrIV-L-a1	END-seq_alternative	IV-L.2	IV:33025-33057	0	conserved	16	TTTAATTAGGTTTGGGCTCGGCCTTAGCCTAAC	38.26	38.26	True	True
+CEW1	chrIV-L_ref	canonical	IV-L.1	IV:39774-39806	0	conserved	7	TTTAGGTATAGGCTTAGCCCAACCCTTATATAT	31.09	31.09	True	True
+CEW1	chrV-R_ref	canonical	V-R.1	V:10783680-10783711	1	no_coverage	0					
+CEW1	chrV-L-a2	END-seq_alternative	V-L.4	V:21220-21252	0	conserved	8	ATATTTATGGTCTGGGCTTAGCCGAAACCCAAT	35.86	35.86	True	True
+CEW1	chrV-L-a1	END-seq_alternative	V-L.2	V:26111-26143	0	conserved	14	ATATTTATGGTCTGGGCTTAGCCGAAACCCAAT	35.86	35.86	True	True
+CEW1	chrV-L_ref	canonical	V-L.1	V:30655-30686	2	no_coverage	0					
+CEW1	chrX-R_ref	canonical	X-R.1	X:11175765-11175797	0	conserved	9	TTTACTTAGGTTCAGGCTGAGCCAAATCCAAGT	34.56	34.56	True	True
+CEW1	chrX-L_ref	canonical	X-L.1	X:51832-51865	1	no_coverage	0		42.41			True
+CEW1	CEW1:I:15129	noncurated	I-L.3	I:15113-15145	0	conserved	18	AATAATAGGGCTTTGGCTAGGCCACAGCCTAAA	31.19	31.19	True	True
+CEW1	CEW1:II:9006190	noncurated	II-R.2	II:9006297-9006329	0	conserved	23	GAAAGTTAGGCAGAGGCCGAGCCCAAACCTAAT	26.14	26.14	False	False
+CEW1	CEW1:III:9617958	noncurated	III-R.2	III:9618080-9618112	0	low_coverage	2	TTTAGGCTGTGGCCTAGCCAATGCCCTATTATT	28.06	28.06	True	True
+CEW1	CEW1:V:25769	noncurated	V-L.3	V:25753-25785	0	conserved	18	GTTGGGCTTCGGCCGAGCCCAAACCTCAAAAAT	46.97	46.97	True	True
+CEW1	CEW1:V:10790426	noncurated	V-R.2	V:10790655-10790687	0	no_coverage	0		28.06			True
+CEW1	CEW1:X:25120	noncurated	X-L.3	X:25104-25136	0	no_coverage	0		28.06			True
+CEW1	CEW1:X:46695	noncurated	X-L.2	X:46682-46714	0	no_coverage	0		28.06			True
+CEW1	CEW1:X:11282348	noncurated	X-R.2	X:11282644-11282676	0	low_coverage	2	TTTAGGCTGTGGCCTAGCCAATGCCCTATTATT	28.06	28.06	True	True
+CEW1	IV:2018770	known_check		IV:2018809-2018841	0	core_control	88	TTCAGTAGGGGACTGGCCAAGGCAATGGCACAA	-8.34	-8.34	False	False
+CEZ-010	chrI-L-a1	END-seq_alternative	I-L.2	I:20960-20992	0	no_coverage	0		42.41			True
+CEZ-010	chrI-L_ref	canonical	I-L.1	I:27172-27204	0	no_coverage	0		49.58			True
+CEZ-010	chrI-R_ref	canonical	I-R.1	I:8861003-8861035	0	no_coverage	0		46.88			True
+CEZ-010	chrII-L_ref	canonical	II-L.1	II:25169-25201	0	low_coverage	2	TTTTGGTTTCGGCTCAGCCCAAGCCGAAAGTCC	37.74	38.05	True	True
+CEZ-010	chrII-R_ref	canonical	II-R.1	II:8999864-8999896	0	low_coverage	2	TAAAGTTAGGCCGAGGCCGAGCCCAAACCAAAT	29.44	29.44	True	True
+CEZ-010	chrIII-L_ref	canonical	III-L.1	III:16288-16320	0	low_coverage	1	ATTAGGCTGCGGCTCAGCCAATACCACAACAAA	35.68	35.68	True	True
+CEZ-010	chrIII-R_ref	canonical	III-R.1	III:9596439-9596470	1	no_coverage	0					
+CEZ-010	chrIV-R_ref	canonical	IV-R.1	IV:11180035-11180067	0	low_coverage	1	TATAATTGGGTGCGGGCCTAGCCAAAGCCCAAA	36.05	36.05	True	True
+CEZ-010	chrIV-L-a2	END-seq_alternative	IV-L.3	IV:26240-26272	0	low_coverage	2	ATATTTATGGTCTGGGCTTAGCCGAAACCCAAT	35.86	35.86	True	True
+CEZ-010	chrIV-L-a1	END-seq_alternative	IV-L.2	IV:33025-33057	0	no_coverage	0		38.26			True
+CEZ-010	chrIV-L_ref	canonical	IV-L.1	IV:39774-39806	0	low_coverage	1	TTTAGGTATAGGCTTAGCCCAACCCTTATATAT	31.09	31.09	True	True
+CEZ-010	chrV-R_ref	canonical	V-R.1	V:10783680-10783711	1	no_coverage	0					
+CEZ-010	chrV-L-a2	END-seq_alternative	V-L.4	V:21220-21252	0	conserved	4	ATATTTATGGTCTGGGCTTAGCCGAAACCCAAT	35.86	35.86	True	True
+CEZ-010	chrV-L-a1	END-seq_alternative	V-L.2	V:26111-26143	0	no_coverage	0		35.86			True
+CEZ-010	chrV-L_ref	canonical	V-L.1	V:30655-30686	2	no_coverage	0					
+CEZ-010	chrX-R_ref	canonical	X-R.1	X:11175765-11175797	0	no_coverage	0		34.56			True
+CEZ-010	chrX-L_ref	canonical	X-L.1	X:51832-51865	1	no_coverage	0		42.41			True
+CEZ-010	CEW1:I:15129	noncurated	I-L.3	I:15113-15145	0	no_coverage	0		31.19			True
+CEZ-010	CEW1:II:9006190	noncurated	II-R.2	II:9006297-9006329	0	no_coverage	0		26.14			False
+CEZ-010	CEW1:III:9617958	noncurated	III-R.2	III:9618080-9618112	0	no_coverage	0		28.06			True
+CEZ-010	CEW1:V:25769	noncurated	V-L.3	V:25753-25785	0	no_coverage	0		46.97			True
+CEZ-010	CEW1:V:10790426	noncurated	V-R.2	V:10790655-10790687	0	no_coverage	0		28.06			True
+CEZ-010	CEW1:X:25120	noncurated	X-L.3	X:25104-25136	0	no_coverage	0		28.06			True
+CEZ-010	CEW1:X:46695	noncurated	X-L.2	X:46682-46714	0	no_coverage	0		28.06			True
+CEZ-010	CEW1:X:11282348	noncurated	X-R.2	X:11282644-11282676	0	no_coverage	0		28.06			True
+CEZ-010	IV:2018770	known_check		IV:2018809-2018841	0	core_control	32	TTTAGTAGGGGACTGGCCAAGGCAATCGCACAA	-8.34	-8.65	False	False
+CEZ-047	chrI-L-a1	END-seq_alternative	I-L.2	I:20960-20992	0	conserved	4	TTTGGGCTCCGGCTTGGCCTAAGCCACAAATAA	42.41	42.41	True	True
+CEZ-047	chrI-L_ref	canonical	I-L.1	I:27172-27204	0	no_coverage	0		49.58			True
+CEZ-047	chrI-R_ref	canonical	I-R.1	I:8861003-8861035	0	low_coverage	1	GTTTTTGGGGTTTGGGCCCGGCCAAAGCCCAAA	46.88	46.88	True	True
+CEZ-047	chrII-L_ref	canonical	II-L.1	II:25169-25201	0	conserved	5	TTTTGGTTTCGGCTTAGCCCAAGCCGAAAGTCC	37.74	37.74	True	True
+CEZ-047	chrII-R_ref	canonical	II-R.1	II:8999864-8999896	0	conserved	4	TAAAGTTAGGCCGAGGCCGAGCCCAAACCAAAT	29.44	29.44	True	True
+CEZ-047	chrIII-L_ref	canonical	III-L.1	III:16288-16320	0	conserved	10	ATTAGGCTGCGGCTCAGCCAATACCACAACAAA	35.68	35.68	True	True
+CEZ-047	chrIII-R_ref	canonical	III-R.1	III:9596439-9596470	1	no_coverage	0					
+CEZ-047	chrIV-R_ref	canonical	IV-R.1	IV:11180035-11180067	0	conserved	3	TATAATTGGGTGCGGGCCTAGCCAAAGCCCAAA	36.05	36.05	True	True
+CEZ-047	chrIV-L-a2	END-seq_alternative	IV-L.3	IV:26240-26272	0	low_coverage	1	ATATTTATGGTCTGGGCTTAGCCGAAACCCAAT	35.86	35.86	True	True
+CEZ-047	chrIV-L-a1	END-seq_alternative	IV-L.2	IV:33025-33057	0	low_coverage	1	TTTATTTAGGTTTGGGCTCGGCCTTAGCCTAAC	38.26	40.24	True	True
+CEZ-047	chrIV-L_ref	canonical	IV-L.1	IV:39774-39806	0	conserved	11	TTTAGGTATAGGCTTAGCCCAACCCTTATATAT	31.09	31.09	True	True
+CEZ-047	chrV-R_ref	canonical	V-R.1	V:10783680-10783711	1	no_coverage	0					
+CEZ-047	chrV-L-a2	END-seq_alternative	V-L.4	V:21220-21252	0	conserved	33	ATATTTATGGTCTGGGCTTAGCCGAAACCCAAT	35.86	35.86	True	True
+CEZ-047	chrV-L-a1	END-seq_alternative	V-L.2	V:26111-26143	0	no_coverage	0		35.86			True
+CEZ-047	chrV-L_ref	canonical	V-L.1	V:30655-30686	2	no_coverage	0					
+CEZ-047	chrX-R_ref	canonical	X-R.1	X:11175765-11175797	0	no_coverage	0		34.56			True
+CEZ-047	chrX-L_ref	canonical	X-L.1	X:51832-51865	1	no_coverage	0		42.41			True
+CEZ-047	CEW1:I:15129	noncurated	I-L.3	I:15113-15145	0	no_coverage	0		31.19			True
+CEZ-047	CEW1:II:9006190	noncurated	II-R.2	II:9006297-9006329	0	no_coverage	0		26.14			False
+CEZ-047	CEW1:III:9617958	noncurated	III-R.2	III:9618080-9618112	0	no_coverage	0		28.06			True
+CEZ-047	CEW1:V:25769	noncurated	V-L.3	V:25753-25785	0	conserved	3	GTTGGGCTTCGGCCGAGCCCAAACCTCAAAAAT	46.97	46.97	True	True
+CEZ-047	CEW1:V:10790426	noncurated	V-R.2	V:10790655-10790687	0	no_coverage	0		28.06			True
+CEZ-047	CEW1:X:25120	noncurated	X-L.3	X:25104-25136	0	no_coverage	0		28.06			True
+CEZ-047	CEW1:X:46695	noncurated	X-L.2	X:46682-46714	0	no_coverage	0		28.06			True
+CEZ-047	CEW1:X:11282348	noncurated	X-R.2	X:11282644-11282676	0	no_coverage	0		28.06			True
+CEZ-047	IV:2018770	known_check		IV:2018809-2018841	0	core_control	23	TTTAGTAGGGGACTGGCCAAGGCAATCGCACAA	-8.34	-8.65	False	False
+CEZ-061	chrI-L-a1	END-seq_alternative	I-L.2	I:20960-20992	0	no_coverage	0		42.41			True
+CEZ-061	chrI-L_ref	canonical	I-L.1	I:27172-27204	0	no_coverage	0		49.58			True
+CEZ-061	chrI-R_ref	canonical	I-R.1	I:8861003-8861035	0	no_coverage	0		46.88			True
+CEZ-061	chrII-L_ref	canonical	II-L.1	II:25169-25201	0	no_coverage	0		37.74			True
+CEZ-061	chrII-R_ref	canonical	II-R.1	II:8999864-8999896	0	no_coverage	0		29.44			True
+CEZ-061	chrIII-L_ref	canonical	III-L.1	III:16288-16320	0	conserved	3	ATTAGGCTGCGGCTCAGCCAATACCACAACAAA	35.68	35.68	True	True
+CEZ-061	chrIII-R_ref	canonical	III-R.1	III:9596439-9596470	1	no_coverage	0					
+CEZ-061	chrIV-R_ref	canonical	IV-R.1	IV:11180035-11180067	0	low_coverage	1	TATAATTGGGTGCGGGCCTAGCCAAAGCCCAAA	36.05	36.05	True	True
+CEZ-061	chrIV-L-a2	END-seq_alternative	IV-L.3	IV:26240-26272	0	no_coverage	0		35.86			True
+CEZ-061	chrIV-L-a1	END-seq_alternative	IV-L.2	IV:33025-33057	0	low_coverage	2	TTTNATTAGGTTTGGGCTCGGCCTTAGCCTAAC	38.26			True
+CEZ-061	chrIV-L_ref	canonical	IV-L.1	IV:39774-39806	0	conserved	3	TTTAGGTATAGGCTTAGCCCAACCCTTATATAT	31.09	31.09	True	True
+CEZ-061	chrV-R_ref	canonical	V-R.1	V:10783680-10783711	1	no_coverage	0					
+CEZ-061	chrV-L-a2	END-seq_alternative	V-L.4	V:21220-21252	0	conserved	16	ATATTTATGGTCTGGGCTTAGCCGAAACCCAAT	35.86	35.86	True	True
+CEZ-061	chrV-L-a1	END-seq_alternative	V-L.2	V:26111-26143	0	no_coverage	0		35.86			True
+CEZ-061	chrV-L_ref	canonical	V-L.1	V:30655-30686	2	no_coverage	0					
+CEZ-061	chrX-R_ref	canonical	X-R.1	X:11175765-11175797	0	low_coverage	1	TTTACTTAGGTTCAGGCTGAGCCAAATCCAAGT	34.56	34.56	True	True
+CEZ-061	chrX-L_ref	canonical	X-L.1	X:51832-51865	1	no_coverage	0		42.41			True
+CEZ-061	CEW1:I:15129	noncurated	I-L.3	I:15113-15145	0	no_coverage	0		31.19			True
+CEZ-061	CEW1:II:9006190	noncurated	II-R.2	II:9006297-9006329	0	no_coverage	0		26.14			False
+CEZ-061	CEW1:III:9617958	noncurated	III-R.2	III:9618080-9618112	0	no_coverage	0		28.06			True
+CEZ-061	CEW1:V:25769	noncurated	V-L.3	V:25753-25785	0	no_coverage	0		46.97			True
+CEZ-061	CEW1:V:10790426	noncurated	V-R.2	V:10790655-10790687	0	no_coverage	0		28.06			True
+CEZ-061	CEW1:X:25120	noncurated	X-L.3	X:25104-25136	0	no_coverage	0		28.06			True
+CEZ-061	CEW1:X:46695	noncurated	X-L.2	X:46682-46714	0	no_coverage	0		28.06			True
+CEZ-061	CEW1:X:11282348	noncurated	X-R.2	X:11282644-11282676	0	no_coverage	0		28.06			True
+CEZ-061	IV:2018770	known_check		IV:2018809-2018841	0	core_control	17	TTTAGTAGGGGACTGGCCAAGGCAATCGCACAA	-8.34	-8.65	False	False
+CEZ-077	chrI-L-a1	END-seq_alternative	I-L.2	I:20960-20992	0	no_coverage	0		42.41			True
+CEZ-077	chrI-L_ref	canonical	I-L.1	I:27172-27204	0	no_coverage	0		49.58			True
+CEZ-077	chrI-R_ref	canonical	I-R.1	I:8861003-8861035	0	low_coverage	1	GTTTTTGGGGTTTGGGCCCGGCCAAAGCCCAAA	46.88	46.88	True	True
+CEZ-077	chrII-L_ref	canonical	II-L.1	II:25169-25201	0	low_coverage	1	TTTTGGTTTCGGCTTAGCCCAAGCCGAAAGTCC	37.74	37.74	True	True
+CEZ-077	chrII-R_ref	canonical	II-R.1	II:8999864-8999896	0	conserved	3	TAAAGTTAGGCCGAGGCCGAGCCCAAACCAAAT	29.44	29.44	True	True
+CEZ-077	chrIII-L_ref	canonical	III-L.1	III:16288-16320	0	low_coverage	2	ATTAGGCTGCGGCTCAGCCAATACCACAACAAA	35.68	35.68	True	True
+CEZ-077	chrIII-R_ref	canonical	III-R.1	III:9596439-9596470	1	no_coverage	0					
+CEZ-077	chrIV-R_ref	canonical	IV-R.1	IV:11180035-11180067	0	conserved	4	TATAATTGGGTGCGGGCCTAGCCAAAGCCCAAA	36.05	36.05	True	True
+CEZ-077	chrIV-L-a2	END-seq_alternative	IV-L.3	IV:26240-26272	0	no_coverage	0		35.86			True
+CEZ-077	chrIV-L-a1	END-seq_alternative	IV-L.2	IV:33025-33057	0	no_coverage	0		38.26			True
+CEZ-077	chrIV-L_ref	canonical	IV-L.1	IV:39774-39806	0	low_coverage	1	TTTAGGTATAGGCTTAGCCCAACCCTTATATAT	31.09	31.09	True	True
+CEZ-077	chrV-R_ref	canonical	V-R.1	V:10783680-10783711	1	no_coverage	0					
+CEZ-077	chrV-L-a2	END-seq_alternative	V-L.4	V:21220-21252	0	conserved	7	ATATTTATGGTCTGGGCTTAGCCGAAACCCAAT	35.86	35.86	True	True
+CEZ-077	chrV-L-a1	END-seq_alternative	V-L.2	V:26111-26143	0	no_coverage	0		35.86			True
+CEZ-077	chrV-L_ref	canonical	V-L.1	V:30655-30686	2	no_coverage	0					
+CEZ-077	chrX-R_ref	canonical	X-R.1	X:11175765-11175797	0	no_coverage	0		34.56			True
+CEZ-077	chrX-L_ref	canonical	X-L.1	X:51832-51865	1	no_coverage	0		42.41			True
+CEZ-077	CEW1:I:15129	noncurated	I-L.3	I:15113-15145	0	no_coverage	0		31.19			True
+CEZ-077	CEW1:II:9006190	noncurated	II-R.2	II:9006297-9006329	0	no_coverage	0		26.14			False
+CEZ-077	CEW1:III:9617958	noncurated	III-R.2	III:9618080-9618112	0	no_coverage	0		28.06			True
+CEZ-077	CEW1:V:25769	noncurated	V-L.3	V:25753-25785	0	low_coverage	2	GTTGGGCTTCGGCCGAGCCCAAACCTCAAAAAT	46.97	46.97	True	True
+CEZ-077	CEW1:V:10790426	noncurated	V-R.2	V:10790655-10790687	0	no_coverage	0		28.06			True
+CEZ-077	CEW1:X:25120	noncurated	X-L.3	X:25104-25136	0	no_coverage	0		28.06			True
+CEZ-077	CEW1:X:46695	noncurated	X-L.2	X:46682-46714	0	no_coverage	0		28.06			True
+CEZ-077	CEW1:X:11282348	noncurated	X-R.2	X:11282644-11282676	0	no_coverage	0		28.06			True
+CEZ-077	IV:2018770	known_check		IV:2018809-2018841	0	core_control	32	TTTAGTAGGGGACTGGCCAAGGCAATCGCACAA	-8.34	-8.65	False	False
+CEZ-083	chrI-L-a1	END-seq_alternative	I-L.2	I:20960-20992	0	no_coverage	0		42.41			True
+CEZ-083	chrI-L_ref	canonical	I-L.1	I:27172-27204	0	no_coverage	0		49.58			True
+CEZ-083	chrI-R_ref	canonical	I-R.1	I:8861003-8861035	0	low_coverage	1	GTTTTTGGGGTTTGGGCCCGGCCAAAGCCCAAA	46.88	46.88	True	True
+CEZ-083	chrII-L_ref	canonical	II-L.1	II:25169-25201	0	conserved	4	TTTTGGTTTCGGCTTAGCCCAAGCCGAAAGTCC	37.74	37.74	True	True
+CEZ-083	chrII-R_ref	canonical	II-R.1	II:8999864-8999896	0	low_coverage	1	TTAAGTTAGGCCGAGGCCGAGCCCAAACCAAAT	29.44	31.59	True	True
+CEZ-083	chrIII-L_ref	canonical	III-L.1	III:16288-16320	0	conserved	4	ATTAGGCTGCGGCTCAGCCAATACCACAACAAA	35.68	35.68	True	True
+CEZ-083	chrIII-R_ref	canonical	III-R.1	III:9596439-9596470	1	no_coverage	0					
+CEZ-083	chrIV-R_ref	canonical	IV-R.1	IV:11180035-11180067	0	low_coverage	2	TATAATTGGGTGCGGGCCNAGCCAAAGCCCAAA	36.05			True
+CEZ-083	chrIV-L-a2	END-seq_alternative	IV-L.3	IV:26240-26272	0	no_coverage	0		35.86			True
+CEZ-083	chrIV-L-a1	END-seq_alternative	IV-L.2	IV:33025-33057	0	no_coverage	0		38.26			True
+CEZ-083	chrIV-L_ref	canonical	IV-L.1	IV:39774-39806	0	no_coverage	0		31.09			True
+CEZ-083	chrV-R_ref	canonical	V-R.1	V:10783680-10783711	1	no_coverage	0					
+CEZ-083	chrV-L-a2	END-seq_alternative	V-L.4	V:21220-21252	0	no_coverage	0		35.86			True
+CEZ-083	chrV-L-a1	END-seq_alternative	V-L.2	V:26111-26143	0	no_coverage	0		35.86			True
+CEZ-083	chrV-L_ref	canonical	V-L.1	V:30655-30686	2	no_coverage	0					
+CEZ-083	chrX-R_ref	canonical	X-R.1	X:11175765-11175797	0	no_coverage	0		34.56			True
+CEZ-083	chrX-L_ref	canonical	X-L.1	X:51832-51865	1	no_coverage	0		42.41			True
+CEZ-083	CEW1:I:15129	noncurated	I-L.3	I:15113-15145	0	no_coverage	0		31.19			True
+CEZ-083	CEW1:II:9006190	noncurated	II-R.2	II:9006297-9006329	0	no_coverage	0		26.14			False
+CEZ-083	CEW1:III:9617958	noncurated	III-R.2	III:9618080-9618112	0	no_coverage	0		28.06			True
+CEZ-083	CEW1:V:25769	noncurated	V-L.3	V:25753-25785	0	no_coverage	0		46.97			True
+CEZ-083	CEW1:V:10790426	noncurated	V-R.2	V:10790655-10790687	0	no_coverage	0		28.06			True
+CEZ-083	CEW1:X:25120	noncurated	X-L.3	X:25104-25136	0	no_coverage	0		28.06			True
+CEZ-083	CEW1:X:46695	noncurated	X-L.2	X:46682-46714	0	no_coverage	0		28.06			True
+CEZ-083	CEW1:X:11282348	noncurated	X-R.2	X:11282644-11282676	0	no_coverage	0		28.06			True
+CEZ-083	IV:2018770	known_check		IV:2018809-2018841	0	core_control	16	TTTAGTAGGGGACTGGCCAAGGCAATCGCACAA	-8.34	-8.65	False	False
+CEZ-107	chrI-L-a1	END-seq_alternative	I-L.2	I:20960-20992	0	no_coverage	0		42.41			True
+CEZ-107	chrI-L_ref	canonical	I-L.1	I:27172-27204	0	no_coverage	0		49.58			True
+CEZ-107	chrI-R_ref	canonical	I-R.1	I:8861003-8861035	0	low_coverage	2	GTTTTTGGGGTTTGGGCCCGGCCAAAGCCCAAA	46.88	46.88	True	True
+CEZ-107	chrII-L_ref	canonical	II-L.1	II:25169-25201	0	low_coverage	1	TTTTGGTTTCGGCTTAGCCCAAGCCGAAAGTCC	37.74	37.74	True	True
+CEZ-107	chrII-R_ref	canonical	II-R.1	II:8999864-8999896	0	low_coverage	2	TAAAGTTAGGCCGAGGCCGAGCCCAAACCAAAT	29.44	29.44	True	True
+CEZ-107	chrIII-L_ref	canonical	III-L.1	III:16288-16320	0	no_coverage	0		35.68			True
+CEZ-107	chrIII-R_ref	canonical	III-R.1	III:9596439-9596470	1	no_coverage	0					
+CEZ-107	chrIV-R_ref	canonical	IV-R.1	IV:11180035-11180067	0	low_coverage	2	TATAATTGGGTGCGGGCCTAGCCAAAGCCCAAA	36.05	36.05	True	True
+CEZ-107	chrIV-L-a2	END-seq_alternative	IV-L.3	IV:26240-26272	0	no_coverage	0		35.86			True
+CEZ-107	chrIV-L-a1	END-seq_alternative	IV-L.2	IV:33025-33057	0	no_coverage	0		38.26			True
+CEZ-107	chrIV-L_ref	canonical	IV-L.1	IV:39774-39806	0	low_coverage	1	TTTAGGTATAGGCTTAGCCCAACCCTTATATAT	31.09	31.09	True	True
+CEZ-107	chrV-R_ref	canonical	V-R.1	V:10783680-10783711	1	no_coverage	0					
+CEZ-107	chrV-L-a2	END-seq_alternative	V-L.4	V:21220-21252	0	conserved	4	ATATTTATGGTCTGGGCTTAGCCGAAACCCAAT	35.86	35.86	True	True
+CEZ-107	chrV-L-a1	END-seq_alternative	V-L.2	V:26111-26143	0	low_coverage	1	ATATTTATGGTCTGGGCTTAGCCGAAACCCAAT	35.86	35.86	True	True
+CEZ-107	chrV-L_ref	canonical	V-L.1	V:30655-30686	2	no_coverage	0					
+CEZ-107	chrX-R_ref	canonical	X-R.1	X:11175765-11175797	0	no_coverage	0		34.56			True
+CEZ-107	chrX-L_ref	canonical	X-L.1	X:51832-51865	1	no_coverage	0		42.41			True
+CEZ-107	CEW1:I:15129	noncurated	I-L.3	I:15113-15145	0	no_coverage	0		31.19			True
+CEZ-107	CEW1:II:9006190	noncurated	II-R.2	II:9006297-9006329	0	no_coverage	0		26.14			False
+CEZ-107	CEW1:III:9617958	noncurated	III-R.2	III:9618080-9618112	0	no_coverage	0		28.06			True
+CEZ-107	CEW1:V:25769	noncurated	V-L.3	V:25753-25785	0	no_coverage	0		46.97			True
+CEZ-107	CEW1:V:10790426	noncurated	V-R.2	V:10790655-10790687	0	no_coverage	0		28.06			True
+CEZ-107	CEW1:X:25120	noncurated	X-L.3	X:25104-25136	0	no_coverage	0		28.06			True
+CEZ-107	CEW1:X:46695	noncurated	X-L.2	X:46682-46714	0	no_coverage	0		28.06			True
+CEZ-107	CEW1:X:11282348	noncurated	X-R.2	X:11282644-11282676	0	no_coverage	0		28.06			True
+CEZ-107	IV:2018770	known_check		IV:2018809-2018841	0	core_control	21	TTTAGTAGGGGACTGGCCAAGGCAATCGCACAA	-8.34	-8.65	False	False
+CEZ-119	chrI-L-a1	END-seq_alternative	I-L.2	I:20960-20992	0	no_coverage	0		42.41			True
+CEZ-119	chrI-L_ref	canonical	I-L.1	I:27172-27204	0	no_coverage	0		49.58			True
+CEZ-119	chrI-R_ref	canonical	I-R.1	I:8861003-8861035	0	no_coverage	0		46.88			True
+CEZ-119	chrII-L_ref	canonical	II-L.1	II:25169-25201	0	no_coverage	0		37.74			True
+CEZ-119	chrII-R_ref	canonical	II-R.1	II:8999864-8999896	0	no_coverage	0		29.44			True
+CEZ-119	chrIII-L_ref	canonical	III-L.1	III:16288-16320	0	low_coverage	1	ATTAGGCTGCGGCTCAGCCAATACCACAACAAA	35.68	35.68	True	True
+CEZ-119	chrIII-R_ref	canonical	III-R.1	III:9596439-9596470	1	no_coverage	0					
+CEZ-119	chrIV-R_ref	canonical	IV-R.1	IV:11180035-11180067	0	no_coverage	0		36.05			True
+CEZ-119	chrIV-L-a2	END-seq_alternative	IV-L.3	IV:26240-26272	0	no_coverage	0		35.86			True
+CEZ-119	chrIV-L-a1	END-seq_alternative	IV-L.2	IV:33025-33057	0	no_coverage	0		38.26			True
+CEZ-119	chrIV-L_ref	canonical	IV-L.1	IV:39774-39806	0	no_coverage	0		31.09			True
+CEZ-119	chrV-R_ref	canonical	V-R.1	V:10783680-10783711	1	no_coverage	0					
+CEZ-119	chrV-L-a2	END-seq_alternative	V-L.4	V:21220-21252	0	low_coverage	2	ATATTTATNGTCTGGGCTTAGCCGAAACCCAAT	35.86			True
+CEZ-119	chrV-L-a1	END-seq_alternative	V-L.2	V:26111-26143	0	no_coverage	0		35.86			True
+CEZ-119	chrV-L_ref	canonical	V-L.1	V:30655-30686	2	no_coverage	0					
+CEZ-119	chrX-R_ref	canonical	X-R.1	X:11175765-11175797	0	no_coverage	0		34.56			True
+CEZ-119	chrX-L_ref	canonical	X-L.1	X:51832-51865	1	no_coverage	0		42.41			True
+CEZ-119	CEW1:I:15129	noncurated	I-L.3	I:15113-15145	0	no_coverage	0		31.19			True
+CEZ-119	CEW1:II:9006190	noncurated	II-R.2	II:9006297-9006329	0	no_coverage	0		26.14			False
+CEZ-119	CEW1:III:9617958	noncurated	III-R.2	III:9618080-9618112	0	no_coverage	0		28.06			True
+CEZ-119	CEW1:V:25769	noncurated	V-L.3	V:25753-25785	0	no_coverage	0		46.97			True
+CEZ-119	CEW1:V:10790426	noncurated	V-R.2	V:10790655-10790687	0	no_coverage	0		28.06			True
+CEZ-119	CEW1:X:25120	noncurated	X-L.3	X:25104-25136	0	no_coverage	0		28.06			True
+CEZ-119	CEW1:X:46695	noncurated	X-L.2	X:46682-46714	0	no_coverage	0		28.06			True
+CEZ-119	CEW1:X:11282348	noncurated	X-R.2	X:11282644-11282676	0	no_coverage	0		28.06			True
+CEZ-119	IV:2018770	known_check		IV:2018809-2018841	0	core_control	17	TTTAGTAGGGGACTGGCCAAGGCAATCGCACAA	-8.34	-8.65	False	False
+CEZ-138	chrI-L-a1	END-seq_alternative	I-L.2	I:20960-20992	0	no_coverage	0		42.41			True
+CEZ-138	chrI-L_ref	canonical	I-L.1	I:27172-27204	0	no_coverage	0		49.58			True
+CEZ-138	chrI-R_ref	canonical	I-R.1	I:8861003-8861035	0	no_coverage	0		46.88			True
+CEZ-138	chrII-L_ref	canonical	II-L.1	II:25169-25201	0	low_coverage	1	TTTTGGTTTCGGCTTAGCCCAAGCCGAAAGTCC	37.74	37.74	True	True
+CEZ-138	chrII-R_ref	canonical	II-R.1	II:8999864-8999896	0	low_coverage	1	TAAAGTTAGGCCGAGGCCGAGCCCAAACCAAAT	29.44	29.44	True	True
+CEZ-138	chrIII-L_ref	canonical	III-L.1	III:16288-16320	0	no_coverage	0		35.68			True
+CEZ-138	chrIII-R_ref	canonical	III-R.1	III:9596439-9596470	1	no_coverage	0					
+CEZ-138	chrIV-R_ref	canonical	IV-R.1	IV:11180035-11180067	0	no_coverage	0		36.05			True
+CEZ-138	chrIV-L-a2	END-seq_alternative	IV-L.3	IV:26240-26272	0	no_coverage	0		35.86			True
+CEZ-138	chrIV-L-a1	END-seq_alternative	IV-L.2	IV:33025-33057	0	no_coverage	0		38.26			True
+CEZ-138	chrIV-L_ref	canonical	IV-L.1	IV:39774-39806	0	no_coverage	0		31.09			True
+CEZ-138	chrV-R_ref	canonical	V-R.1	V:10783680-10783711	1	no_coverage	0					
+CEZ-138	chrV-L-a2	END-seq_alternative	V-L.4	V:21220-21252	0	no_coverage	0		35.86			True
+CEZ-138	chrV-L-a1	END-seq_alternative	V-L.2	V:26111-26143	0	no_coverage	0		35.86			True
+CEZ-138	chrV-L_ref	canonical	V-L.1	V:30655-30686	2	no_coverage	0					
+CEZ-138	chrX-R_ref	canonical	X-R.1	X:11175765-11175797	0	no_coverage	0		34.56			True
+CEZ-138	chrX-L_ref	canonical	X-L.1	X:51832-51865	1	no_coverage	0		42.41			True
+CEZ-138	CEW1:I:15129	noncurated	I-L.3	I:15113-15145	0	no_coverage	0		31.19			True
+CEZ-138	CEW1:II:9006190	noncurated	II-R.2	II:9006297-9006329	0	no_coverage	0		26.14			False
+CEZ-138	CEW1:III:9617958	noncurated	III-R.2	III:9618080-9618112	0	no_coverage	0		28.06			True
+CEZ-138	CEW1:V:25769	noncurated	V-L.3	V:25753-25785	0	no_coverage	0		46.97			True
+CEZ-138	CEW1:V:10790426	noncurated	V-R.2	V:10790655-10790687	0	no_coverage	0		28.06			True
+CEZ-138	CEW1:X:25120	noncurated	X-L.3	X:25104-25136	0	no_coverage	0		28.06			True
+CEZ-138	CEW1:X:46695	noncurated	X-L.2	X:46682-46714	0	no_coverage	0		28.06			True
+CEZ-138	CEW1:X:11282348	noncurated	X-R.2	X:11282644-11282676	0	no_coverage	0		28.06			True
+CEZ-138	IV:2018770	known_check		IV:2018809-2018841	0	core_control	12	TTTAGTAGGGGACTGGCCAAGGCAATCGCACAA	-8.34	-8.65	False	False
+CEZ-144	chrI-L-a1	END-seq_alternative	I-L.2	I:20960-20992	0	no_coverage	0		42.41			True
+CEZ-144	chrI-L_ref	canonical	I-L.1	I:27172-27204	0	no_coverage	0		49.58			True
+CEZ-144	chrI-R_ref	canonical	I-R.1	I:8861003-8861035	0	no_coverage	0		46.88			True
+CEZ-144	chrII-L_ref	canonical	II-L.1	II:25169-25201	0	low_coverage	1	TTTTGGTTTCGGCTTAGCCCAAGCCGAAAGTCC	37.74	37.74	True	True
+CEZ-144	chrII-R_ref	canonical	II-R.1	II:8999864-8999896	0	conserved	3	TAAAGTTAGGCCGAGGCCGAGCCCAAACCAAAT	29.44	29.44	True	True
+CEZ-144	chrIII-L_ref	canonical	III-L.1	III:16288-16320	0	low_coverage	2	ANTAGGCTGCGGNTCAGCCAATACCACAACAAA	35.68			True
+CEZ-144	chrIII-R_ref	canonical	III-R.1	III:9596439-9596470	1	no_coverage	0					
+CEZ-144	chrIV-R_ref	canonical	IV-R.1	IV:11180035-11180067	0	no_coverage	0		36.05			True
+CEZ-144	chrIV-L-a2	END-seq_alternative	IV-L.3	IV:26240-26272	0	no_coverage	0		35.86			True
+CEZ-144	chrIV-L-a1	END-seq_alternative	IV-L.2	IV:33025-33057	0	conserved	3	TTTAATTAGGTTTGGGCTCGGCCTTAGCCTAAC	38.26	38.26	True	True
+CEZ-144	chrIV-L_ref	canonical	IV-L.1	IV:39774-39806	0	low_coverage	1	TTTAGGTATAGGCTTAGCCCAACCCTTATATAT	31.09	31.09	True	True
+CEZ-144	chrV-R_ref	canonical	V-R.1	V:10783680-10783711	1	no_coverage	0					
+CEZ-144	chrV-L-a2	END-seq_alternative	V-L.4	V:21220-21252	0	low_coverage	2	ATATTTATGGTCTGGGCTTAGCCGAAACCCAAT	35.86	35.86	True	True
+CEZ-144	chrV-L-a1	END-seq_alternative	V-L.2	V:26111-26143	0	no_coverage	0		35.86			True
+CEZ-144	chrV-L_ref	canonical	V-L.1	V:30655-30686	2	no_coverage	0					
+CEZ-144	chrX-R_ref	canonical	X-R.1	X:11175765-11175797	0	no_coverage	0		34.56			True
+CEZ-144	chrX-L_ref	canonical	X-L.1	X:51832-51865	1	no_coverage	0		42.41			True
+CEZ-144	CEW1:I:15129	noncurated	I-L.3	I:15113-15145	0	no_coverage	0		31.19			True
+CEZ-144	CEW1:II:9006190	noncurated	II-R.2	II:9006297-9006329	0	no_coverage	0		26.14			False
+CEZ-144	CEW1:III:9617958	noncurated	III-R.2	III:9618080-9618112	0	no_coverage	0		28.06			True
+CEZ-144	CEW1:V:25769	noncurated	V-L.3	V:25753-25785	0	no_coverage	0		46.97			True
+CEZ-144	CEW1:V:10790426	noncurated	V-R.2	V:10790655-10790687	0	no_coverage	0		28.06			True
+CEZ-144	CEW1:X:25120	noncurated	X-L.3	X:25104-25136	0	no_coverage	0		28.06			True
+CEZ-144	CEW1:X:46695	noncurated	X-L.2	X:46682-46714	0	no_coverage	0		28.06			True
+CEZ-144	CEW1:X:11282348	noncurated	X-R.2	X:11282644-11282676	0	low_coverage	1	TTTAGGCTGTGGCCTAGCCAATGCCCTATTATT	28.06	28.06	True	True
+CEZ-144	IV:2018770	known_check		IV:2018809-2018841	0	core_control	32	TTTAGTAGGGGACTGGCCAAGGCAATCGCACAA	-8.34	-8.65	False	False
+CEZ-156	chrI-L-a1	END-seq_alternative	I-L.2	I:20960-20992	0	low_coverage	1	ATTGGGCTCCGGCTTGGCCTAAGCCACAAATAA	42.41	41.0	True	True
+CEZ-156	chrI-L_ref	canonical	I-L.1	I:27172-27204	0	no_coverage	0		49.58			True
+CEZ-156	chrI-R_ref	canonical	I-R.1	I:8861003-8861035	0	no_coverage	0		46.88			True
+CEZ-156	chrII-L_ref	canonical	II-L.1	II:25169-25201	0	conserved	5	TTTTGGTTTCGGCTTAGCCCAAGCCGAAAGTCC	37.74	37.74	True	True
+CEZ-156	chrII-R_ref	canonical	II-R.1	II:8999864-8999896	0	conserved	4	TAAAGTTAGGCCGAGGCCGAGCCCAAACCAAAT	29.44	29.44	True	True
+CEZ-156	chrIII-L_ref	canonical	III-L.1	III:16288-16320	0	conserved	9	ATTAGGCTGCGGCTCAGCCAATACCACAACAAA	35.68	35.68	True	True
+CEZ-156	chrIII-R_ref	canonical	III-R.1	III:9596439-9596470	1	no_coverage	0					
+CEZ-156	chrIV-R_ref	canonical	IV-R.1	IV:11180035-11180067	0	conserved	4	TATAATTGGGTGCGGGCCTAGCCAAAGCCCAAA	36.05	36.05	True	True
+CEZ-156	chrIV-L-a2	END-seq_alternative	IV-L.3	IV:26240-26272	0	low_coverage	2	ATATTTATGGTCTGGGCTTAGCCGAAACCCAAT	35.86	35.86	True	True
+CEZ-156	chrIV-L-a1	END-seq_alternative	IV-L.2	IV:33025-33057	0	low_coverage	1	TTTAATTAGGTTTGGGCTCGGCCTTAGCCTAAC	38.26	38.26	True	True
+CEZ-156	chrIV-L_ref	canonical	IV-L.1	IV:39774-39806	0	no_coverage	0		31.09			True
+CEZ-156	chrV-R_ref	canonical	V-R.1	V:10783680-10783711	1	no_coverage	0					
+CEZ-156	chrV-L-a2	END-seq_alternative	V-L.4	V:21220-21252	0	conserved	38	ATATTTATGGTCTGGGCTTAGCCGAAACCCAAT	35.86	35.86	True	True
+CEZ-156	chrV-L-a1	END-seq_alternative	V-L.2	V:26111-26143	0	low_coverage	1	ATATTTATGGTCTGGGCTTAGCCGAAACCAAAT	35.86	35.55	True	True
+CEZ-156	chrV-L_ref	canonical	V-L.1	V:30655-30686	2	no_coverage	0					
+CEZ-156	chrX-R_ref	canonical	X-R.1	X:11175765-11175797	0	no_coverage	0		34.56			True
+CEZ-156	chrX-L_ref	canonical	X-L.1	X:51832-51865	1	no_coverage	0		42.41			True
+CEZ-156	CEW1:I:15129	noncurated	I-L.3	I:15113-15145	0	no_coverage	0		31.19			True
+CEZ-156	CEW1:II:9006190	noncurated	II-R.2	II:9006297-9006329	0	no_coverage	0		26.14			False
+CEZ-156	CEW1:III:9617958	noncurated	III-R.2	III:9618080-9618112	0	no_coverage	0		28.06			True
+CEZ-156	CEW1:V:25769	noncurated	V-L.3	V:25753-25785	0	low_coverage	2	GTTGGGCTTCGGCCGAGCCCCAACCNCAAAAAT	46.97			True
+CEZ-156	CEW1:V:10790426	noncurated	V-R.2	V:10790655-10790687	0	no_coverage	0		28.06			True
+CEZ-156	CEW1:X:25120	noncurated	X-L.3	X:25104-25136	0	no_coverage	0		28.06			True
+CEZ-156	CEW1:X:46695	noncurated	X-L.2	X:46682-46714	0	no_coverage	0		28.06			True
+CEZ-156	CEW1:X:11282348	noncurated	X-R.2	X:11282644-11282676	0	no_coverage	0		28.06			True
+CEZ-156	IV:2018770	known_check		IV:2018809-2018841	0	core_control	33	TTTAGTAGGGGACTGGCCAAGGCAATCGCACAA	-8.34	-8.65	False	False
+CEZ-166	chrI-L-a1	END-seq_alternative	I-L.2	I:20960-20992	0	no_coverage	0		42.41			True
+CEZ-166	chrI-L_ref	canonical	I-L.1	I:27172-27204	0	no_coverage	0		49.58			True
+CEZ-166	chrI-R_ref	canonical	I-R.1	I:8861003-8861035	0	conserved	4	GTTTTTGGGGTTTGGGCCCGGCCAAAGCCCAAA	46.88	46.88	True	True
+CEZ-166	chrII-L_ref	canonical	II-L.1	II:25169-25201	0	conserved	9	TTTTGGTTTCGGCTTAGCCCAAGCCGAAAGTCC	37.74	37.74	True	True
+CEZ-166	chrII-R_ref	canonical	II-R.1	II:8999864-8999896	0	conserved	3	TAAAGTTAGGCCGAGGCCGAGCCCAAACCAAAT	29.44	29.44	True	True
+CEZ-166	chrIII-L_ref	canonical	III-L.1	III:16288-16320	0	conserved	3	ATTAGGCTGCGGCTCAGCCAATACCACAACAAA	35.68	35.68	True	True
+CEZ-166	chrIII-R_ref	canonical	III-R.1	III:9596439-9596470	1	no_coverage	0					
+CEZ-166	chrIV-R_ref	canonical	IV-R.1	IV:11180035-11180067	0	conserved	8	TATAATTGGGTGCGGGCCTAGCCAAAGCCCAAA	36.05	36.05	True	True
+CEZ-166	chrIV-L-a2	END-seq_alternative	IV-L.3	IV:26240-26272	0	no_coverage	0		35.86			True
+CEZ-166	chrIV-L-a1	END-seq_alternative	IV-L.2	IV:33025-33057	0	conserved	9	TTTAATTAGGTTTGGGCTCGGCCTTAGCCTAAC	38.26	38.26	True	True
+CEZ-166	chrIV-L_ref	canonical	IV-L.1	IV:39774-39806	0	conserved	5	TTTAGGTATAGGCTTAGCCCAACCCTTATATAT	31.09	31.09	True	True
+CEZ-166	chrV-R_ref	canonical	V-R.1	V:10783680-10783711	1	no_coverage	0					
+CEZ-166	chrV-L-a2	END-seq_alternative	V-L.4	V:21220-21252	0	conserved	50	ATATTTATGGTCTGGGCTTAGCCGAAACCCAAT	35.86	35.86	True	True
+CEZ-166	chrV-L-a1	END-seq_alternative	V-L.2	V:26111-26143	0	low_coverage	1	ATATTTATGGTCTGGGCTTAGCCGAAACCCAAT	35.86	35.86	True	True
+CEZ-166	chrV-L_ref	canonical	V-L.1	V:30655-30686	2	no_coverage	0					
+CEZ-166	chrX-R_ref	canonical	X-R.1	X:11175765-11175797	0	low_coverage	2	TTTACTTAGGTTCAGGCTGAGCCAAATCNNAGT	34.56			True
+CEZ-166	chrX-L_ref	canonical	X-L.1	X:51832-51865	1	no_coverage	0		42.41			True
+CEZ-166	CEW1:I:15129	noncurated	I-L.3	I:15113-15145	0	no_coverage	0		31.19			True
+CEZ-166	CEW1:II:9006190	noncurated	II-R.2	II:9006297-9006329	0	no_coverage	0		26.14			False
+CEZ-166	CEW1:III:9617958	noncurated	III-R.2	III:9618080-9618112	0	no_coverage	0		28.06			True
+CEZ-166	CEW1:V:25769	noncurated	V-L.3	V:25753-25785	0	low_coverage	2	GTTGGGCTTCGGCCGAGCCCAAACCTNAAAAAT	46.97			True
+CEZ-166	CEW1:V:10790426	noncurated	V-R.2	V:10790655-10790687	0	no_coverage	0		28.06			True
+CEZ-166	CEW1:X:25120	noncurated	X-L.3	X:25104-25136	0	no_coverage	0		28.06			True
+CEZ-166	CEW1:X:46695	noncurated	X-L.2	X:46682-46714	0	no_coverage	0		28.06			True
+CEZ-166	CEW1:X:11282348	noncurated	X-R.2	X:11282644-11282676	0	no_coverage	0		28.06			True
+CEZ-166	IV:2018770	known_check		IV:2018809-2018841	0	core_control	101	TTTAGTAGGGGACTGGCCAAGGCAATCGCACAA	-8.34	-8.65	False	False
+CEZ-224	chrI-L-a1	END-seq_alternative	I-L.2	I:20960-20992	0	no_coverage	0		42.41			True
+CEZ-224	chrI-L_ref	canonical	I-L.1	I:27172-27204	0	no_coverage	0		49.58			True
+CEZ-224	chrI-R_ref	canonical	I-R.1	I:8861003-8861035	0	no_coverage	0		46.88			True
+CEZ-224	chrII-L_ref	canonical	II-L.1	II:25169-25201	0	no_coverage	0		37.74			True
+CEZ-224	chrII-R_ref	canonical	II-R.1	II:8999864-8999896	0	low_coverage	1	TAAAGTTAGGCCGAGGCCGAGCCCAAACCAAAT	29.44	29.44	True	True
+CEZ-224	chrIII-L_ref	canonical	III-L.1	III:16288-16320	0	no_coverage	0		35.68			True
+CEZ-224	chrIII-R_ref	canonical	III-R.1	III:9596439-9596470	1	no_coverage	0					
+CEZ-224	chrIV-R_ref	canonical	IV-R.1	IV:11180035-11180067	0	low_coverage	1	TATAATTGGGTGCGGGCCTAGCCAAAGCCCAAA	36.05	36.05	True	True
+CEZ-224	chrIV-L-a2	END-seq_alternative	IV-L.3	IV:26240-26272	0	no_coverage	0		35.86			True
+CEZ-224	chrIV-L-a1	END-seq_alternative	IV-L.2	IV:33025-33057	0	no_coverage	0		38.26			True
+CEZ-224	chrIV-L_ref	canonical	IV-L.1	IV:39774-39806	0	no_coverage	0		31.09			True
+CEZ-224	chrV-R_ref	canonical	V-R.1	V:10783680-10783711	1	no_coverage	0					
+CEZ-224	chrV-L-a2	END-seq_alternative	V-L.4	V:21220-21252	0	low_coverage	1	ATATTTATGGTCTGGGCTTAGCCGAAACCCAAT	35.86	35.86	True	True
+CEZ-224	chrV-L-a1	END-seq_alternative	V-L.2	V:26111-26143	0	no_coverage	0		35.86			True
+CEZ-224	chrV-L_ref	canonical	V-L.1	V:30655-30686	2	no_coverage	0					
+CEZ-224	chrX-R_ref	canonical	X-R.1	X:11175765-11175797	0	no_coverage	0		34.56			True
+CEZ-224	chrX-L_ref	canonical	X-L.1	X:51832-51865	1	no_coverage	0		42.41			True
+CEZ-224	CEW1:I:15129	noncurated	I-L.3	I:15113-15145	0	no_coverage	0		31.19			True
+CEZ-224	CEW1:II:9006190	noncurated	II-R.2	II:9006297-9006329	0	no_coverage	0		26.14			False
+CEZ-224	CEW1:III:9617958	noncurated	III-R.2	III:9618080-9618112	0	no_coverage	0		28.06			True
+CEZ-224	CEW1:V:25769	noncurated	V-L.3	V:25753-25785	0	no_coverage	0		46.97			True
+CEZ-224	CEW1:V:10790426	noncurated	V-R.2	V:10790655-10790687	0	no_coverage	0		28.06			True
+CEZ-224	CEW1:X:25120	noncurated	X-L.3	X:25104-25136	0	no_coverage	0		28.06			True
+CEZ-224	CEW1:X:46695	noncurated	X-L.2	X:46682-46714	0	no_coverage	0		28.06			True
+CEZ-224	CEW1:X:11282348	noncurated	X-R.2	X:11282644-11282676	0	no_coverage	0		28.06			True
+CEZ-224	IV:2018770	known_check		IV:2018809-2018841	0	core_control	20	TTTAGTAGGGGACTGGCCAAGGCAATCGCACAA	-8.34	-8.65	False	False
+CEZ-253	chrI-L-a1	END-seq_alternative	I-L.2	I:20960-20992	0	no_coverage	0		42.41			True
+CEZ-253	chrI-L_ref	canonical	I-L.1	I:27172-27204	0	no_coverage	0		49.58			True
+CEZ-253	chrI-R_ref	canonical	I-R.1	I:8861003-8861035	0	no_coverage	0		46.88			True
+CEZ-253	chrII-L_ref	canonical	II-L.1	II:25169-25201	0	no_coverage	0		37.74			True
+CEZ-253	chrII-R_ref	canonical	II-R.1	II:8999864-8999896	0	low_coverage	2	TAAAGTTAGGCCGAGGCCGAGCCCAAACCAAAT	29.44	29.44	True	True
+CEZ-253	chrIII-L_ref	canonical	III-L.1	III:16288-16320	0	low_coverage	1	ATTAGGCTGCGGCTCAGCCAATACCACAACAAA	35.68	35.68	True	True
+CEZ-253	chrIII-R_ref	canonical	III-R.1	III:9596439-9596470	1	no_coverage	0					
+CEZ-253	chrIV-R_ref	canonical	IV-R.1	IV:11180035-11180067	0	no_coverage	0		36.05			True
+CEZ-253	chrIV-L-a2	END-seq_alternative	IV-L.3	IV:26240-26272	0	no_coverage	0		35.86			True
+CEZ-253	chrIV-L-a1	END-seq_alternative	IV-L.2	IV:33025-33057	0	low_coverage	1	TTTAATTACGTTTGGGCTCGGCCTTAGCCTAAC	38.26	29.18	True	True
+CEZ-253	chrIV-L_ref	canonical	IV-L.1	IV:39774-39806	0	no_coverage	0		31.09			True
+CEZ-253	chrV-R_ref	canonical	V-R.1	V:10783680-10783711	1	no_coverage	0					
+CEZ-253	chrV-L-a2	END-seq_alternative	V-L.4	V:21220-21252	0	conserved	5	ATATTTATGGTCTGGGCTTAGCCGAAACCCAAT	35.86	35.86	True	True
+CEZ-253	chrV-L-a1	END-seq_alternative	V-L.2	V:26111-26143	0	no_coverage	0		35.86			True
+CEZ-253	chrV-L_ref	canonical	V-L.1	V:30655-30686	2	no_coverage	0					
+CEZ-253	chrX-R_ref	canonical	X-R.1	X:11175765-11175797	0	no_coverage	0		34.56			True
+CEZ-253	chrX-L_ref	canonical	X-L.1	X:51832-51865	1	no_coverage	0		42.41			True
+CEZ-253	CEW1:I:15129	noncurated	I-L.3	I:15113-15145	0	no_coverage	0		31.19			True
+CEZ-253	CEW1:II:9006190	noncurated	II-R.2	II:9006297-9006329	0	no_coverage	0		26.14			False
+CEZ-253	CEW1:III:9617958	noncurated	III-R.2	III:9618080-9618112	0	no_coverage	0		28.06			True
+CEZ-253	CEW1:V:25769	noncurated	V-L.3	V:25753-25785	0	no_coverage	0		46.97			True
+CEZ-253	CEW1:V:10790426	noncurated	V-R.2	V:10790655-10790687	0	no_coverage	0		28.06			True
+CEZ-253	CEW1:X:25120	noncurated	X-L.3	X:25104-25136	0	no_coverage	0		28.06			True
+CEZ-253	CEW1:X:46695	noncurated	X-L.2	X:46682-46714	0	no_coverage	0		28.06			True
+CEZ-253	CEW1:X:11282348	noncurated	X-R.2	X:11282644-11282676	0	no_coverage	0		28.06			True
+CEZ-253	IV:2018770	known_check		IV:2018809-2018841	0	core_control	35	TTTAGTAGGGGACTGGCCAAGGCAATCGCACAA	-8.34	-8.65	False	False
+CEZ-263	chrI-L-a1	END-seq_alternative	I-L.2	I:20960-20992	0	no_coverage	0		42.41			True
+CEZ-263	chrI-L_ref	canonical	I-L.1	I:27172-27204	0	no_coverage	0		49.58			True
+CEZ-263	chrI-R_ref	canonical	I-R.1	I:8861003-8861035	0	no_coverage	0		46.88			True
+CEZ-263	chrII-L_ref	canonical	II-L.1	II:25169-25201	0	no_coverage	0		37.74			True
+CEZ-263	chrII-R_ref	canonical	II-R.1	II:8999864-8999896	0	no_coverage	0		29.44			True
+CEZ-263	chrIII-L_ref	canonical	III-L.1	III:16288-16320	0	low_coverage	1	ATTAGGCTGCGGCTCAGCCAATACCACAACAAA	35.68	35.68	True	True
+CEZ-263	chrIII-R_ref	canonical	III-R.1	III:9596439-9596470	1	no_coverage	0					
+CEZ-263	chrIV-R_ref	canonical	IV-R.1	IV:11180035-11180067	0	no_coverage	0		36.05			True
+CEZ-263	chrIV-L-a2	END-seq_alternative	IV-L.3	IV:26240-26272	0	no_coverage	0		35.86			True
+CEZ-263	chrIV-L-a1	END-seq_alternative	IV-L.2	IV:33025-33057	0	low_coverage	2	TTTAATTAGGTTTGGGCTCGGCCTTAGCCTAAC	38.26	38.26	True	True
+CEZ-263	chrIV-L_ref	canonical	IV-L.1	IV:39774-39806	0	no_coverage	0		31.09			True
+CEZ-263	chrV-R_ref	canonical	V-R.1	V:10783680-10783711	1	no_coverage	0					
+CEZ-263	chrV-L-a2	END-seq_alternative	V-L.4	V:21220-21252	0	conserved	5	ATATTTATGGTCTGGGCTTAGCCGAAACCCAAT	35.86	35.86	True	True
+CEZ-263	chrV-L-a1	END-seq_alternative	V-L.2	V:26111-26143	0	low_coverage	1	ATATTTATGGTCTGGGCTTAGCCGAAACCCAAT	35.86	35.86	True	True
+CEZ-263	chrV-L_ref	canonical	V-L.1	V:30655-30686	2	no_coverage	0					
+CEZ-263	chrX-R_ref	canonical	X-R.1	X:11175765-11175797	0	no_coverage	0		34.56			True
+CEZ-263	chrX-L_ref	canonical	X-L.1	X:51832-51865	1	no_coverage	0		42.41			True
+CEZ-263	CEW1:I:15129	noncurated	I-L.3	I:15113-15145	0	no_coverage	0		31.19			True
+CEZ-263	CEW1:II:9006190	noncurated	II-R.2	II:9006297-9006329	0	no_coverage	0		26.14			False
+CEZ-263	CEW1:III:9617958	noncurated	III-R.2	III:9618080-9618112	0	no_coverage	0		28.06			True
+CEZ-263	CEW1:V:25769	noncurated	V-L.3	V:25753-25785	0	low_coverage	1	GTTGGGCTTCGGCCGAGCCCAAACCTCAAAAAT	46.97	46.97	True	True
+CEZ-263	CEW1:V:10790426	noncurated	V-R.2	V:10790655-10790687	0	no_coverage	0		28.06			True
+CEZ-263	CEW1:X:25120	noncurated	X-L.3	X:25104-25136	0	no_coverage	0		28.06			True
+CEZ-263	CEW1:X:46695	noncurated	X-L.2	X:46682-46714	0	no_coverage	0		28.06			True
+CEZ-263	CEW1:X:11282348	noncurated	X-R.2	X:11282644-11282676	0	no_coverage	0		28.06			True
+CEZ-263	IV:2018770	known_check		IV:2018809-2018841	0	core_control	39	TTTAGTAGGGGACTGGCCAAGGCAATCGCACAA	-8.34	-8.65	False	False
+CEZ-274	chrI-L-a1	END-seq_alternative	I-L.2	I:20960-20992	0	no_coverage	0		42.41			True
+CEZ-274	chrI-L_ref	canonical	I-L.1	I:27172-27204	0	no_coverage	0		49.58			True
+CEZ-274	chrI-R_ref	canonical	I-R.1	I:8861003-8861035	0	no_coverage	0		46.88			True
+CEZ-274	chrII-L_ref	canonical	II-L.1	II:25169-25201	0	low_coverage	1	TTTTGGTTTCGGCTTAGCCCAAGCCGAAAGTCC	37.74	37.74	True	True
+CEZ-274	chrII-R_ref	canonical	II-R.1	II:8999864-8999896	0	no_coverage	0		29.44			True
+CEZ-274	chrIII-L_ref	canonical	III-L.1	III:16288-16320	0	no_coverage	0		35.68			True
+CEZ-274	chrIII-R_ref	canonical	III-R.1	III:9596439-9596470	1	no_coverage	0					
+CEZ-274	chrIV-R_ref	canonical	IV-R.1	IV:11180035-11180067	0	conserved	10	TATAATTGGGTGCGGGCGTAGCCAAAGCCCAAA	36.05	28.55	True	True
+CEZ-274	chrIV-L-a2	END-seq_alternative	IV-L.3	IV:26240-26272	0	no_coverage	0		35.86			True
+CEZ-274	chrIV-L-a1	END-seq_alternative	IV-L.2	IV:33025-33057	0	no_coverage	0		38.26			True
+CEZ-274	chrIV-L_ref	canonical	IV-L.1	IV:39774-39806	0	low_coverage	1	TTTAGGTATAGGCTTAGCCCAACCCTTATATAT	31.09	31.09	True	True
+CEZ-274	chrV-R_ref	canonical	V-R.1	V:10783680-10783711	1	no_coverage	0					
+CEZ-274	chrV-L-a2	END-seq_alternative	V-L.4	V:21220-21252	0	conserved	7	ATATTTATGGTCTGGGCTTAGCCGAAACCCAAT	35.86	35.86	True	True
+CEZ-274	chrV-L-a1	END-seq_alternative	V-L.2	V:26111-26143	0	no_coverage	0		35.86			True
+CEZ-274	chrV-L_ref	canonical	V-L.1	V:30655-30686	2	no_coverage	0					
+CEZ-274	chrX-R_ref	canonical	X-R.1	X:11175765-11175797	0	no_coverage	0		34.56			True
+CEZ-274	chrX-L_ref	canonical	X-L.1	X:51832-51865	1	no_coverage	0		42.41			True
+CEZ-274	CEW1:I:15129	noncurated	I-L.3	I:15113-15145	0	no_coverage	0		31.19			True
+CEZ-274	CEW1:II:9006190	noncurated	II-R.2	II:9006297-9006329	0	no_coverage	0		26.14			False
+CEZ-274	CEW1:III:9617958	noncurated	III-R.2	III:9618080-9618112	0	no_coverage	0		28.06			True
+CEZ-274	CEW1:V:25769	noncurated	V-L.3	V:25753-25785	0	no_coverage	0		46.97			True
+CEZ-274	CEW1:V:10790426	noncurated	V-R.2	V:10790655-10790687	0	no_coverage	0		28.06			True
+CEZ-274	CEW1:X:25120	noncurated	X-L.3	X:25104-25136	0	no_coverage	0		28.06			True
+CEZ-274	CEW1:X:46695	noncurated	X-L.2	X:46682-46714	0	no_coverage	0		28.06			True
+CEZ-274	CEW1:X:11282348	noncurated	X-R.2	X:11282644-11282676	0	no_coverage	0		28.06			True
+CEZ-274	IV:2018770	known_check		IV:2018809-2018841	0	core_control	34	TTTAGTAGGGGACTGGCCAAGGCAATCGCACAA	-8.34	-8.65	False	False
+DF5062	chrI-L-a1	END-seq_alternative	I-L.2	I:20960-20992	0	variant_motif_retained	4	TTTGGGCTTCGGCTTGGCCTGAGCCACAAATAA	42.41	43.22	True	True
+DF5062	chrI-L_ref	canonical	I-L.1	I:27172-27204	0	no_coverage	0		49.58			True
+DF5062	chrI-R_ref	canonical	I-R.1	I:8861003-8861035	0	no_coverage	0		46.88			True
+DF5062	chrII-L_ref	canonical	II-L.1	II:25169-25201	0	low_coverage	1	TTTTGGTTTCGGCTTAGCCCAAGCCGAAAGTCC	37.74	37.74	True	True
+DF5062	chrII-R_ref	canonical	II-R.1	II:8999864-8999896	0	conserved	7	TAAAGTTAGGCCGAGGCCGAGCCCAAACCAAAT	29.44	29.44	True	True
+DF5062	chrIII-L_ref	canonical	III-L.1	III:16288-16320	0	no_coverage	0		35.68			True
+DF5062	chrIII-R_ref	canonical	III-R.1	III:9596439-9596470	1	no_coverage	0					
+DF5062	chrIV-R_ref	canonical	IV-R.1	IV:11180035-11180067	0	conserved	9	TATAATTGGGTGCGGGCCTAGCCAAAGCCCAAA	36.05	36.05	True	True
+DF5062	chrIV-L-a2	END-seq_alternative	IV-L.3	IV:26240-26272	0	conserved	8	ATATTTATGGTCTGGGCTTAGCCGAAACCCAAT	35.86	35.86	True	True
+DF5062	chrIV-L-a1	END-seq_alternative	IV-L.2	IV:33025-33057	0	no_coverage	0		38.26			True
+DF5062	chrIV-L_ref	canonical	IV-L.1	IV:39774-39806	0	conserved	5	TTTAGGTATAGGCTTAGCCCAACCCTTATATAT	31.09	31.09	True	True
+DF5062	chrV-R_ref	canonical	V-R.1	V:10783680-10783711	1	paralog_capture	4	TTTTTTTTAGGTTTGGGCTCGGCCGTAGCCAAA		-13.73	False	
+DF5062	chrV-L-a2	END-seq_alternative	V-L.4	V:21220-21252	0	conserved	38	ATATTTATGGTCTGGACTTAGCCGAAACCCAAT	35.86	26.79	False	True
+DF5062	chrV-L-a1	END-seq_alternative	V-L.2	V:26111-26143	0	conserved	9	ATATTTATGGTCTGGACTTAGCCGAAACCCAAT	35.86	26.79	False	True
+DF5062	chrV-L_ref	canonical	V-L.1	V:30655-30686	2	no_coverage	0					
+DF5062	chrX-R_ref	canonical	X-R.1	X:11175765-11175797	0	no_coverage	0		34.56			True
+DF5062	chrX-L_ref	canonical	X-L.1	X:51832-51865	1	no_coverage	0		42.41			True
+DF5062	CEW1:I:15129	noncurated	I-L.3	I:15113-15145	0	no_coverage	0		31.19			True
+DF5062	CEW1:II:9006190	noncurated	II-R.2	II:9006297-9006329	0	no_coverage	0		26.14			False
+DF5062	CEW1:III:9617958	noncurated	III-R.2	III:9618080-9618112	0	no_coverage	0		28.06			True
+DF5062	CEW1:V:25769	noncurated	V-L.3	V:25753-25785	0	no_coverage	0		46.97			True
+DF5062	CEW1:V:10790426	noncurated	V-R.2	V:10790655-10790687	0	no_coverage	0		28.06			True
+DF5062	CEW1:X:25120	noncurated	X-L.3	X:25104-25136	0	no_coverage	0		28.06			True
+DF5062	CEW1:X:46695	noncurated	X-L.2	X:46682-46714	0	no_coverage	0		28.06			True
+DF5062	CEW1:X:11282348	noncurated	X-R.2	X:11282644-11282676	0	low_coverage	1	TTTAGGCTGTGGCCTAGCCAATGCCCTATTATT	28.06	28.06	True	True
+DF5062	IV:2018770	known_check		IV:2018809-2018841	0	core_control	94	TTTAGTAGGGGACTGGCCAAGGCAATGGCACAA	-8.34	-0.16	False	False
+DF5103	chrI-L-a1	END-seq_alternative	I-L.2	I:20960-20992	0	no_coverage	0		42.41			True
+DF5103	chrI-L_ref	canonical	I-L.1	I:27172-27204	0	no_coverage	0		49.58			True
+DF5103	chrI-R_ref	canonical	I-R.1	I:8861003-8861035	0	no_coverage	0		46.88			True
+DF5103	chrII-L_ref	canonical	II-L.1	II:25169-25201	0	conserved	4	TTTTGGTTTCGGCTTAGCCCAAGCCGAAAGTCC	37.74	37.74	True	True
+DF5103	chrII-R_ref	canonical	II-R.1	II:8999864-8999896	0	low_coverage	2	TANAGTTNGGCCGAGGCCGAGCCCAAACCAAAT	29.44			True
+DF5103	chrIII-L_ref	canonical	III-L.1	III:16288-16320	0	conserved	4	ATTAGGCTGCGGCTCAGCCAATACCACAACAAA	35.68	35.68	True	True
+DF5103	chrIII-R_ref	canonical	III-R.1	III:9596439-9596470	1	no_coverage	0					
+DF5103	chrIV-R_ref	canonical	IV-R.1	IV:11180035-11180067	0	no_coverage	0		36.05			True
+DF5103	chrIV-L-a2	END-seq_alternative	IV-L.3	IV:26240-26272	0	no_coverage	0		35.86			True
+DF5103	chrIV-L-a1	END-seq_alternative	IV-L.2	IV:33025-33057	0	conserved	6	TTTAATTAGGTTTGGGCTCGGCCTTAGCCTAAC	38.26	38.26	True	True
+DF5103	chrIV-L_ref	canonical	IV-L.1	IV:39774-39806	0	low_coverage	2	TTTAGGTATAGGCTTAGCCCAACCCTTATATAT	31.09	31.09	True	True
+DF5103	chrV-R_ref	canonical	V-R.1	V:10783680-10783711	1	paralog_capture	5	TTTTTTTTAGGTTTGGGCTCGGCCGTAGCCAAA		-13.73	False	
+DF5103	chrV-L-a2	END-seq_alternative	V-L.4	V:21220-21252	0	conserved	5	ATATTTATGGTCTGGGCTTAGCCGAAACCCAAT	35.86	35.86	True	True
+DF5103	chrV-L-a1	END-seq_alternative	V-L.2	V:26111-26143	0	low_coverage	2	ATATTTATGGTCTGGGCTTAGCCGAAACCCAAT	35.86	35.86	True	True
+DF5103	chrV-L_ref	canonical	V-L.1	V:30655-30686	2	no_coverage	0					
+DF5103	chrX-R_ref	canonical	X-R.1	X:11175765-11175797	0	no_coverage	0		34.56			True
+DF5103	chrX-L_ref	canonical	X-L.1	X:51832-51865	1	no_coverage	0		42.41			True
+DF5103	CEW1:I:15129	noncurated	I-L.3	I:15113-15145	0	no_coverage	0		31.19			True
+DF5103	CEW1:II:9006190	noncurated	II-R.2	II:9006297-9006329	0	no_coverage	0		26.14			False
+DF5103	CEW1:III:9617958	noncurated	III-R.2	III:9618080-9618112	0	no_coverage	0		28.06			True
+DF5103	CEW1:V:25769	noncurated	V-L.3	V:25753-25785	0	low_coverage	2	GTTGGGNTNCGGCCGAGCCNAAACCTNAAAAAN	46.97			True
+DF5103	CEW1:V:10790426	noncurated	V-R.2	V:10790655-10790687	0	no_coverage	0		28.06			True
+DF5103	CEW1:X:25120	noncurated	X-L.3	X:25104-25136	0	no_coverage	0		28.06			True
+DF5103	CEW1:X:46695	noncurated	X-L.2	X:46682-46714	0	no_coverage	0		28.06			True
+DF5103	CEW1:X:11282348	noncurated	X-R.2	X:11282644-11282676	0	no_coverage	0		28.06			True
+DF5103	IV:2018770	known_check		IV:2018809-2018841	0	core_control	59	TTTAGTAGGGGACTGGCCAAGGCAATCGCACAA	-8.34	-8.65	False	False
+DF5110	chrI-L-a1	END-seq_alternative	I-L.2	I:20960-20992	0	low_coverage	1	TTTGGGCTCCGGCTTGGCCTAAGCCACAAATAA	42.41	42.41	True	True
+DF5110	chrI-L_ref	canonical	I-L.1	I:27172-27204	0	low_coverage	1	TTTTGGCTGCGGCCGAGCCCAAACCTAAAAAAA	49.58	49.58	True	True
+DF5110	chrI-R_ref	canonical	I-R.1	I:8861003-8861035	0	no_coverage	0		46.88			True
+DF5110	chrII-L_ref	canonical	II-L.1	II:25169-25201	0	conserved	4	TTTTGGTTTCGGCTTAGCCCAAGCCGAAAGTCC	37.74	37.74	True	True
+DF5110	chrII-R_ref	canonical	II-R.1	II:8999864-8999896	0	no_coverage	0		29.44			True
+DF5110	chrIII-L_ref	canonical	III-L.1	III:16288-16320	0	low_coverage	1	ATTAGGCTGCGGCTCAGCCAATACCACAACAAA	35.68	35.68	True	True
+DF5110	chrIII-R_ref	canonical	III-R.1	III:9596439-9596470	1	no_coverage	0					
+DF5110	chrIV-R_ref	canonical	IV-R.1	IV:11180035-11180067	0	low_coverage	2	TATAANTGGGTGCNGGCCTAGCCAAAGCCCAAA	36.05			True
+DF5110	chrIV-L-a2	END-seq_alternative	IV-L.3	IV:26240-26272	0	low_coverage	1	ATATTTATGGTCTGGGCTTAGCCGAAACCCAAT	35.86	35.86	True	True
+DF5110	chrIV-L-a1	END-seq_alternative	IV-L.2	IV:33025-33057	0	conserved	4	TTTAATTAGGTTTGGGCTCGGCCTTAGCCTAAC	38.26	38.26	True	True
+DF5110	chrIV-L_ref	canonical	IV-L.1	IV:39774-39806	0	no_coverage	0		31.09			True
+DF5110	chrV-R_ref	canonical	V-R.1	V:10783680-10783711	1	no_coverage	0					
+DF5110	chrV-L-a2	END-seq_alternative	V-L.4	V:21220-21252	0	no_coverage	0		35.86			True
+DF5110	chrV-L-a1	END-seq_alternative	V-L.2	V:26111-26143	0	no_coverage	0		35.86			True
+DF5110	chrV-L_ref	canonical	V-L.1	V:30655-30686	2	no_coverage	0					
+DF5110	chrX-R_ref	canonical	X-R.1	X:11175765-11175797	0	no_coverage	0		34.56			True
+DF5110	chrX-L_ref	canonical	X-L.1	X:51832-51865	1	no_coverage	0		42.41			True
+DF5110	CEW1:I:15129	noncurated	I-L.3	I:15113-15145	0	no_coverage	0		31.19			True
+DF5110	CEW1:II:9006190	noncurated	II-R.2	II:9006297-9006329	0	no_coverage	0		26.14			False
+DF5110	CEW1:III:9617958	noncurated	III-R.2	III:9618080-9618112	0	no_coverage	0		28.06			True
+DF5110	CEW1:V:25769	noncurated	V-L.3	V:25753-25785	0	no_coverage	0		46.97			True
+DF5110	CEW1:V:10790426	noncurated	V-R.2	V:10790655-10790687	0	no_coverage	0		28.06			True
+DF5110	CEW1:X:25120	noncurated	X-L.3	X:25104-25136	0	no_coverage	0		28.06			True
+DF5110	CEW1:X:46695	noncurated	X-L.2	X:46682-46714	0	no_coverage	0		28.06			True
+DF5110	CEW1:X:11282348	noncurated	X-R.2	X:11282644-11282676	0	no_coverage	0		28.06			True
+DF5110	IV:2018770	known_check		IV:2018809-2018841	0	core_control	71	TTTAGTAGGGGACTGGCCAAGGCAATGGCACAA	-8.34	-0.16	False	False
+DF5111	chrI-L-a1	END-seq_alternative	I-L.2	I:20960-20992	0	no_coverage	0		42.41			True
+DF5111	chrI-L_ref	canonical	I-L.1	I:27172-27204	0	no_coverage	0		49.58			True
+DF5111	chrI-R_ref	canonical	I-R.1	I:8861003-8861035	0	no_coverage	0		46.88			True
+DF5111	chrII-L_ref	canonical	II-L.1	II:25169-25201	0	low_coverage	1	TTTTGGTTTCGGCTTAGCCCAAGCCGAAAGTCC	37.74	37.74	True	True
+DF5111	chrII-R_ref	canonical	II-R.1	II:8999864-8999896	0	conserved	3	TAAAGTTAGGCCGAGGCCGAGCCCAAACCAAAT	29.44	29.44	True	True
+DF5111	chrIII-L_ref	canonical	III-L.1	III:16288-16320	0	no_coverage	0		35.68			True
+DF5111	chrIII-R_ref	canonical	III-R.1	III:9596439-9596470	1	no_coverage	0					
+DF5111	chrIV-R_ref	canonical	IV-R.1	IV:11180035-11180067	0	no_coverage	0		36.05			True
+DF5111	chrIV-L-a2	END-seq_alternative	IV-L.3	IV:26240-26272	0	conserved	7	ATATTTATGGTCTGGGCTTAGCCGAAACCCAAT	35.86	35.86	True	True
+DF5111	chrIV-L-a1	END-seq_alternative	IV-L.2	IV:33025-33057	0	no_coverage	0		38.26			True
+DF5111	chrIV-L_ref	canonical	IV-L.1	IV:39774-39806	0	conserved	3	TTTAGGTATAGGCTTAGCCCAACCCTTATATAT	31.09	31.09	True	True
+DF5111	chrV-R_ref	canonical	V-R.1	V:10783680-10783711	1	no_coverage	0					
+DF5111	chrV-L-a2	END-seq_alternative	V-L.4	V:21220-21252	0	low_coverage	2	ATATTTATGGTCTGGGCTTAGCCGAAACCCAAT	35.86	35.86	True	True
+DF5111	chrV-L-a1	END-seq_alternative	V-L.2	V:26111-26143	0	no_coverage	0		35.86			True
+DF5111	chrV-L_ref	canonical	V-L.1	V:30655-30686	2	no_coverage	0					
+DF5111	chrX-R_ref	canonical	X-R.1	X:11175765-11175797	0	low_coverage	1	TTTACTTAGGTTCAGGCTGAGCCAAATCCAAGT	34.56	34.56	True	True
+DF5111	chrX-L_ref	canonical	X-L.1	X:51832-51865	1	no_coverage	0		42.41			True
+DF5111	CEW1:I:15129	noncurated	I-L.3	I:15113-15145	0	no_coverage	0		31.19			True
+DF5111	CEW1:II:9006190	noncurated	II-R.2	II:9006297-9006329	0	no_coverage	0		26.14			False
+DF5111	CEW1:III:9617958	noncurated	III-R.2	III:9618080-9618112	0	no_coverage	0		28.06			True
+DF5111	CEW1:V:25769	noncurated	V-L.3	V:25753-25785	0	no_coverage	0		46.97			True
+DF5111	CEW1:V:10790426	noncurated	V-R.2	V:10790655-10790687	0	no_coverage	0		28.06			True
+DF5111	CEW1:X:25120	noncurated	X-L.3	X:25104-25136	0	no_coverage	0		28.06			True
+DF5111	CEW1:X:46695	noncurated	X-L.2	X:46682-46714	0	no_coverage	0		28.06			True
+DF5111	CEW1:X:11282348	noncurated	X-R.2	X:11282644-11282676	0	no_coverage	0		28.06			True
+DF5111	IV:2018770	known_check		IV:2018809-2018841	0	core_control	72	TTCAGTAGGGGACTGGCCAAGGCAATGGCACAA	-8.34	-8.34	False	False
+DF5123	chrI-L-a1	END-seq_alternative	I-L.2	I:20960-20992	0	no_coverage	0		42.41			True
+DF5123	chrI-L_ref	canonical	I-L.1	I:27172-27204	0	no_coverage	0		49.58			True
+DF5123	chrI-R_ref	canonical	I-R.1	I:8861003-8861035	0	conserved	4	GTTTTTGGGGTTTGGGCCCGGCCAAAGCCCAAA	46.88	46.88	True	True
+DF5123	chrII-L_ref	canonical	II-L.1	II:25169-25201	0	low_coverage	1	TTTTGGTTTCGGCTTAGCCCAAGCCGAAAGTCC	37.74	37.74	True	True
+DF5123	chrII-R_ref	canonical	II-R.1	II:8999864-8999896	0	conserved	6	TAAAGTTAGGCCGAGGCCGAGCCCAAACCAAAT	29.44	29.44	True	True
+DF5123	chrIII-L_ref	canonical	III-L.1	III:16288-16320	0	low_coverage	1	ATTAGGCTGCGGCTCAGCCAATACCACAACAAA	35.68	35.68	True	True
+DF5123	chrIII-R_ref	canonical	III-R.1	III:9596439-9596470	1	no_coverage	0					
+DF5123	chrIV-R_ref	canonical	IV-R.1	IV:11180035-11180067	0	low_coverage	2	TATAATTGGGTGCGGGCCTAGCCAAAGCCCAAA	36.05	36.05	True	True
+DF5123	chrIV-L-a2	END-seq_alternative	IV-L.3	IV:26240-26272	0	low_coverage	2	ATATTTATGGTCTGGGCTTAGCCGAAACCCAAT	35.86	35.86	True	True
+DF5123	chrIV-L-a1	END-seq_alternative	IV-L.2	IV:33025-33057	0	conserved	45	TTTAATTAGGTTTGGGCTCGGCCTTAGCCTAAC	38.26	38.26	True	True
+DF5123	chrIV-L_ref	canonical	IV-L.1	IV:39774-39806	0	no_coverage	0		31.09			True
+DF5123	chrV-R_ref	canonical	V-R.1	V:10783680-10783711	1	no_coverage	0					
+DF5123	chrV-L-a2	END-seq_alternative	V-L.4	V:21220-21252	0	conserved	3	ATATTTATGGTCTGGGCTTAGCCGAAACCCAAT	35.86	35.86	True	True
+DF5123	chrV-L-a1	END-seq_alternative	V-L.2	V:26111-26143	0	no_coverage	0		35.86			True
+DF5123	chrV-L_ref	canonical	V-L.1	V:30655-30686	2	no_coverage	0					
+DF5123	chrX-R_ref	canonical	X-R.1	X:11175765-11175797	0	low_coverage	2	TTTACTTAGGTTCAGGCTGAGCCAAATCCAAGT	34.56	34.56	True	True
+DF5123	chrX-L_ref	canonical	X-L.1	X:51832-51865	1	no_coverage	0		42.41			True
+DF5123	CEW1:I:15129	noncurated	I-L.3	I:15113-15145	0	no_coverage	0		31.19			True
+DF5123	CEW1:II:9006190	noncurated	II-R.2	II:9006297-9006329	0	no_coverage	0		26.14			False
+DF5123	CEW1:III:9617958	noncurated	III-R.2	III:9618080-9618112	0	no_coverage	0		28.06			True
+DF5123	CEW1:V:25769	noncurated	V-L.3	V:25753-25785	0	conserved	4	GTTGGGCTTCGGCCGAGCCCAAACCTCAAAAAT	46.97	46.97	True	True
+DF5123	CEW1:V:10790426	noncurated	V-R.2	V:10790655-10790687	0	no_coverage	0		28.06			True
+DF5123	CEW1:X:25120	noncurated	X-L.3	X:25104-25136	0	no_coverage	0		28.06			True
+DF5123	CEW1:X:46695	noncurated	X-L.2	X:46682-46714	0	no_coverage	0		28.06			True
+DF5123	CEW1:X:11282348	noncurated	X-R.2	X:11282644-11282676	0	no_coverage	0		28.06			True
+DF5123	IV:2018770	known_check		IV:2018809-2018841	0	core_control	84	TTCAGTAGGGGACTGGCCAAGGCAATGGCACAA	-8.34	-8.34	False	False

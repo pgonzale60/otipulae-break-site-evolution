@@ -1,0 +1,3 @@
+insertion_definition	ins_start0	ins_end0	ins_len	k_exact_boundaries	seq_exact	best_k_shift_pm10	shift(left,right)	best_seq	p_random_pairs_ge_best_k
+block	12099	13121	1022	0		4	1,1	CAGC	0.741
+block_plus_to_kept_half_start	12099	13188	1089	1	G	4	6,9	CAAT	0.7545

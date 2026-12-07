@@ -1,0 +1,64 @@
+stratum	value	n_copies	callable_pairs	absent_pairs	loss_per_callable_pair	copies_callable_ge1	copies_absent_ge1	frac_copies_absent_ge1
+compartment	GRS	100	252	1	0.003968	58	1	0.01724
+compartment x class_group	GRS|named	60	151	0	0	31	0	0
+compartment x class_group	GRS|Unknown	40	101	1	0.009901	27	1	0.03704
+compartment x class	GRS|DNA	11	57	0	0	10	0	0
+compartment x class	GRS|LINE	5	23	0	0	5	0	0
+compartment x class	GRS|LTR	0						
+compartment x class	GRS|RC_Helitron	32	71	0	0	16	0	0
+compartment x class	GRS|Satellite	12	0	0	NA	0	0	NA
+compartment x class	GRS|Unknown	40	101	1	0.009901	27	1	0.03704
+compartment	subtelo_200kb	398	6822	324	0.04749	389	28	0.07198
+compartment x class_group	subtelo_200kb|named	87	1286	136	0.1058	80	11	0.1375
+compartment x class_group	subtelo_200kb|Unknown	311	5536	188	0.03396	309	17	0.05502
+compartment x class	subtelo_200kb|DNA	49	724	79	0.1091	44	6	0.1364
+compartment x class	subtelo_200kb|LINE	25	391	56	0.1432	23	4	0.1739
+compartment x class	subtelo_200kb|LTR	5	100	0	0	5	0	0
+compartment x class	subtelo_200kb|RC_Helitron	5	13	1	0.07692	5	1	0.2
+compartment x class	subtelo_200kb|Satellite	3	58	0	0	3	0	0
+compartment x class	subtelo_200kb|Unknown	311	5536	188	0.03396	309	17	0.05502
+compartment	arm_1Mb	1637	24754	1111	0.04488	1501	94	0.06262
+compartment x class_group	arm_1Mb|named	268	2964	467	0.1576	216	40	0.1852
+compartment x class_group	arm_1Mb|Unknown	1369	21790	644	0.02955	1285	54	0.04202
+compartment x class	arm_1Mb|DNA	122	1150	323	0.2809	88	23	0.2614
+compartment x class	arm_1Mb|LINE	89	1168	120	0.1027	79	13	0.1646
+compartment x class	arm_1Mb|LTR	20	261	3	0.01149	18	2	0.1111
+compartment x class	arm_1Mb|RC_Helitron	20	146	19	0.1301	16	1	0.0625
+compartment x class	arm_1Mb|Satellite	17	239	2	0.008368	15	1	0.06667
+compartment x class	arm_1Mb|Unknown	1369	21790	644	0.02955	1285	54	0.04202
+compartment	centre	5143	72852	4029	0.0553	4592	340	0.07404
+compartment x class_group	centre|named	1151	12091	1982	0.1639	928	159	0.1713
+compartment x class_group	centre|Unknown	3992	60761	2047	0.03369	3664	181	0.0494
+compartment x class	centre|DNA	611	6419	1519	0.2366	513	122	0.2378
+compartment x class	centre|LINE	290	3304	229	0.06931	238	19	0.07983
+compartment x class	centre|LTR	100	987	155	0.157	75	9	0.12
+compartment x class	centre|RC_Helitron	90	695	53	0.07626	56	6	0.1071
+compartment x class	centre|Satellite	60	686	26	0.0379	46	3	0.06522
+compartment x class	centre|Unknown	3992	60761	2047	0.03369	3664	181	0.0494
+compartment	near_end(GRS+subtelo)	498	7074	325	0.04594	447	29	0.06488
+compartment x class_group	near_end(GRS+subtelo)|named	147	1437	136	0.09464	111	11	0.0991
+compartment x class_group	near_end(GRS+subtelo)|Unknown	351	5637	189	0.03353	336	18	0.05357
+compartment x class	near_end(GRS+subtelo)|DNA	60	781	79	0.1012	54	6	0.1111
+compartment x class	near_end(GRS+subtelo)|LINE	30	414	56	0.1353	28	4	0.1429
+compartment x class	near_end(GRS+subtelo)|LTR	5	100	0	0	5	0	0
+compartment x class	near_end(GRS+subtelo)|RC_Helitron	37	84	1	0.0119	21	1	0.04762
+compartment x class	near_end(GRS+subtelo)|Satellite	15	58	0	0	3	0	0
+compartment x class	near_end(GRS+subtelo)|Unknown	351	5637	189	0.03353	336	18	0.05357
+compartment	tip200	435	5911	286	0.04838	384	26	0.06771
+compartment x class_group	tip200|named	139	1307	136	0.1041	103	11	0.1068
+compartment x class_group	tip200|Unknown	296	4604	150	0.03258	281	15	0.05338
+compartment x class	tip200|DNA	57	725	79	0.109	51	6	0.1176
+compartment x class	tip200|LINE	27	380	56	0.1474	25	4	0.16
+compartment x class	tip200|LTR	5	100	0	0	5	0	0
+compartment x class	tip200|RC_Helitron	37	84	1	0.0119	21	1	0.04762
+compartment x class	tip200|Satellite	13	18	0	0	1	0	0
+compartment x class	tip200|Unknown	296	4604	150	0.03258	281	15	0.05338
+compartment	all	7278	104680	5465	0.05221	6540	463	0.0708
+compartment x class_group	all|named	1566	16492	2585	0.1567	1255	210	0.1673
+compartment x class_group	all|Unknown	5712	88188	2880	0.03266	5285	253	0.04787
+compartment x class	all|DNA	793	8350	1921	0.2301	655	151	0.2305
+compartment x class	all|LINE	409	4886	405	0.08289	345	36	0.1043
+compartment x class	all|LTR	125	1348	158	0.1172	98	11	0.1122
+compartment x class	all|RC_Helitron	147	925	73	0.07892	93	8	0.08602
+compartment x class	all|Satellite	92	983	28	0.02848	64	4	0.0625
+compartment x class	all|Unknown	5712	88188	2880	0.03266	5285	253	0.04787

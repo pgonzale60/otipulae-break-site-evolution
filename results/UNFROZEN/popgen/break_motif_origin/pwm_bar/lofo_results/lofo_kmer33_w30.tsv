@@ -1,0 +1,11 @@
+fold	heldout_min	n_heldout_alleles	heldout_min_allele_site	best_nonsite	best_nonsite_locus	gap	nonsite_windows_ge_heldout_min	nonsite_loci_ge_heldout_min
+K_I-L.1	18.73	8	IV-L.2	19.80	V:2600650	-1.07	1	1
+K_I-L.2	29.13	1	I-L.2,X-L.1	18.11	III:9634511	11.02	0	0
+K_I-L.3	28.12	2	III-R.2,V-R.2,X-L.2,X-L.3,X-R.2	19.39	I:8315239	8.73	0	0
+K_II-L.1	18.44	2	II-L.1	19.47	V:2600650	-1.03	3	3
+K_II-R.1	11.53	1	II-R.1	18.96	I:8315239	-7.43	37	31
+K_III-L.1	23.65	1	III-L.1	19.02	III:9634511	4.63	0	0
+K_IV-L.1	21.09	2	IV-L.1	19.90	I:8315239	1.19	0	0
+K_IV-L.3	25.31	2	V-L.2/V-L.4	19.13	III:9634511	6.18	0	0
+K_IV-R.1	19.55	3	IV-R.1	19.38	V:2600650	0.17	0	0
+K_X-R.1	4.83	2	X-R.1	19.55	I:8315239	-14.72	385	323

@@ -1,0 +1,51 @@
+analysis: gbe_grs_review
+question_issue: 98
+date: "2026-11-27"
+draft_reviewed_commit: 215137b98dd30f18f8b8d094758772a31064b63d
+upstream_analysis_commit: 1728dd7185305b66bdeb4510288d5a0a16c48404
+scripts:
+  summaries_and_figures: scripts/popgen/gbe_grs_review.py
+  junction_and_cargo_evidence: scripts/popgen/gbe_grs_junction_evidence.py
+  exact_CEW1_22mer_denominator: scripts/small_rna/exact_22mer.cpp
+  junction_recount: scripts/popgen/recount_gbe_grs_junctions.py
+  end_sequence_export: scripts/popgen/extract_patched_ends.py
+upstream_git_inputs:
+  directory: results/UNFROZEN
+  assemblies: popgen/break_motif_origin/cbm_hunt/inputs/genomes21.tsv
+  end_audit: popgen/break_motif_origin/t6_ont_validation/t6_all21_ends.tsv
+  carriers: popgen/break_motif_origin/derived_healed_carriers/recount/
+  reference_call_matrix: popgen/break_motif_origin/break_matrix_illumina/
+  mask: popgen/break_motif_origin/r1_itr_audit/cew1_itr_blacklist_pm200bp.bed
+  canonical_depth: popgen/detection_power/all_strain_ends_depth.tsv
+  flank_and_gene_counts: small_rna/grs_22g_controls/
+  genes_and_families: gene_family_context/grs_gene_families/
+  motif_calls_and_scores: [popgen/break_motif_origin/cbm_pan_scan/, popgen/break_motif_origin/cbm_hunt/, popgen/break_motif_origin/m1_fimo_specificity/]
+  original_cargo_intervals: popgen/t10_segment_genes/
+farm22_inputs:
+  reference: "$TOL/Oscheius_tipulae/analysis/delfies_ont/ref/nxOscTipu1.1.primary.fa"
+  reference_md5_uncompressed: 2c541fd285a07d20fe165701116cb1a1
+  read_spans_bam: "$TOL/Oscheius_tipulae/analysis/coverage/minimap/ont/nxOscTipu1.1.ont.bam"
+  gene_annotation: "$PG17/analyses/annotation_audit_canonical22/cohort22_polished/gff3/nxOscTipu1.polished.gff3"
+  annotation_md5_uncompressed: 059d567ce5541055a9a17d502992df11
+  proteins: "$PG17/analyses/annotation_audit_canonical22/cohort22_polished/proteomes/nxOscTipu1.polished.canonical.faa"
+  proteins_md5: 5760d09862ae47f2e3722eb0938851a6
+  grs_bed: "$TOL/Oscheius_tipulae/analysis/nxOscTipu1.1/small_rna/qc/grs_intervals.bed"
+  grs_bed_md5: bd057cd325c2ebf3bfcd55b01e00e0d3
+  expression_bam_list: "$TOL/Oscheius_tipulae/analysis/nxOscTipu1.1/rnaseq_polished/bam_list.txt"
+  telomere_reads: "$PG17/analyses/telomere_length_348/ncrf/full_diagnose_*/<isolate>.full_diagnostic_reads.tsv"
+  existing_candidate_reads: "$SCRATCH/Oscheius_tipulae/derived_healed/work/<isolate>/ONT.telo.fa"
+  existing_reference_alignments:
+    JU1094: "$SCRATCH/Oscheius_tipulae/break_matrix_illumina/work/JU1094/JU1094.cew1.bam"
+    DF5123_ill: "$SCRATCH/Oscheius_tipulae/t6_t7b_rerun/work/DF5123/DF5123.cew1.bam"
+    CEZ_138_ont: "$SCRATCH/Oscheius_tipulae/t6_t7b_rerun/work/CEZ-138/CEZ-138.cew1.bam"
+  carrier_contigs_and_alignments: "$SCRATCH/Oscheius_tipulae/derived_healed/own_frame/"
+  run_directory: "$SCRATCH/Oscheius_tipulae/gbe_review_ont.FC9m1ot3"
+checks:
+  CEW1_ONT_recount: "Mapped existing telomere-selected FASTA to full CEW1 with minimap2 -ax map-ont. Score +/-100 bp windows with original caller and ITR mask on both platforms."
+  local_depth: "Illumina break matrix for short-read isolates; depth audit for ONT-only CEZ-138. Blank indicates no directly comparable local depth."
+  matched_telomere_sets: "One median per isolate-end and compartment from positive observed NCRF spans. Primary comparison requires three reads per compartment."
+  shared_block: "BLASTN -task blastn -dust no on CEW1 III:11751-17298 and IV:32905-40782; retain highest bit score. samtools view -F 3844 -q 60 III:12000-17300 IV:33000-40800. Count spans into at least 1 kb inward of the break without a reference gap >50 bp."
+  cargo: "Miniprot 0.13 --gff against each carrier window, all polished CEW1 canonical proteins. DF5123 window 6494–8644 before the CIGAR deletion. CEZ-138 V-L window 0–6361 before first colinear alignment to CEW1."
+  CEW1_22mer_denominator: "Count exact reverse-complement-collapsed 22-mer starts observed once in CEW1; complete starts inside the GRS contribute to the GRS denominator."
+  filtered_expression: "Exclude the two accession-named columns SRX3196051 and SRX3196052 from stage peaks, as in upstream control analysis."
+archive: "Versioned project snapshot. Public derived-data accession pending."

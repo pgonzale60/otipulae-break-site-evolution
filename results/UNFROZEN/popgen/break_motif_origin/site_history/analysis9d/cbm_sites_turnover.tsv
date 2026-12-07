@@ -1,0 +1,26 @@
+site	chrom	pos_1p2	compartment	tip200	n_callable_alignment	n_deleted_callable	n_known_9b	deleted_in	deleted_not_callable
+I-L.1	I	27188	subtelo_200kb	True	0	0	8		
+I-L.2	I	20976	GRS	True	2	0	7		
+I-L.3	I	15131	GRS	True	0	0	0		
+I-R.1	I	8861021	GRS	True	0	0	16		
+II-L.1	II	25183	subtelo_200kb	True	1	0	20		
+II-R.1	II	8999880	subtelo_200kb	True	2	0	17		
+II-R.2	II	9006315	GRS	True	2	0	9		
+III-L.1	III	16304	subtelo_200kb	True	12	0	16		
+III-R.1	III	9596455	subtelo_200kb	True	7	0	20		
+III-R.2	III	9618094	GRS	True	0	0	0		
+IV-L.1	IV	39790	subtelo_200kb	True	2	1	19	DF5123	
+IV-L.2	IV	33041	GRS	True	1	0	11		
+IV-L.3	IV	26256	GRS	True	0	0	7		CEZ-077;CEZ-107;CEZ-144;CEZ-166
+IV-R.1	IV	11180053	subtelo_200kb	True	0	0	17		
+V-L.1	V	30670	subtelo_200kb	True	5	0	15		CEZ-061
+V-L.2	V	26127	GRS	True	1	0	4		
+V-L.3	V	25767	GRS	True	1	1	9	DF5062	CEZ-047;CEZ-156
+V-L.4	V	21236	GRS	True	1	0	17		
+V-R.1	V	10783696	subtelo_200kb	True	2	0	20		
+V-R.2	V	10790669	GRS	True	0	0	1		
+X-L.1	X	51848	subtelo_200kb	True	0	0	11		
+X-L.2	X	46700	GRS	True	0	0	0		
+X-L.3	X	25122	GRS	True	0	0	0		
+X-R.1	X	11175781	subtelo_200kb	True	7	0	20		
+X-R.2	X	11282658	GRS	True	0	0	2		

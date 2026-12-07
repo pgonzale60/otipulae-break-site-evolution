@@ -1,0 +1,42 @@
+analysis: frame_1p2 (#98 frame unification; GBE draft results moved from nxOscTipu1.1 to nxOscTipu1.2 and the 1.2 PWM)
+issue: "pgonzale60/PDE_origin#98"
+date: "2026-12-01"
+scripts:
+  - {path: scripts/popgen/cbm_frame_1p2.py, role: "lift, grs, te, panscan, genomes, edited, subset subcommands"}
+  - {path: scripts/popgen/cbm_frame_1p2.lsf.sh, role: "Farm22 job 57482: grs, te, panscan, genomes"}
+  - {path: scripts/popgen/cbm_frame_sites_only.lsf.sh, role: "Farm22 job 62902: subset frame + cbm_min_substitutions.py"}
+  - {path: scripts/popgen/cbm_min_substitutions.py, role: "scorer (imported) and analysis 3 rerun in the subset frame"}
+  - {path: scripts/gene_family_context/cew1_non_telomeric_grs.py, role: "telomere stripping of the lifted GRS intervals"}
+farm22_work_dir: "$SCRATCH/Oscheius_tipulae/frame_1p2"
+inputs:
+  edits: {path: inputs/edits_nxOscTipu1.1_to_1.2.tsv, sha256: c98af2161e45f1575a601b6c598246557cd6bfa4a20c1aa8b91664f54891623a, note: "copy of $SCRATCH/Oscheius_tipulae/popgen_6a/ref/edits.tsv (995 corrections; 1.1 coordinates, 1-based)"}
+  genome_1p2: {path: "$SCRATCH/Oscheius_tipulae/popgen_6a/ref/nxOscTipu1.2.primary.fa", sha256: 7bbc821bde65e346c533361382d3a2c56b316f23beb7e6a363bf37758c1a2f09}
+  genome_1p1: {path: "$SCRATCH/Oscheius_tipulae/popgen_6a/ref/nxOscTipu1.1.primary.fa", sha256: d12bc955c94ca198e414fa1525730f7f2b94072e30869558727bf4f708664e3d}
+  motif: configs/motifs/nxOscTipu1.2.cbm_hit_r25.meme
+  threshold: "min_substitutions/thresholds.tsv weakest_site 28.06 (scores compared after rounding to 2 dp, as in that file)"
+  sites: site_ids/site_ids.tsv
+  te_sequences: {path: "$SCRATCH/Oscheius_tipulae/te_poly_control/out/te_svs.fa", sha256: 5eb187a7542b1d1bb88b44be5271921ce5c45e17621e44c84e06416822a7e29a}
+  pan_scan: cbm_pan_scan/site_consensus_reads.tsv
+  genomes: cbm_hunt/inputs/genomes21.tsv (CEW1 row replaced by nxOscTipu1.2)
+  grs_1p1: ../gbe_grs_review/grs_intervals.bed
+  break_matrix: break_matrix_illumina/matrix_42x12.tsv
+  draft_coords: inputs/draft_coords_1p1.tsv (coordinates quoted in the GBE draft on nxOscTipu1.1)
+outputs:
+  draft_coords_lifted.tsv: "draft coordinates shifted through the corrections"
+  grs_intervals_1p2.bed: "1.1 GRS intervals shifted to 1.2"
+  grs_non_telomeric_1p2.tsv: "GRS 503,100 bp; telomeric 118,637; non-telomeric 384,463 (1.1: 502,834 / 118,637 / 384,197)"
+  edited_canonical_sites.tsv: "corrections within 200 bp of each canonical site and median canonical healed reads per unit local depth (break_matrix_illumina)"
+  te_svs_1p2.tsv: "17,337 TE-indel sequences: best 1.2 score and minimum substitutions to weakest_site"
+  panscan_1p2.tsv: "#347 read consensus 33-mers rescored on 1.2; 1.1 windows mapped to 1.2 site IDs"
+  genome_loci_1p2.tsv: "loci >= 12 in the 21 assemblies with nearest CEW1 site 33-mer (Hamming, both strands)"
+  sites_only/: "nxOscTipu1.1 plus the five break-site corrections: site_ids_siteedits.tsv and cbm_min_substitutions.py outputs"
+results_summary:
+  edited_canonical_sites: "6 corrections within 200 bp of III-R, V-L (3), V-R, X-L; median all-MAPQ yield 1.08-2.92 at those ends vs 0.91-7.38 at the other eight; V-L MAPQ>=20 yield 0.06 from the identical V-L.3 copy"
+  te: "max 5.92 (CEZ-083_DEL_1068, telomere-like window); 0 of 17,337 >= 28.06; min substitutions 3 (one sequence), 4 (12)"
+  panscan: "74 callable (73 conserved + 1 variant_motif_retained under 1.1): 71 >= 28.06; DF5062 V-L.2 and V-L.4 (same FAM10 reads) 26.79; CEW1 II-R.2 26.14 because the 1.1 window misses the 1.2 register (cew1_window_ge_weakest_site False). IV:2,018,770 core control -8.65 to -0.16"
+  genomes: "142 loci >= 28.06: CEW1 exactly the 25 sites; 117 in 20 other assemblies (1-11 each), 116 within 4 mismatches of a CEW1 site 33-mer; CEZ-047 JASJZQ010000008:53099 (6 mismatches to X-L.1) is the cbm_hunt chrX-L_ref member (seed identity 0.94 over 134 bp). Best locus > 5 mismatches from every site: 23.32"
+  sites_only: "site scores, top non-site loci, nearest_loci (k <= 3) identical to min_substitutions/; kmin_distribution differs only at k >= 6 (weakest_site), k >= 8 (median_canonical)"
+notes:
+  - "Lift = 1.1 position plus the length change of every correction starting before it; contig lengths reproduce the 1.2 index exactly."
+  - "copy_of_cew1_site uses <= 5 of 33 mismatches; register shifts from 1-bp indels inflate Hamming distance (CEZ-047 X-L)."
+  - "Corrections by evidence class (edits.tsv notes): 5 break-site (ONT + Illumina); 959 Clair3 indels (Illumina 80-100%, median 94%; ONT AF median 0.27); 28 SNVs on ONT alone; 3 SVs (two insertions are unpolished ONT consensus)."

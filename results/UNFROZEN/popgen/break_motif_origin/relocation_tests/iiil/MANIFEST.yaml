@@ -1,0 +1,56 @@
+analysis: 'relocation_iiil (issue #98 chromosome III left end: class, junction, somatic break, motif family, copy-vs-move, TSD, divergence, polarity in 20 non-CEW1 germline assemblies)'
+issue: pgonzale60/PDE_origin#98
+date: '2026-12-04'
+report: REPORT.md
+git_state: 'worktree .agent/worktrees/iiil, branch feat/issue-98-iiil-relocation, uncommitted new scripts and results'
+scripts:
+  main: scripts/popgen/relocation_iiil.py (subcommand analyze; local; numpy, blastn, minimap2; imports scripts/popgen/cbm_min_substitutions.py for the PWM scorer)
+  extract: scripts/popgen/relocation_iiil_extract.py + relocation_iiil_extract.lsf.sh (Farm22; end contig, whole-assembly PAF, telomere-healed ONT reads)
+  ont_span: scripts/popgen/relocation_iiil_ontspan.lsf.sh (Farm22; ONT reads spanning each derived junction +-100 bp)
+  phase2_local: scripts/popgen/relocation_iiil_phase2.py (arrangement, typed, consensus; uv run --with numpy; imports relocation_iiil.py)
+  phase2_illumina: scripts/popgen/relocation_iiil_illumina.lsf.sh (BBDuk k=25 hdist=1 -> minimap2 -ax sr to probes.fa -> relocation_il_fam10.py classify, reused unchanged)
+  phase2_consensus: scripts/popgen/relocation_iiil_consensus.py + relocation_iiil_consensus.lsf.sh (BBDuk -> minimap2 to junction_windows.fa -> per-position base counts)
+  phase2_alleles: scripts/popgen/relocation_iiil_alleles.py + relocation_iiil_alleles.lsf.sh (ONT 15-mer allele counts, assembly vs CEW1 allele)
+  round3: scripts/popgen/relocation_iiil_classify.py + relocation_iiil_round3.lsf.sh (Illumina probes3.fa, strict FLANK 20/MAXMM 2 and relaxed 10/4); relocation_iiil_ontraw.py + .lsf.sh (raw ONT vs B/C window); relocation_iiil_alleles_bc.lsf.sh (B/C allele test, reuses relocation_iiil_alleles.py); relocation_iiil_mates.py + .lsf.sh (mates of healed reads at FAM03); relocation_iiil_healed_retained.py (head node, healed retained halves from the telomere BAMs); relocation_iiil_phase2.py cutprobes/round3
+  round4: scripts/popgen/relocation_iiil_ju1094.py + relocation_iiil_ju1094.lsf.sh (BBDuk on inputs/ju1094_window.fa = III:16300-17600, minimap2 -ax sr, left telomere clips)
+inputs:
+  - reference /lustre/scratch122/tol/teams/blaxter/users/pg17/nf_scratch/Oscheius_tipulae/popgen_6a/ref/nxOscTipu1.2.primary.fa (sha256 7bbc821bde65e346c533361382d3a2c56b316f23beb7e6a363bf37758c1a2f09); windows III:1-120000 plus first/last 100 kb of every chromosome in inputs/ref_regions.fa (sha256 41e086d75fc0ddf08a7c8e55354d23b3cf601611e9fd73c8f0b51e2e2e99db27)
+  - results/UNFROZEN/popgen/break_motif_origin/cbm_hunt/inputs/genomes21.tsv (20 non-CEW1 germline assemblies, Farm22 paths)
+  - ONT BAMs on own assemblies, registered issue353_cbm_hunt/ont_bam/<isolate>.ont.sorted.bam (pde_registry read-artifacts --taxon Oscheius_tipulae --scope full_reads --kind bam); list in inputs/ont_bams.tsv
+  - configs/motifs/nxOscTipu1.2.cbm_hit_r25.meme (33 bp PWM; weakest real site 28.06)
+  - results/UNFROZEN/popgen/break_motif_origin/site_ids/site_ids.tsv (25 CEW1 sites; +-200 bp sequences in inputs/cew1_sites_pm200.fa)
+  - results/UNFROZEN/popgen/break_motif_origin/site_history/site_history.tsv (lineage; per-site per-isolate seq_call for copy-vs-move)
+  - results/UNFROZEN/popgen/break_motif_origin/break_matrix_illumina/matrix_42x12.tsv (III-L Illumina depth, 42 isolates)
+  - inputs/extract/<isolate>.{iiil_end.fa.gz,iiil_end.tsv,regions.paf.gz,healed.tsv}; inputs/ends_vs_wholeref.paf.gz; inputs/ont_span_queries.tsv, inputs/ont_span.tsv
+commands:
+  - 'bsub < relocation_iiil_extract.lsf.sh   (Farm22 $SCRATCH/Oscheius_tipulae/relocation_tests/iiil; container samtools_minimap2_python; minimap2 -x asm20 -c --cs assembly vs ref_regions.fa; samtools view -h -F 0x104 on the first 150 kb of the end contig)'
+  - 'minimap2 -x asm20 -c --cs -t 8 -N 20 nxOscTipu1.2.primary.fa all_ends.fa | gzip > inputs/ends_vs_wholeref.paf.gz   (local, minimap2 2.31; all 20 extracted end contigs vs the whole reference)'
+  - 'python3 scripts/popgen/relocation_iiil.py analyze <this dir>   (uv run --with numpy; writes ont_span_queries.tsv for the next step)'
+  - 'bsub < relocation_iiil_ontspan.lsf.sh   (Farm22; samtools view -F 0x904 region; reads whose alignment covers the interval)'
+  - 'python3 scripts/popgen/relocation_iiil.py analyze <this dir>   (second pass, adds the ONT span rows to iiil_tests.tsv)'
+lsf:
+  - "round 4 (normal, -n 2 -M 4000): 774954 iiil_ju1094[1-7] 7/7 Successfully completed (JU1094, BC4783, JU1881, JU1355, PS320, CEZ-107, CEW1)"
+  - "round 3 (queue normal, -n 2 -M 4000): 765220 iiil_r3[1-10] 10/10 Successfully completed; 765225 iiil_ontraw[1-2] 2/2; 767989 iiil_alleles_bc (first submission 767869 ran the wrong script name and was killed/finished before use); 768909 iiil_mates[1-4] 4/4. Head-node one-offs (samtools view of 500 bp regions): own-assembly ONT crossing counts at B/C; healed retained halves from break_matrix_illumina/work/<iso>/<iso>.cew1.bam (single-end telomere BAMs, no mates)"
+  - "phase 2 queue history: normal was congested, yesterday saturated, normal again congested for 4-core/12 GB requests. Illumina probes first submitted as 735673[1-44] (-n 4 -M 12000) and consensus as 735869[1-3] (-n 4 -M 12000); both bswitched between queues by the orchestrator, never ran, killed with bkill. Resubmitted in normal with -n 2 -M 4000, BBDuk -Xmx3g: 760402 (probes, 44/44 Successfully completed) and 760405 (consensus, 3/3 Successfully completed)"
+  - "736226: iiil_alleles, first version (k-mer sets from CEW1-only windows, confounded by isolate-vs-CEW1 divergence); Successfully completed but superseded. 742828: iiil_alleles with isolate-flanked allele k-mers, Successfully completed (queue normal after bswitch note by Main)"
+  - "720111: iiil_extract[2-21], 20/20 Successfully completed (queue moved normal -> yesterday with bswitch by the orchestrator because the normal queue was congested; all submissions after that use -q yesterday)"
+  - "723663: iiil_wholeref (whole-reference alignment on Farm22), still PENDING in yesterday after 30 min, killed (bkill); replaced by the local minimap2 run above; its script was deleted"
+  - "733765: iiil_ontspan, Successfully completed (queue yesterday)"
+outputs:
+  - iiil_assemblies.tsv (20 isolates: class, collinear start, distal content, junction, healed reads, junction motif)
+  - iiil_tests.tsv (8 junctions x empty_site, copy_vs_move, tsd, divergence, polarity, ont_span_junction)
+  - iiil_distal_blocks.tsv, iiil_healed_clusters.tsv, iiil_divergence.tsv, iiil_source_copy_vs_move.tsv, iiil_polarity.tsv
+  - inputs/probes.fa + inputs/probes.tsv (43 probes, 80-100 bp: junction probes, CEW1 continuous/site probes, assembly site-allele probes for CEZ-274 and DF5123)
+  - iiil_illumina_probe_counts.tsv (44 isolates x 43 probes), iiil_arrangement_by_isolate.tsv (call per isolate)
+  - iiil_typeD_verdicts.tsv (type D and degraded alleles: real deletion / assembly artefact / unresolved), inputs/ont_alleles.tsv
+  - iiil_junction_consensus.tsv, iiil_junction_consensus_sites.tsv, inputs/cons_out/ (Illumina consensus 33-mer scores for A, B, C)
+  - 'bsub < relocation_iiil_illumina.lsf.sh -> out/<isolate>.probe_counts.tsv (copied to inputs/illumina_probe_counts/); bsub < relocation_iiil_consensus.lsf.sh -> cons_out/ (copied to inputs/cons_out/); bsub < relocation_iiil_alleles.lsf.sh -> out/ont_alleles.tsv (copied to inputs/ont_alleles.tsv)'
+  - 'order: relocation_iiil.py analyze (writes probes.fa, junction_windows.fa, allele_queries.tsv) -> the three bsubs -> relocation_iiil.py analyze (ONT span rows) -> relocation_iiil_phase2.py arrangement; typed; consensus (typed adds germline_check to iiil_assemblies.tsv, so run it after analyze)'
+  - 'round 3 order: relocation_iiil_phase2.py cutprobes (probes3.fa/tsv, ont_raw_targets.fa) -> bsub round3 + ontraw -> allele_queries_bc.tsv (built inline from the window-to-X alignment, see REPORT section 7) -> bsub alleles_bc -> fam03_retained.fa/fam03_sites_1p2.tsv -> bsub mates -> relocation_iiil_phase2.py round3'
+notes:
+  - Healed read = soft clip >=12 bp holding >=2 tandem TTAGGC/GCCTAA units on the distal side of an alignment to the isolate's own assembly; clusters merge junctions within 10 bp; the table keeps clusters of >=3 reads.
+  - Junction motif = best 33-mer (both strands, PWM log-odds as cbm_min_substitutions.py) with start inside +-50 bp of the healed junction; family = top BLASTN hit (word size 7) of that 33-mer +-50 bp to the 25 CEW1 sites +-200 bp, ties within 10% bitscore reported.
+  - Farm22 work dir $SCRATCH/Oscheius_tipulae/relocation_tests/iiil (extract/, out/, logs/). The first-pass minimap2 alignments used here are from the assemblies, not the ONT reads; ONT-derived assemblies carry 1-3% error.
+
+  - Round 3 outputs: iiil_round3_probe_counts.tsv, iiil_BC_intact_allele_scores.tsv, iiil_healed_retained_halves.tsv, iiil_ontraw_B_C.tsv, iiil_healed_mates.tsv; inputs/round3/{r3_out,ontraw_out,mates_out,healed_retained_halves_raw.tsv}, inputs/ont_alleles_bc.tsv, inputs/allele_queries_bc.tsv, inputs/probes3.{fa,tsv}, inputs/ont_raw_targets.fa, inputs/fam03_retained.fa.
+  - Round 4 outputs: iiil_zero_depth_verdicts.tsv; inputs/round4/ju1094_out/<isolate>.healed.tsv; inputs/ju1094_window.fa. A/B/C relaxed counts for the five zero-depth isolates come from iiil_round3_probe_counts.tsv (job 765220).

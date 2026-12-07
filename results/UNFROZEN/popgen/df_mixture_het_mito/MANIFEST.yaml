@@ -1,0 +1,52 @@
+analysis: df_mixture_het_mito
+issue: 322
+tracker: "#98 item T8"
+scripts:
+  - scripts/popgen/run_strain_variant_phasing.sh   # unchanged, CEZ method
+  - scripts/popgen/run_strain_phase_qc.sh          # unchanged, CEZ method
+repo_commits:
+  phasing_and_qc_checkout: d090c9d (df_fix clone, detached at 4b35609 for array start; scripts unchanged)
+  collation: 2fe020e
+inputs:
+  registry: /lustre/scratch122/tol/teams/blaxter/users/pg17/nf_scratch/Oscheius_tipulae/df_fix_wf/PDE_origin/registry/taxa/Oscheius_tipulae.json
+  recon_run: run_20261125_df_fix
+  insdc_bam_run: run_20261125_df_fix (popgen_insdc_end_diagnosis)
+  isolates:
+    - {strain: DF5062, assembly: DF5062_GCA_037178855.1, ont: SRR24686420}
+    - {strain: DF5103, assembly: DF5103_GCA_037178875.1, ont: SRR24686419}
+    - {strain: DF5110, assembly: DF5110_GCA_037178805.1, ont: SRR24686418}
+    - {strain: DF5111, assembly: DF5111_GCA_037178765.1, ont: SRR24686417}
+    - {strain: DF5123, assembly: DF5123_GCA_037178795.1, ont: SRR24686416}
+  verified_genomes: /lustre/scratch122/tol/teams/blaxter/users/pg17/tol_nematodes/Oscheius_tipulae/analysis/popgen_prototype_cbms/run_20261125_df_fix/per_isolate/<STRAIN>/<STRAIN>.verified_genome.fa
+  insdc_bams: /lustre/scratch122/tol/teams/blaxter/users/pg17/tol_nematodes/Oscheius_tipulae/analysis/popgen_insdc_end_diagnosis/run_20261125_df_fix/bam/<ASSEMBLY>.ont.sorted.bam
+  md5_strain_tsv_run_20261126_t8_df:
+    DF5062: 9b4f0aeceb8ad98edac9399a8c97fe66
+    DF5103: b6f4a0bfc75abb0e37e970ad053223fb
+    DF5110: 7e5556577ef9d48a5506dc9d2c0f1461
+    DF5111: 9bdb45e5422b563ff8e8258cd71fc67d
+    DF5123: b9ddd9e9a0568f28e348c2c90cefa2b1
+reference_run: run_20261120T124403Z_wild_qc (CEZ-010 row only)
+parameters:
+  nuclear_het_snv:
+    mapper: minimap2 -ax map-ont
+    caller: Clair3 v1.2.0 --platform=ont --include_all_ctgs --qual=20 (model /opt/models/ont)
+    filter: bcftools PASS; het = GT het SNV
+    phasing: WhatsHap
+    denominator: assembled ACGT bp of verified_genome
+    threshold: 0.3 het SNV per Mb
+  
+lsf_jobs:
+  phasing: 225016[17-21] (otip_t8_phase, DONE)
+  qc: 225774[17-21] (otip_t8_qc, DONE, afterok 225016)
+outputs:
+  per_isolate_table: results/UNFROZEN/popgen/df_mixture_het_mito/df_mixture_per_isolate.tsv
+  md5: NA (TSV regenerated without mito columns; checksum not recomputed)
+  farm22_clair3_vcfs: /lustre/scratch122/tol/teams/blaxter/users/pg17/tol_nematodes/Oscheius_tipulae/analysis/popgen_strain_variants/run_20261126_t8_df/per_isolate/<STRAIN>/
+results_summary:
+  het_snv_per_assembled_mb: {DF5062: 0.098971, DF5103: 0.016537, DF5110: 0.016679, DF5111: 0.066711, DF5123: 0.218036, CEZ-010_ref: 0.216712}
+  het_snvs: {DF5062: 6, DF5103: 1, DF5110: 1, DF5111: 4, DF5123: 13}
+  assembled_acgt_bp: {DF5062: 60623553, DF5103: 60468692, DF5110: 59957249, DF5111: 59959997, DF5123: 59623314}
+  all_isolates_le_0p3: true
+mito_haplotype: mito haplotype check not done: no validated O. tipulae mtDNA reference
+caveats:
+  - Mito haplotype check not done: no validated O. tipulae mtDNA reference.

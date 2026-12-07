@@ -1,0 +1,176 @@
+analysis: site_usage_matrix
+issue: "pgonzale60/PDE_origin#98 (Fig 3 heatmap)"
+purpose: >
+  Telomere-healed reads per isolate x CEW1 break site (25 sites, 43 Illumina isolates incl. CEW1 and CEZ-138), with
+  each site's share of the healed reads at its chromosome end. 37 rows (25 sites + 12 per-end 'other') x 43 isolates.
+code:
+  - path: scripts/popgen/site_usage_matrix.py
+    md5: e605a83645507f37380e2b592ab18fdb
+    note: "extract (Farm22, pysam; imports the unchanged caller) and build (local)"
+  - path: scripts/popgen/p2d_full_cew1_break_caller.py
+    md5: cd22c4fd62f95e6c63cfdea180065410
+    note: "unchanged; healed junction = extract_end_hits_from_bam distal-side hit (>=12 bp telomere soft-clip, adapter-trimmed, primary alignments)"
+inputs:
+  - path: <Farm22>/nf_scratch/Oscheius_tipulae/break_matrix_illumina/work/<ISO>/<ISO>.cew1.bam
+    note: telomere-read BAMs vs nxOscTipu1.1, 43 isolates incl. CEW1 (20 symlinked to t6_t7b_rerun/work; CEZ-138 built here from its Illumina reads, the t6_t7b_rerun CEZ-138 BAM is ONT-derived and unused)
+  - path: scripts/popgen/break_matrix_strains42.txt
+  - path: results/UNFROZEN/popgen/break_motif_origin/r1_itr_audit/cew1_itr_blacklist_pm200bp.bed
+    md5: 51da9f47bcfdcab8e0c21e5bbce16fad
+  - path: results/UNFROZEN/popgen/break_motif_origin/site_ids/site_ids.tsv
+    note: 25 sites, positions on nxOscTipu1.2 only
+  - path: results/UNFROZEN/popgen/break_motif_origin/frame_1p2/inputs/edits_nxOscTipu1.1_to_1.2.tsv
+  - path: results/UNFROZEN/popgen/break_motif_origin/break_matrix_illumina/per_strain/<ISO>.{calls,depth}.tsv
+parameters:
+  windows: "caller's: L ends first 100 kb, R ends last 200 kb of the chromosome; distal-side hits only"
+  site_assignment: "nearest of the end's sites within +-50 bp (1.1 coordinates), same end/orientation; else 'other'"
+  lift_1p2_to_1p1: "pos_1p1 = pos_1p2 - sum(len(alt)-len(ref)) over edits whose 1.2 position lies upstream on the same contig; forward lift validated on draft_coords_lifted.tsv (9/9)"
+  mapq: "n_mq20 = MAPQ >= 20; n_all = all MAPQ"
+  low_depth: "total healed reads (all MAPQ) at the isolate-end < 5"
+  itr_masked: "'other' junctions inside the pm200 bp ITR blacklist are excluded from long/wide/totals and counted in end_totals.n_itr_masked_excluded; junctions at sites are never masked"
+farm22_run:
+  dir: /lustre/scratch122/tol/teams/blaxter/users/pg17/nf_scratch/Oscheius_tipulae/break_matrix_illumina/site_usage
+  command: "head node, ~40 s: site_usage_matrix.py extract --bam-spec ISO=BAM (x43) --blacklist-bed cew1_itr_blacklist_pm200bp.bed --out junctions_raw.tsv (the 42-isolate run: 29 s, md5 0d7a2dea95cb01b3ffa7b4530e2be063; its rows are a prefix of the 43-isolate file)"
+  junctions_raw_md5: a9405abdb933a200ddc619d7ac49c75c
+outputs:
+  - junctions_raw.tsv: "isolate, end, chrom, pos (0-based caller position), mapq, itr_masked, n; 7,480 rows (all distal-side healed junctions incl. masked)"
+  - site_usage_long.tsv: "isolate, end, site_id|other, pos_1p1, orientation, n_mq20, n_all; 1,000 rows; 'other' rows keep junction positions"
+  - site_usage_share_wide.tsv: "37 rows x 43 isolates, share of the end's healed reads (all MAPQ); NA where end total is 0"
+  - site_usage_share_mq20_wide.tsv: "same, MAPQ>=20 counts over the end's MAPQ>=20 total"
+  - site_usage_counts_wide.tsv: "companion counts, metric n_all / n_mq20 (74 rows)"
+  - end_totals.tsv: "516 isolate-ends: totals, sites vs other, low_depth, local/chromosome depth"
+  - site_summary.tsv: "per-site pooled counts, MAPQ fraction, mostly_mq_lt20 flag (pooled n_mq20/n_all < 0.5)"
+  - reproduction_check.tsv: "516 isolate-ends vs per_strain calls at_canon_mq20/at_canon_all"
+results_summary:
+  reproduction: "516/516 isolate-ends match calls.tsv (at_canon_mq20 and at_canon_all, caller canon_pos +-100 bp)"
+  low_depth_ends: "34 of 516"
+remap_1p2_extension:
+  issue_note: "Main follow-up: remap to nxOscTipu1.2, multi-copy resolution, I-L.2, CEZ-274, innermost cut. Read counts are detection, never thresholded."
+  code:
+    - path: scripts/popgen/site_usage_remap.py
+      md5: 585ba8ea747e3e1043865ed5aa326906
+      note: "Farm22: remap1p2 (pass 1 minimap2 -ax sr --secondary=yes -N 10; pass 2 -k19 -w10 for reads left unmapped), anchors, ownasm (flank landing, blastn site anchors, contig vs 1.2), compare1p1"
+    - path: scripts/popgen/site_usage_remap_summary.py
+      md5: c9c7444dd558eb8039a72060880e9b10
+      note: "local: python3 scripts/popgen/site_usage_remap_summary.py --raw <copy of Farm22 r1p2 + blast dirs>"
+  inputs:
+    - path: <Farm22>/nf_scratch/Oscheius_tipulae/popgen_6a/ref/nxOscTipu1.2.primary.fa
+    - path: results/UNFROZEN/popgen/break_motif_origin/cbm_hunt/inputs/genomes21.tsv
+      note: "own assemblies; CEW1 uses its 1.1 assembly; 21 isolates (CEZ-138, previously skipped for lack of Illumina, is included; its cohort verified_genome.fa)"
+    - path: results/UNFROZEN/popgen/break_motif_origin/relocation_tests/il_fam10/il_arrangement_by_isolate.tsv
+      note: "isolate classes for I-L.2 verdicts"
+  tools: "minimap2 2.28-r1209 and samtools via singularity (hifiasm_abpoa_minimap2_samtools_python-7a9feac98901a9ac.img); blastn 2.17.0 (nxf_singularity blast-2.17.0--d4fb881691596759.img); pysam 0.23.3 (host python3)"
+  parameters:
+    equal_best: "alignments whose AS equals the read's best AS; unique = single equal-best alignment (any MAPQ)"
+    anchors: "blastn megablast of each site's inner 1 kb flank vs the assembly, identity >= 0.97 (summary step), junction-side coordinate extrapolated; landing label = junction within 50 bp of an anchor"
+    i_l2_flank_score: "ungapped extension from the junction (+1/-3, X-drop 12, shift +-4 bp) vs the I-L.2 and X-L.1 inner 1 kb; like-I/X if score gap >= 6; I-L.2 and X-L.1 inner flanks are identical for the first 24 bp"
+  farm22_run:
+    dir: /lustre/scratch122/tol/teams/blaxter/users/pg17/nf_scratch/Oscheius_tipulae/break_matrix_illumina/site_usage (r1p2/, blast/)
+    execution: "head node, python3 driver run_remap.sh (~25 min total, minimap2 4 threads); no LSF job submitted because the yesterday queue had no per-user slots; for any rerun use bsub -q normal (queue policy changed after this run)"
+    blast: "blastn -task blastn -evalue 1e-5 -dust no site +-300 bp windows vs nxOscTipu1.2 -> blast/windows_vs_1p2.tsv"
+  outputs:
+    - remap_1p2/junctions_1p2.tsv: "21,621 reads: isolate, read, end, chrom, pos, orientation, mapq, primary_is_hit, site, n_equal_best, n_equal_best_healed, unique, candidate_sites, alt_hits, flank_len, AS, map_pass"
+    - remap_1p2/{remap_stats,site_isolate_counts_1p2,diff_1p1_vs_1p2,diff_1p1_vs_1p2_by_site,read_transitions_1p1_to_1p2,reads_gained_in_1p2,site_change_matrix_1p1_to_1p2,site_x_isolate_reads_changing_site,candidate_sets_by_isolate,candidate_sets_pooled}.tsv
+    - own_assembly/{read_landing,landing_summary_by_isolate_site,landing_summary_by_site,candidate_set_resolution,site_anchors_own,contig_map_vs_1p2}.tsv
+    - i_l2/{blast_site_windows_vs_1p2,i_l2_reads_by_isolate,i_l2_x_l1_flank_score,i_l2_flank_assignment_by_isolate,i_l2_flank_assignment_by_class,i_l2_own_assembly_landing_by_isolate}.tsv
+    - cez274/{reads_landing_all_sites,reads_landing_V-L,assembly_chromosome_ends_vs_1p2,assembly_end_blocks_vs_1p2,site_anchors_CEZ-274}.tsv
+    - innermost_cut_1p2.tsv
+  caveats:
+    - "Telomere reads come from the existing 1.1 telomere BAMs (-F 0x904): reads unmapped on 1.1 were not retained, so reads that map only on 1.2 are missing."
+    - "V-L.1/V-L.3 and FAM03/FAM10 copies are identical over a read length; ties are reported as candidate sets, not resolved."
+    - "In assemblies where the outward DNA is absent, flank landing cannot test the site (flank_unmapped / unanchored classes)."
+    - "site_summary.tsv no longer carries a >=5-reads isolate count; end_totals.tsv low_depth is descriptive only."
+somatic_end_extension:
+  issue_note: "Main round 3: calibrated somatic-end call, IV-L depth profile, CEZ-274 IV-L, FAM10 block catalogue, JU1796 I-L."
+  code:
+    - {path: scripts/popgen/site_usage_somatic_end.py, md5: 17cdae2e39eebfb3e6424a7b78611425, note: "local; NB calibration and walk; alpha 0.01 per candidate"}
+    - {path: scripts/popgen/site_usage_fam10_blocks.py, md5: 4e585d0945922b53b9609e0628e483fd, note: "anchors/merge/cez274 local; ont on Farm22 (pysam)"}
+    - {path: scripts/popgen/site_usage_depth_summary.py, md5: 5defb5dda95b7a9619bc7e68415b0936, note: "local; ratio matrices and summaries from <ISO>.windows.tsv"}
+    - {path: scripts/popgen/site_usage_depth_windows.py, md5: 88beccc2821981774996fac2f9017a91, note: "window tally used by the (unrun) full-genome LSF array"}
+    - {path: scripts/popgen/site_usage_depth.lsf.sh, md5: 229ecaa9f4ef0c073a8906f5be725f7e, note: "full-genome Illumina mapping array, never ran"}
+  lsf:
+    - "751744 su_depth[1-42], queue normal, 8 cores/16 GB: pending > 1 h, killed with bkill on Main's instruction; not resubmitted"
+    - "depth profiles were produced instead on the head node: regdepth.sh (region reference IV:20,001-55,000 + I:5,001-45,000 of nxOscTipu1.2, minimap2 -ax sr, samtools depth -Q 20/-Q 0, 1-kb windows), 3 parallel workers, ~4 h; Farm22 dir .../break_matrix_illumina/site_usage/depth_profile_region"
+  inputs:
+    - "remap_1p2/junctions_1p2.tsv, own_assembly/read_landing.tsv, i_l2/i_l2_x_l1_flank_score.tsv, per_strain/<ISO>.depth.tsv"
+    - "own assemblies' asm_vs_1p2 PAFs (Farm22 r1p2/own); ONT BAMs on own assemblies: .../issue353_cbm_hunt/ont_bam/<ISO>.ont.sorted.bam (CEW1 absent)"
+  parameters:
+    somatic_end: "NB mid-p lower tail, alpha 0.01, pooled k 37.9 in round 3 (35.25 with the 43-isolate panel); calibration ends I-R,II-L,II-R,III-L,III-R,IV-L,IV-R,V-R,X-R; site yields from canonical-site medians; V-L.1+V-L.3 merged"
+    fam10_blocks: "contig alignment blocks >= 1 kb (asm20 vs 1.2) overlapping the first 1.5 kb inward of V-L.4, V-L.2, IV-L.3 by >= 1 kb; at a chromosome end = within 100 kb of a contig end whose chromosome end is not internal"
+    ont_healed: "alignment boundary within 50 bp of the junction with a soft clip >= 20 bp whose 60 bp next to the junction contain (TTAGGC){3,} or (GCCTAA){3,}"
+  outputs:
+    - "somatic_end/somatic_end_calls.tsv (516), non_canonical_somatic_ends.tsv (36), calibration_by_isolate.tsv, site_yield.tsv"
+    - "somatic_end/fam10_blocks_by_end.tsv (63 blocks), fam10_anchor_list.tsv, fam10_ont_counts.tsv, CEZ-274_IV-L_evidence.tsv, CEZ-274_contig4_ont_healed_profile_200bp.tsv"
+    - "depth_profile/ratio_matrix_IV.tsv, ratio_matrix_I.tsv, iv_l1_and_i_l_depth_summary.tsv, low_depth_segments.tsv"
+  caveats:
+    - "Region-reference depth is inflated in repeat-rich inner windows (IV:40-45 kb); read ratios between isolates, not absolutes."
+    - "ONT counts for DF isolates may rely on a different assembly version than the Illumina flank landing (DF5103 I-L: 43 Illumina healed, 0 ONT healed, 7 spanning)."
+    - "Calls rely on counts that include tie-set reads; a zero-read candidate with p >= alpha is never called."
+round4_extension:
+  issue_note: "IV-L somatic ends of JU1094/JU178/JU177/JU2551/JU993; addendum on IV-L.3 reads and depth step."
+  code:
+    - {path: scripts/popgen/site_usage_ivl_round4.py, md5: 778851ac0ef887de6af3bce65b014d9f, note: "local: flank3, mates, step, alleles, clips, gw"}
+    - {path: scripts/popgen/site_usage_mates.py, md5: f0f81bb810d3a4580e0ae9144608c6bb, note: "Farm22: locate healed reads' pairs in the fastq by a 32-bp far-end flank seed (first attempt with a junction-end seed matched generic FAM10 reads and was discarded)"}
+    - {path: scripts/popgen/site_usage_alleles.py, md5: 52185c68326fd5cf7cd6ba02c05e3eff, note: "Farm22: spanning-read alleles at the IV-L.1/2/3 33-mers"}
+    - {path: scripts/popgen/site_usage_clips.py, md5: c0f3f74d41603ecb1c564e4bf3eda9c1, note: "Farm22: soft-clip clusters in IV windows; keep_telomeric mode for IV:39,650-39,950"}
+    - {path: scripts/popgen/site_usage_gw_junctions.py, md5: 535cb714bf66db3d183a7dc61e0acc18, note: "Farm22: genome-wide healed junction clusters from the 1.2 remap BAMs, 42 isolates"}
+    - {path: scripts/popgen/site_usage_fam10_inner_seqs.py, md5: 0e581597f49a41b865e1420440957a62, note: "Farm22: inner 400 bp of FAM10 blocks in assemblies"}
+  lsf: "none submitted; all steps ran on the head node (normal queue congested); array 751744 from round 3 was killed"
+  inputs: "slices IV:24,001-42,000 (alleles), IV:26,001-31,500 and IV:39,001-41,000 (clips) of nxOscTipu1.2; BBDuk k=25 hdist=1 (bbmap 39.10) then minimap2 -ax sr to the full 1.2 index"
+  caveats:
+    - "Spanning-read counts are small (somatic cuts sit inside the motif); absence is evidence only together with the clip data."
+    - "Depth profiles use the region reference (see round 3); relative, not absolute."
+    - "Mate analysis covers reads with flanks >= 58 bp (JU1094 14 of 43 pairs located with a unique seed)."
+    - "CEZ-138 mates/alleles/clips/genome-wide junction clusters were not run (round 4 covered the listed isolates; the genome-wide cluster table covers the 42 original telomere BAMs); CEZ-138 enters the somatic-end calls through the cez138_addition stages."
+round5_extension:
+  issue_note: "DF5110 assembly/ONT and the IV-L.1 clade (JU1094, JU178, JU177, JU2551, DF5110)."
+  code:
+    - {path: scripts/popgen/site_usage_round5.py, note: "local tables from Farm22 copies"}
+    - {path: scripts/popgen/site_usage_df5110_reads.py, note: "Farm22: reads mapped to the DF5110 assembly, counts at contig 4 1,570-1,600, breakpoint spanning, clips, contig 5/1 starts"}
+    - {path: scripts/popgen/site_usage_clip_in_df5110.py, note: "Farm22: clip sequences searched in DF5110 contig 4"}
+    - {path: scripts/popgen/site_usage_fam10_blocks.py, note: "ont --profile used for the DF5110 healed-clip profiles (contigs 1, 4, 5)"}
+  inputs:
+    - "DF5110 assembly: .../analysis/popgen_prototype_cbms/run_20261125_df_fix/per_isolate/DF5110/DF5110.verified_genome.fa; ONT: issue353_cbm_hunt/ont_bam/DF5110.ont.sorted.bam (contig names and lengths identical to the assembly)"
+    - "Illumina reads pulled with BBDuk k=25 hdist=1 on DF5110 contig 4 1-4,500, contig 5 1-4,000, contig 1 1-2,000, mapped with minimap2 -ax sr to the assembly"
+  lsf: "none; head node"
+  caveats:
+    - "Pull efficiency 0.73 (healed reads at DF5110 contig 1 start versus the 1.2 remap, four isolates) scales the expectation for the DF5110-arrangement counts."
+    - "Clip matching uses one 28-mer per clip; ONT healed positions use clips >= 20 bp with (TTAGGC){3,} or (GCCTAA){3,}."
+round6_extension:
+  issue_note: "calibrated table updated with the DF5110 IV-L.1 arrangement and DF5110 V-L; reasons for not-located ends."
+  code:
+    - {path: scripts/popgen/site_usage_somatic_end.py, md5: 4cc7aaa452c872d0ab1386a1d681e3c8, note: "EXTRA counts from ivl_round5/telo_df5110_counts.tsv; reason rules; totals by end"}
+    - {path: scripts/popgen/site_usage_df5110_reads.py, note: "reused on telo_reads.fa of the 43 isolates (minimap2 -ax sr -N 5 to the DF5110 assembly index), Farm22 df5110reads/telo/"}
+  inputs: "r1p2/<ISO>.telo_reads.fa (telomere reads from the 1.1 BAMs); DF5110 assembly index df5110reads/asm.mmi"
+  outputs: "somatic_end/{somatic_end_calls,somatic_end_calls_v1_round3,somatic_end_totals_by_end,not_located_ends_with_reason}.tsv; ivl_round5/telo_df5110_counts.tsv"
+  lsf: "none; head node"
+  caveats:
+    - "Pull efficiency 0.72 is estimated on the four carriers with I-L.1 and applied to all isolates."
+    - "Reasons are rule-based: relocation (section J healed block at the end), I-L arrangement class (il_fam10), III-L-lacking panel (relocation_iiil_shortreads.py), non-site cluster, depleted canonical, expected count < 15."
+    - "Telomere reads come from the 1.1 BAMs (reads unmapped on 1.1 absent), so counts at contig 4 1,570-1,600 are lower bounds."
+cez138_addition:
+  issue_note: "CEZ-138 Illumina dataset CEZ-138_SRR24686406_wgs (SRR24686406) was registered after the 42-isolate run; panel = 43 isolates, 516 isolate-ends. Same pipeline, same parameters; no caller logic changed."
+  inputs:
+    - "reads: /lustre/scratch122/tol/teams/blaxter/users/pg17/tol_nematodes/Oscheius_tipulae/genomic_data/CEZ-138/illumina/SRR24686406_{1,2}.fastq.gz"
+    - "scripts/popgen/break_matrix_strains42.txt: CEZ-138 appended as line 43 (file name kept: it is read by every site_usage_* script)"
+    - "own assembly (genomes21.tsv, idx 9): .../analysis/popgen_prototype_cbms/run_20261119T195008Z_cohort/per_isolate/CEZ-138/CEZ-138.verified_genome.fa; ONT BAM issue353_cbm_hunt/ont_bam/CEZ-138.ont.sorted.bam"
+  code:
+    - {path: scripts/popgen/run_break_matrix_illumina.sh, md5: 3335d715adb5f0f8294881e6e1149014, note: "stage 1; REUSE directory made overridable (REUSE=/nonexistent for CEZ-138, whose t6_t7b_rerun BAM is ONT-derived: telo.fa mean read length 13.6 kb)"}
+    - {path: scripts/popgen/site_usage_cez138.sh, md5: 085f4458dde25bae79fa072d7b2d8093, note: "remap1p2, ownasm, compare1p1 (site_usage_remap.py unchanged) and DF5110-assembly telomere-read mapping for CEZ-138"}
+    - {path: scripts/popgen/site_usage_fam10_blocks.py, md5: 4e585d0945922b53b9609e0628e483fd, note: "anchors on all 21 PAFs (+1 block, CEZ-138 contig 5 V-L.2), ont for the CEZ-138 anchor only (Farm22 head node, pysam), merge"}
+    - {path: scripts/popgen/site_usage_depth_summary.py, md5: 5defb5dda95b7a9619bc7e68415b0936, note: "rerun for 43; the HEAD tables carried the round-3 IV-L calls, the rerun uses the round-6 table: IV-L.1 reads and IV-L somatic end of DF5110, JU178, JU177, JU2551, JU1094 differ from the previous file for that reason"}
+  lsf:
+    - "945091[43] bmx138, queue normal, 8 cores/16 GB, DONE: stage 1 for CEZ-138 (telomere BAM vs nxOscTipu1.1, calls, local depth)"
+    - "946223 su_cez138, queue normal, 4 cores/16 GB, DONE: remap to 1.2, own-assembly landing, compare1p1, DF5110-assembly telomere mapping"
+    - "946312 su_regdepth138, queue normal, 4 cores/16 GB, DONE: region-reference depth windows (regdepth.sh CEZ-138)"
+    - "head node: site_usage_matrix.py extract (43 BAMs), site_usage_fam10_blocks.py ont (CEZ-138 anchor)"
+  rerun_order: "extract (Farm22) -> site_usage_matrix.py build -> site_usage_remap_summary.py --raw <Farm22 r1p2+blast copy> -> site_usage_fam10_blocks.py anchors, ont (CEZ-138), merge -> telo_df5110_counts.tsv row for CEZ-138 (pivot of df5110reads/telo/CEZ-138.tsv) -> site_usage_somatic_end.py -> site_usage_depth_summary.py --dir <depth_profile_region copy>"
+  outputs:
+    - "break_matrix_illumina/per_strain/CEZ-138.{calls,depth}.tsv; matrix_42x12.tsv and summary.tsv of break_matrix_illumina are the frozen 42-isolate #337 tables, not regenerated (other analyses read them)"
+    - "all site_usage_matrix tables regenerated for 43 isolates; the rows of the 42 original isolates are unchanged in junctions_raw, long/wide tables, end_totals, remap_1p2, own_assembly, innermost_cut and the depth ratio matrices"
+    - "somatic_end/ivl_round5/telo_df5110_counts.tsv: CEZ-138 row (all 0)"
+  results_summary:
+    somatic_end_calls_CEZ-138: "10 canonical (I-R, II-L, II-R, III-L, III-R, IV-L, IV-R, V-R, X-L, X-R), I-L and V-L not located"
+    panel_516: "475 canonical + 5 canonical-with-rearranged-retained-side = 480 canonical-site (was 470 of 504); 1 non-canonical known site; 1 DF5110 V-L type segment; 34 not located (was 32); 36 non-canonical or not located (was 34)"
+    other_42_isolates: "no change in end, class, status or counts; rate_a <= 0.24 % shift and proportional changes of expected counts and p-values from the refit (k 35.29 -> 35.25); one non_site_cluster_consistent flag flips on rounding (PS320 IV-L, p 0.0100 -> 0.0099, not located either way)"
+    remap: "21,776 healed reads on 1.2 (was 21,621; CEZ-138 155); 1.1 healed 21,587 transitions rows; I-L.2 reads 447 in 42 isolates"
+    low_depth_ends: "34 of 516"
