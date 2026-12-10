@@ -19,7 +19,7 @@ set -euo pipefail
 S=/lustre/scratch122/tol/teams/blaxter/users/pg17/nf_scratch/Oscheius_tipulae
 D=$S/popgen_6a/cbm_variant_table
 GEN=$S/issue353_cbm_hunt/genomes21.tsv
-MEME=/lustre/scratch122/tol/teams/blaxter/users/pg17/workflows/PDE_origin/configs/motifs/nxOscTipu1.2.cbm_hit_r25.meme
+MEME=/lustre/scratch122/tol/teams/blaxter/users/pg17/workflows/otipulae-break-site-evolution/configs/motifs/nxOscTipu1.2.cbm_hit_r25.meme
 CEW1_FA=$S/popgen_6a/ref/nxOscTipu1.2.primary.fa
 SIF=/lustre/scratch122/tol/teams/blaxter/users/pg17/singularity_cache/community.wave.seqera.io-library-samtools_minimap2_python-c9b2a6b2ba2d6d79.img
 X=(singularity exec --cleanenv -B /lustre "$SIF")

@@ -9,8 +9,8 @@ set -euo pipefail
 
 # Submit committed recipe on stdin; RUN_ID is required.
 # Array index 1=CEW1, 2=CEW1_SYNTH_TRIM, 3=DF5062, 4=CEZ-274, 5=CEZ-119.
-#   RUN_ID=run_... bsub -J "otip_proto_cbm[1-5]" < "$WF/PDE_origin/scripts/popgen/run_prototype_cbms.sh"
-source "${WF:?}/PDE_origin/scripts/ops/run_provenance.sh"
+#   RUN_ID=run_... bsub -J "otip_proto_cbm[1-5]" < "$WF/otipulae-break-site-evolution/scripts/popgen/run_prototype_cbms.sh"
+source "${WF:?}/otipulae-break-site-evolution/scripts/ops/run_provenance.sh"
 prov_start scripts/popgen/run_prototype_cbms.sh
 
 : "${RUN_ID:?Set RUN_ID}"

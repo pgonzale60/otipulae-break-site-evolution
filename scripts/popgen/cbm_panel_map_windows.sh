@@ -9,7 +9,7 @@ set -euo pipefail
 S=$SCRATCH/Oscheius_tipulae/cbmdiscovery_stage1
 R=$S/results/Oscheius_tipulae/nxOscTipu1/analysis/cbmdiscovery
 REF=$SCRATCH/Oscheius_tipulae/popgen_6a/ref/nxOscTipu1.2.primary.fa
-GENOMES=$WF/PDE_origin/results/UNFROZEN/popgen/break_motif_origin/cbm_hunt/inputs/genomes21.tsv
+GENOMES=$WF/otipulae-break-site-evolution/results/UNFROZEN/popgen/break_motif_origin/cbm_hunt/inputs/genomes21.tsv
 OUT=$S/site_map
 SIF=/software/treeoflife/shpc/0.1.26/container_base/quay.io/biocontainers/minimap2/2.28--he4a0461_1/quay.io-biocontainers-minimap2-2.28--he4a0461_1-sha256:c97a8030f7ef3112e4dac6ace59af9931aec0386725e3c3f3ec30abcda804bd9.sif
 MM="singularity exec -B /lustre $SIF minimap2"

@@ -1,0 +1,15 @@
+orthogroup	grs_genes	ends	ends_list	cew1_total	n_species	c_elegans_present	top_domains	old_og_replaces	median_peak_tpm	n_lt_1_tpm	median_anti_22g_rpk	n_outward	frac_outward
+OG0001161	19	11/12	I-L,I-R,II-R,III-L,III-R,IV-L,IV-R,V-L,V-R,X-L,X-R	21	11	n	PF00097:Zinc finger, C3HC4 type (RING finger) (1)	OG0000641	0.78	13	217.6	19	1.0
+UNASSIGNED	14	5/12	II-L,II-R,III-R,X-L,X-R	1	1	n	None	OG0000012, OG0000814, OG0026292, UNASSIGNED	16.43	1	29.4	9	0.643
+OG0000081	12	6/12	I-R,II-L,III-R,IV-L,V-R,X-R	16	21	n	PF20209:Domain of unknown function (DUF6570) (5), PF05970:PIF1-like helicase (4)	OG0000078	74.0	0	20.5	12	1.0
+OG0000007	6	2/12	III-R,X-R	43	25	y	PF14214:Helitron helicase-like domain at N-terminus (3), PF05970:PIF1-like helicase (2)	OG0000012, OG0000013, OG0000641	2.84	1	158.4	4	0.667
+OG0014255	6	5/12	I-R,II-R,IV-L,V-R,X-R	6	1	n	None	OG0012909	1.86	2	4.0	0	0.0
+OG0010205	4	4/12	I-L,III-R,V-R,X-R	4	4	n	None	OG0000641	1.15	1	28.7	4	1.0
+OG0000811	3	2/12	III-R,X-R	5	31	y	PF00134:Cyclin, N-terminal domain (2), PF02984:Cyclin, C-terminal domain (2)	OG0000831	34.73	0	199.4	3	1.0
+OG0004041	3	2/12	III-R,X-R	5	29	n	PF00856:SET domain (1)	OG0003978	27.25	0	51.5	0	0.0
+OG0019620	3	3/12	IV-L,V-R,X-R	3	1	n	None	OG0000641	1.11	0	0.0	3	1.0
+OG0000069	2	2/12	II-L,X-R	20	13	n	PF12762:ISXO2-like transposase domain (1)	OG0000057	13.91	0	898.4	1	0.5
+OG0014182	2	2/12	X-L,X-R	2	3	n	None	OG0011184	1.31	1	34.1	2	1.0
+OG0004035	2	1/12	X-R	3	31	y	None	OG0004355	8.68	0	31.4	2	1.0
+OG0001192	2	1/12	X-R	4	31	y	PF00454:Phosphatidylinositol 3- and 4-kinase (1)	OG0001057	14.69	0	9.4	2	1.0
+OG0013160	2	1/12	X-L	2	4	n	None	OG0018418	0.67	1	0.0	2	1.0

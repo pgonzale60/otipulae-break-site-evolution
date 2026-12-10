@@ -4,7 +4,7 @@
 #BSUB -M 16000
 #BSUB -R "select[mem>16000] rusage[mem=16000] span[hosts=1]"
 set -euo pipefail
-source "${WF:?}/PDE_origin/scripts/ops/run_provenance.sh"
+source "${WF:?}/otipulae-break-site-evolution/scripts/ops/run_provenance.sh"
 prov_start scripts/popgen/run_p2c_haplotype_remap.sh
 : "${RUN_ID:?Set RUN_ID}"
 : "${LSB_JOBINDEX:?Submit the strain indices 1..42}"

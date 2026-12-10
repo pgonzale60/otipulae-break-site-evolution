@@ -20,7 +20,7 @@ from pathlib import Path
 from Bio import SeqIO
 
 WORK = Path("/tmp/t5_src")
-REPO = Path("/Users/pgonzale60/Documents/research/PDE_origin")
+REPO = Path(__file__).resolve().parents[2]
 OUT = Path("results/UNFROZEN/gene_family_context/helitron_2021_relation")
 LIB = REPO / "results/UNFROZEN/popgen/break_motif_origin/grs_character/te/inputs/earlgrey_combined_library.fasta"
 DOMAINS = OUT / "repo_11506_t_interpro_domains.tsv"

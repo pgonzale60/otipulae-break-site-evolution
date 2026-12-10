@@ -14,7 +14,7 @@ from Bio import SeqIO
 
 OUT = Path("results/UNFROZEN/gene_family_context/helitron_2021_relation")
 WORK = Path("/tmp/t5_src")
-REPO = Path("/Users/pgonzale60/Documents/research/PDE_origin")
+REPO = Path(__file__).resolve().parents[2]
 LIB = REPO / "results/UNFROZEN/popgen/break_motif_origin/grs_character/te/inputs/earlgrey_combined_library.fasta"
 REP_AA = REPO / "results/UNFROZEN/popgen/break_motif_origin/grs_character/te/inputs/representative.aa"
 OG_FAA = WORK / "og_members.faa"

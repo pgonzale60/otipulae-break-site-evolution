@@ -9,8 +9,8 @@ set -euo pipefail
 
 # Submit committed recipe on stdin; RUN_ID is required.
 # Array index 1 = CEW1 control; 2..21 = 20 O. tipulae PRJNA974388 INSDC isolates.
-#   RUN_ID=run_... bsub -J "otip_insdc_diag[1-21]%12" < "$WF/PDE_origin/scripts/popgen/run_insdc_end_diagnosis.sh"
-source "${WF:?}/PDE_origin/scripts/ops/run_provenance.sh"
+#   RUN_ID=run_... bsub -J "otip_insdc_diag[1-21]%12" < "$WF/otipulae-break-site-evolution/scripts/popgen/run_insdc_end_diagnosis.sh"
+source "${WF:?}/otipulae-break-site-evolution/scripts/ops/run_provenance.sh"
 prov_start scripts/popgen/run_insdc_end_diagnosis.sh
 
 : "${RUN_ID:?Set RUN_ID}"

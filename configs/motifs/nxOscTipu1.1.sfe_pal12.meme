@@ -1,0 +1,273 @@
+********************************************************************************
+MEME - Motif discovery tool
+********************************************************************************
+MEME version 5.5.9 (Release date: Fri Nov 21 15:33:51 2025 -0800)
+
+For further information on how to interpret these results please access https://meme-suite.org/meme.
+To get a copy of the MEME Suite software please access https://meme-suite.org.
+
+********************************************************************************
+
+
+********************************************************************************
+REFERENCE
+********************************************************************************
+If you use this program in your research, please cite:
+
+Timothy L. Bailey and Charles Elkan,
+"Fitting a mixture model by expectation maximization to
+discover motifs in biopolymers",
+Proceedings of the Second International Conference on Intelligent Systems
+for Molecular Biology, pp. 28-36, AAAI Press, Menlo Park, California, 1994.
+********************************************************************************
+
+
+********************************************************************************
+TRAINING SET
+********************************************************************************
+PRIMARY SEQUENCES= /lustre/scratch122/tol/teams/blaxter/users/pg17/pde_workbench/experiments/meme_parameter_grid/nxOscTipu1.1.pde_border_flanks_25bp.fasta
+CONTROL SEQUENCES= --none--
+ALPHABET= ACGT
+Sequence name            Weight Length  Sequence name            Weight Length  
+-------------            ------ ------  -------------            ------ ------  
+Type:S2G;breakpoint_wind 1.0000     50  Type:S2G;breakpoint_wind 1.0000     50  
+Type:S2G;breakpoint_wind 1.0000     50  Type:S2G;breakpoint_wind 1.0000     50  
+Type:S2G;breakpoint_wind 1.0000     50  Type:S2G;breakpoint_wind 1.0000     50  
+Type:S2G;breakpoint_wind 1.0000     50  Type:S2G;breakpoint_wind 1.0000     50  
+Type:S2G;breakpoint_wind 1.0000     50  Type:S2G;breakpoint_wind 1.0000     50  
+Type:S2G;breakpoint_wind 1.0000     50  Type:S2G;breakpoint_wind 1.0000     50  
+********************************************************************************
+
+********************************************************************************
+COMMAND LINE SUMMARY
+********************************************************************************
+This information can also be useful in the event you wish to report a
+problem with the MEME software.
+
+command: meme /lustre/scratch122/tol/teams/blaxter/users/pg17/pde_workbench/experiments/meme_parameter_grid/nxOscTipu1.1.pde_border_flanks_25bp.fasta -dna -nmotifs 1 -mod oops -pal -minw 26 -maxw 32 -oc /lustre/scratch122/tol/teams/blaxter/users/pg17/pde_workbench/experiments/meme_parameter_grid/FINAL_TOP_SCORING_MEME_SFE_REVCOMP/nxOscTipu1.1_meme_out 
+
+model:  mod=          oops    nmotifs=         1    evt=           inf
+objective function:           em=       E-value of product of p-values
+                              starts=   E-value of product of p-values
+strands: +
+width:  minw=           26    maxw=           32
+nsites: minsites=       12    maxsites=       12    wnsites=       0.8
+theta:  spmap=         uni    spfuzz=        0.5
+em:     prior=   dirichlet    b=            0.01    maxiter=        50
+        distance=    1e-05
+trim:   wg=             11    ws=              1    endgaps=       yes
+data:   n=             600    N=              12
+sample: seed=            0    hsfrac=          0
+        searchsize=    600    norand=         no    csites=       1000
+Letter frequencies in dataset:
+A 0.275 C 0.212 G 0.228 T 0.285 
+Background letter frequencies (from file dataset with add-one prior applied):
+A 0.275 C 0.212 G 0.228 T 0.285 
+Background model order: 0
+********************************************************************************
+
+
+********************************************************************************
+MOTIF TTTDGGYTTGGGCTNAGCCCAARCCHAAA MEME-1	width =  29  sites =  12  llr = 266  E-value = 1.9e-052
+********************************************************************************
+--------------------------------------------------------------------------------
+	Motif TTTDGGYTTGGGCTNAGCCCAARCCHAAA MEME-1 Description
+--------------------------------------------------------------------------------
+Simplified        A  2::4:::1:1::::37:::2775::27a7
+pos.-specific     C  :::::13122:1a22::9a51:19a42::
+probability       G  ::34a91:15a9::22a1:22131:::::
+matrix            T  7a72::5872:::73::::1:1:::4::2
+
+         bits    2.2             *   *            
+                 2.0             *   * *     *    
+                 1.8     *     * *   ***    **    
+                 1.6  *  **    ***   ***    **  * 
+Relative         1.3  *  **    ***   ***    **  * 
+Entropy          1.1  *  **    **** ****    **  * 
+(32.0 bits)      0.9  ** **    **** ****    ** ** 
+                 0.7 *** ** ** **** **** ** ** ***
+                 0.4 *** ***** **** **** ***** ***
+                 0.2 ************** **************
+                 0.0 -----------------------------
+
+Multilevel           TTTAGGTTTGGGCTTAGCCCAAACCCAAA
+consensus            A GG  C CT   CAG   AG G  TC T
+sequence                T          G          A   
+                                   C              
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif TTTDGGYTTGGGCTNAGCCCAARCCHAAA MEME-1 sites sorted by position p-value
+--------------------------------------------------------------------------------
+Sequence name             Start   P-value                        Site           
+-------------             ----- ---------            -----------------------------
+Type:S2G;breakpoint_wind     13  1.79e-13 AGCACAGTTT TTGGGGTTTGGGCCCGGCCAAAGCCCAAA GTCCCCAAA 
+Type:S2G;breakpoint_wind     11  2.65e-13 AACTTTGGAC TTTCGGCTTGGGCTAAGCCGAAACCAAAA TATTGTGTTG
+Type:S2G;breakpoint_wind     11  5.62e-13 GACACATTTT TTTAGGTTTGGGCTCGGCCGCAGCCAAAA TCAAAACACA
+Type:S2G;breakpoint_wind      7  2.76e-12     ATTTTT TTGAGGCTTGGGCTTAGGCCAAAGCCCAA AGTCCGCCTG
+Type:S2G;breakpoint_wind      6  6.29e-12      AATTT TTGAGGTTTGGGCTTAGGCCGAAGCCCAA CTACTATTGG
+Type:S2G;breakpoint_wind      7  7.66e-12     TATTTT TTTAGGTTTGGGCTTAGGCCGTAGCCAAA ATCAAAACAC
+Type:S2G;breakpoint_wind      9  7.66e-12   AGGATATA ATTGGGTGCGGGCCTAGCCAAAGCCCAAA CAAACTAGGC
+Type:S2G;breakpoint_wind     11  6.02e-11 TGCATTTTTG TTGTGGTATTGGCTGAGCCGCAGCCTAAT GAGGGGCACA
+Type:S2G;breakpoint_wind     11  1.06e-10 GGCCATATAT ATAAGGGTTGGGCTAAGCCTATACCTAAA CTTTATTTTT
+Type:S2G;breakpoint_wind     13  3.45e-10 GTATGATAAA GTTAGGCCGAGGCCGAGCCCAAACCAAAT AACTTTGTT 
+Type:S2G;breakpoint_wind     12  3.14e-09 AAAACGTTTA CTTAGGTTCAGGCTGAGCCAAATCCAAGT CCAAACCTCA
+Type:S2G;breakpoint_wind     13  4.15e-09 ATGCGTGTTA TTTGTGGCTTAGCCAAGCCGGAGCCCAAA CTTTTTTCT 
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif TTTDGGYTTGGGCTNAGCCCAARCCHAAA MEME-1 block diagrams
+--------------------------------------------------------------------------------
+SEQUENCE NAME            POSITION P-VALUE  MOTIF DIAGRAM
+-------------            ----------------  -------------
+Type:S2G;breakpoint_wind          1.8e-13  12_[+1]_9
+Type:S2G;breakpoint_wind          2.7e-13  10_[+1]_11
+Type:S2G;breakpoint_wind          5.6e-13  10_[+1]_11
+Type:S2G;breakpoint_wind          2.8e-12  6_[+1]_15
+Type:S2G;breakpoint_wind          6.3e-12  5_[+1]_16
+Type:S2G;breakpoint_wind          7.7e-12  6_[+1]_15
+Type:S2G;breakpoint_wind          7.7e-12  8_[+1]_13
+Type:S2G;breakpoint_wind            6e-11  10_[+1]_11
+Type:S2G;breakpoint_wind          1.1e-10  10_[+1]_11
+Type:S2G;breakpoint_wind          3.5e-10  12_[+1]_9
+Type:S2G;breakpoint_wind          3.1e-09  11_[+1]_10
+Type:S2G;breakpoint_wind          4.1e-09  12_[+1]_9
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif TTTDGGYTTGGGCTNAGCCCAARCCHAAA MEME-1 in BLOCKS format
+--------------------------------------------------------------------------------
+BL   MOTIF TTTDGGYTTGGGCTNAGCCCAARCCHAAA width=29 seqs=12
+Type:S2G;breakpoint_wind (   13) TTGGGGTTTGGGCCCGGCCAAAGCCCAAA  1 
+Type:S2G;breakpoint_wind (   11) TTTCGGCTTGGGCTAAGCCGAAACCAAAA  1 
+Type:S2G;breakpoint_wind (   11) TTTAGGTTTGGGCTCGGCCGCAGCCAAAA  1 
+Type:S2G;breakpoint_wind (    7) TTGAGGCTTGGGCTTAGGCCAAAGCCCAA  1 
+Type:S2G;breakpoint_wind (    6) TTGAGGTTTGGGCTTAGGCCGAAGCCCAA  1 
+Type:S2G;breakpoint_wind (    7) TTTAGGTTTGGGCTTAGGCCGTAGCCAAA  1 
+Type:S2G;breakpoint_wind (    9) ATTGGGTGCGGGCCTAGCCAAAGCCCAAA  1 
+Type:S2G;breakpoint_wind (   11) TTGTGGTATTGGCTGAGCCGCAGCCTAAT  1 
+Type:S2G;breakpoint_wind (   11) ATAAGGGTTGGGCTAAGCCTATACCTAAA  1 
+Type:S2G;breakpoint_wind (   13) GTTAGGCCGAGGCCGAGCCCAAACCAAAT  1 
+Type:S2G;breakpoint_wind (   12) CTTAGGTTCAGGCTGAGCCAAATCCAAGT  1 
+Type:S2G;breakpoint_wind (   13) TTTGTGGCTTAGCCAAGCCGGAGCCCAAA  1 
+//
+
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif TTTDGGYTTGGGCTNAGCCCAARCCHAAA MEME-1 position-specific scoring matrix
+--------------------------------------------------------------------------------
+log-odds matrix: alength= 4 w= 29 n= 264 bayes= 4.39232 E= 1.9e-052 
+   -40   -234   -245    131 
+ -1020   -234  -1028    175 
+  -271  -1017     13    131 
+    45   -234     71    -45 
+ -1020  -1017    207   -277 
+ -1020    -76    194  -1026 
+  -271     65   -145     93 
+  -114   -134   -245    140 
+ -1020     -2    -87    123 
+  -114    -35    113    -45 
+  -271  -1017    207  -1026 
+ -1020    -76    194  -1026 
+ -1020    224  -1028  -1026 
+ -1021     24  -1030    140 
+     9     -2    -13      3 
+   145  -1018     13  -1026 
+ -1021  -1018    213  -1026 
+ -1021    204    -87  -1026 
+ -1021    218  -1029   -277 
+   -40    124    -45   -119 
+   128    -76    -13  -1026 
+   145   -234   -145   -119 
+    98   -134     54   -277 
+ -1021    204    -87  -1026 
+  -271    218  -1029  -1026 
+   -40     82   -245     40 
+   137     24  -1029   -277 
+   180  -1018   -245  -1026 
+   137   -234   -245    -45 
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif TTTDGGYTTGGGCTNAGCCCAARCCHAAA MEME-1 position-specific probability matrix
+--------------------------------------------------------------------------------
+letter-probability matrix: alength= 4 w= 29 nsites= 12 E= 1.9e-052 
+ 0.208333  0.041667  0.041667  0.708333 
+ 0.000000  0.041667  0.000000  0.958333 
+ 0.041667  0.000000  0.250000  0.708333 
+ 0.375000  0.041667  0.375000  0.208333 
+ 0.000000  0.000000  0.958333  0.041667 
+ 0.000000  0.125000  0.875000  0.000000 
+ 0.041667  0.333333  0.083333  0.541667 
+ 0.125000  0.083333  0.041667  0.750000 
+ 0.000000  0.208333  0.125000  0.666667 
+ 0.125000  0.166667  0.500000  0.208333 
+ 0.041667  0.000000  0.958333  0.000000 
+ 0.000000  0.125000  0.875000  0.000000 
+ 0.000000  1.000000  0.000000  0.000000 
+ 0.000000  0.249998  0.000000  0.749998 
+ 0.291665  0.208332  0.208333  0.291666 
+ 0.749999  0.000000  0.249999  0.000000 
+ 0.000000  0.000000  0.999999  0.000000 
+ 0.000000  0.874999  0.124999  0.000000 
+ 0.000000  0.958332  0.000000  0.041666 
+ 0.208332  0.499999  0.166666  0.124999 
+ 0.666666  0.124999  0.208332  0.000000 
+ 0.749999  0.041666  0.083332  0.124999 
+ 0.541666  0.083332  0.333332  0.041666 
+ 0.000000  0.874999  0.124999  0.000000 
+ 0.041666  0.958332  0.000000  0.000000 
+ 0.208332  0.374999  0.041666  0.374999 
+ 0.708332  0.249999  0.000000  0.041666 
+ 0.958332  0.000000  0.041666  0.000000 
+ 0.708332  0.041666  0.041666  0.208332 
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif TTTDGGYTTGGGCTNAGCCCAARCCHAAA MEME-1 regular expression
+--------------------------------------------------------------------------------
+[TA]T[TG][AGT]GG[TC]T[TC][GT]GGC[TC][TAGC][AG]GCC[CA][AG]A[AG]CC[CTA][AC]A[AT]
+--------------------------------------------------------------------------------
+
+
+
+
+Time  0.03 secs.
+
+********************************************************************************
+
+
+********************************************************************************
+SUMMARY OF MOTIFS
+********************************************************************************
+
+--------------------------------------------------------------------------------
+	Combined block diagrams: non-overlapping sites with p-value < 0.0001
+--------------------------------------------------------------------------------
+SEQUENCE NAME            COMBINED P-VALUE  MOTIF DIAGRAM
+-------------            ----------------  -------------
+Type:S2G;breakpoint_wind         1.24e-11  10_[+1(5.62e-13)]_11
+Type:S2G;breakpoint_wind         3.94e-12  12_[+1(1.79e-13)]_9
+Type:S2G;breakpoint_wind         5.83e-12  10_[+1(2.65e-13)]_11
+Type:S2G;breakpoint_wind         7.60e-09  12_[+1(3.45e-10)]_9
+Type:S2G;breakpoint_wind         1.33e-09  10_[+1(6.02e-11)]_11
+Type:S2G;breakpoint_wind         6.07e-11  6_[+1(2.76e-12)]_15
+Type:S2G;breakpoint_wind         2.32e-09  10_[+1(1.06e-10)]_11
+Type:S2G;breakpoint_wind         1.69e-10  8_[+1(7.66e-12)]_13
+Type:S2G;breakpoint_wind         1.38e-10  5_[+1(6.29e-12)]_16
+Type:S2G;breakpoint_wind         1.69e-10  6_[+1(7.66e-12)]_15
+Type:S2G;breakpoint_wind         9.12e-08  12_[+1(4.15e-09)]_9
+Type:S2G;breakpoint_wind         6.90e-08  11_[+1(3.14e-09)]_10
+--------------------------------------------------------------------------------
+
+********************************************************************************
+
+
+********************************************************************************
+Stopped because requested number of motifs (1) found.
+********************************************************************************
+
+CPU: farm22-head1
+
+********************************************************************************

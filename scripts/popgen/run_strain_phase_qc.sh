@@ -4,7 +4,7 @@
 #BSUB -M 4000
 #BSUB -R "select[mem>4000] rusage[mem=4000] span[hosts=1]"
 set -euo pipefail
-source "${WF:?}/PDE_origin/scripts/ops/run_provenance.sh"
+source "${WF:?}/otipulae-break-site-evolution/scripts/ops/run_provenance.sh"
 prov_start scripts/popgen/run_strain_phase_qc.sh
 : "${RUN_ID:?Set RUN_ID}"
 : "${RECON_RUN_ID:?Set RECON_RUN_ID}"

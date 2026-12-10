@@ -64,8 +64,8 @@ Diagnoses all 12 chromosome ends across the 20 *Oscheius tipulae* `PRJNA974388` 
 
 ### How to run
 ```bash
-# On Farm22 (after deploying dev to $WF/PDE_origin):
-RUN_ID=run_YYYYMMDDTHHMMSSZ bsub -J "otip_insdc_diag[1-21]%12" < "$WF/PDE_origin/scripts/popgen/run_insdc_end_diagnosis.sh"
+# On Farm22 (after deploying dev to $WF/otipulae-break-site-evolution):
+RUN_ID=run_YYYYMMDDTHHMMSSZ bsub -J "otip_insdc_diag[1-21]%12" < "$WF/otipulae-break-site-evolution/scripts/popgen/run_insdc_end_diagnosis.sh"
 
 # Local summary after collecting per_assembly outputs into raw/:
 .venv/bin/python scripts/popgen/summarize_insdc_diagnosis.py \
@@ -106,13 +106,13 @@ Accepted joins are represented by Ns and the reads are remapped to the scaffold 
 
 ### How to run
 ```bash
-# On Farm22 (after deploying dev to $WF/PDE_origin):
-RUN_ID=run_YYYYMMDDTHHMMSSZ bsub -J "otip_proto_cbm[1-5]" < "$WF/PDE_origin/scripts/popgen/run_prototype_cbms.sh"
+# On Farm22 (after deploying dev to $WF/otipulae-break-site-evolution):
+RUN_ID=run_YYYYMMDDTHHMMSSZ bsub -J "otip_proto_cbm[1-5]" < "$WF/otipulae-break-site-evolution/scripts/popgen/run_prototype_cbms.sh"
 
 # Full registered panel in Phase 1 order, including the biological CEW1 reference
-recipe="$WF/PDE_origin/scripts/popgen/run_prototype_cbms.sh"
-targets=$(python3 "$WF/PDE_origin/scripts/popgen/reconstruct_prototype_cbms.py" list-prototype-targets \
-  --registry "$WF/PDE_origin/registry/taxa/Oscheius_tipulae.json" --cohort --no-header | wc -l | tr -d ' ')
+recipe="$WF/otipulae-break-site-evolution/scripts/popgen/run_prototype_cbms.sh"
+targets=$(python3 "$WF/otipulae-break-site-evolution/scripts/popgen/reconstruct_prototype_cbms.py" list-prototype-targets \
+  --registry "$WF/otipulae-break-site-evolution/registry/taxa/Oscheius_tipulae.json" --cohort --no-header | wc -l | tr -d ' ')
 PANEL=cohort RUN_ID=run_YYYYMMDDTHHMMSSZ bsub -J "otip_cohort_cbm[1-${targets}]%6" < "$recipe"
 
 # Local summary after collecting per_isolate outputs:
@@ -135,7 +135,7 @@ Each strain publishes both indexed VCFs, WhatsHap statistics and block intervals
 
 ```bash
 # Farm22, with the Clair3 v1.2.0 image staged in the Farm22 container cache
-repo="$WF/PDE_origin"
+repo="$WF/otipulae-break-site-evolution"
 n=$(python3 "$repo/scripts/popgen/diagnose_insdc_ends.py" list-targets \
   --registry "$repo/registry/taxa/Oscheius_tipulae.json" --no-header | wc -l | tr -d ' ')
 RUN_ID=run_YYYYMMDDTHHMMSSZ RECON_RUN_ID=run_YYYYMMDDTHHMMSSZ_cohort \

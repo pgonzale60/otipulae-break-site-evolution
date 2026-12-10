@@ -56,10 +56,6 @@ ENDSEQ_LOCI_REL = (
     "results/UNFROZEN/popgen/break_motif_origin/figure_inputs/endseq_peaks/"
     "endseq_nxOscTipu1.2.loci.tsv"
 )
-PER_END_GRS_REL = (
-    "results/UNFROZEN/popgen/break_motif_origin/figure_inputs/cbs_instability/"
-    "per_end_grs_flank_all.tsv"
-)
 
 SITE_SCORES_REL = "results/UNFROZEN/popgen/break_motif_origin/min_substitutions/site_scores.tsv"
 TOP_SCORES_REL = "results/UNFROZEN/popgen/break_motif_origin/min_substitutions/top_scores.tsv"
@@ -132,28 +128,6 @@ def load_endseq_data(
                 paired_peak_count += 1
 
     return stats, loci_rows, paired_peak_count
-
-
-def load_cbs_coverage(
-    tracks_dir: Path | None = None,
-) -> dict[tuple[str, str], dict[str, float]]:
-    """Load per-library GRS/flank depth ratios from per_end_grs_flank_all.tsv."""
-    if tracks_dir is not None and (tracks_dir / "per_end_grs_flank_all.tsv").is_file():
-        fh_ctx = (tracks_dir / "per_end_grs_flank_all.tsv").open("r", encoding="utf-8", newline="")
-    else:
-        fh_ctx = style.open_repo_file(PER_END_GRS_REL)
-
-    cov: dict[tuple[str, str], dict[str, float]] = {}
-    with fh_ctx as fh:
-        for row in csv.DictReader(fh, delimiter="\t"):
-            key = (row["sample"].strip(), row["end"].strip())
-            cov[key] = {
-                "q0": float(row["grs_flank_ratio_q0"]),
-                "q20": float(row["grs_flank_ratio_q20"]),
-                "clip_canon_q20": float(row["clip_canon_q20"]),
-                "clip_distal_q0": float(row["clip_distal_q0"]),
-            }
-    return cov
 
 
 def load_meme_pwm(rel_path: str = MEME_REL) -> tuple[list[dict[str, float]], dict[str, float]]:

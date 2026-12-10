@@ -1,12 +1,12 @@
 #!/usr/bin/env bash
 # Sourced by LSF run.sh recipes; not executed. Measures run provenance at run time.
 # Follows docs/conventions.md ("Run provenance"): the run starts from a clean deployed
-# checkout ($WF/PDE_origin) and records its commit. The job refuses to run otherwise, so
+# checkout ($WF/otipulae-break-site-evolution) and records its commit. The job refuses to run otherwise, so
 # the recorded commit identifies the recipe text. Submit as:
-#   bsub < $WF/PDE_origin/scripts/<analysis>/run.sh
+#   bsub < $WF/otipulae-break-site-evolution/scripts/<analysis>/run.sh
 #
 # Usage in a recipe:
-#   source "${WF:?}/PDE_origin/scripts/ops/run_provenance.sh"
+#   source "${WF:?}/otipulae-break-site-evolution/scripts/ops/run_provenance.sh"
 #   prov_start scripts/<analysis>/run.sh
 #   ... do the work ...
 #   prov_write <sidecar> <container|-> "<tool version>" <input>... -- <output>...
@@ -17,7 +17,7 @@
 
 prov_start() {
     PROV_RECIPE="$1"
-    PROV_REPO="${WF:?WF is required}/PDE_origin"
+    PROV_REPO="${WF:?WF is required}/otipulae-break-site-evolution"
     local dirty
     dirty="$(git -C "${PROV_REPO}" status --porcelain)"
     if [[ -n "${dirty}" ]]; then
