@@ -743,9 +743,10 @@ def build_figure(
     plot_panel_c(ax_c, handover_cov)
     plot_panel_d(ax_d, kmin_28, kmin_24)
 
-    style.add_panel_label(ax_a, "A", x=-0.20, y=1.12)
+    # A and C share a figure-fraction x; their axes start at different left edges.
+    style.add_panel_label(ax_a, "A", y=1.12, fig_x=0.044)
     style.add_panel_label(ax_b, "B", x=-0.13, y=1.03)
-    style.add_panel_label(ax_c, "C", x=-0.16, y=1.02)
+    style.add_panel_label(ax_c, "C", y=1.02, fig_x=0.044)
     style.add_panel_label(ax_d, "D", x=-0.13, y=1.04)
 
     pdf_path, png_path, _tif_path = style.save_figure(fig, "fig2_breakage_confined")
