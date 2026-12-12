@@ -15,6 +15,7 @@ import matplotlib.axis
 import matplotlib.figure
 import matplotlib.text
 import matplotlib.ticker
+import matplotlib.transforms
 from PIL import Image, ImageCms
 
 ROOT = Path(__file__).resolve().parents[3]
@@ -419,14 +420,23 @@ def add_panel_label(
     fontweight: str = "bold",
     ha: str = "left",
     va: str = "bottom",
+    fig_x: float | None = None,
     **kwargs: Any,
 ) -> mpl.text.Text:
-    """Add a crisp bold panel letter outside the top-left corner of an axes."""
+    """Add a crisp bold panel letter outside the top-left corner of an axes.
+
+    `fig_x` places the letter at a figure-fraction x (y stays axes-relative), so letters of
+    axes with different left edges line up in one column.
+    """
+    transform = ax.transAxes
+    if fig_x is not None:
+        x = fig_x
+        transform = mpl.transforms.blended_transform_factory(ax.figure.transFigure, ax.transAxes)
     return ax.text(
         x,
         y,
         label,
-        transform=ax.transAxes,
+        transform=transform,
         fontsize=fontsize,
         fontweight=fontweight,
         ha=ha,

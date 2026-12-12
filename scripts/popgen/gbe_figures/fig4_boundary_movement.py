@@ -43,6 +43,8 @@ HANDOVER_4BC_STRIP_REL = (
 )
 
 TELO_COLOR = "#0F172A"
+# Shared figure-fraction x for the A–C letters; the panels' axes start at different left edges.
+PANEL_LABEL_FIG_X = 0.012
 DEL_COLOR = "#BE123C"
 GENE_COLOR = "#334155"
 REPEAT_COLOR = "#94A3B8"
@@ -362,7 +364,7 @@ def _draw_panel_a(
         fontsize=7.6,
         pad=4,
     )
-    add_panel_label(ax_ivl, "A", x=-0.10, y=1.03)
+    add_panel_label(ax_ivl, "A", y=1.03, fig_x=PANEL_LABEL_FIG_X)
 
     # Key next to first chromosome pair: DNA fate, somatic telomere glyph, and origin-colour band
     ax_key.set_xlim(0, 1)
@@ -577,7 +579,7 @@ def _draw_panel_b(
         fontsize=7.6,
         pad=4,
     )
-    add_panel_label(ax_sch, "B", x=-0.05, y=1.03)
+    add_panel_label(ax_sch, "B", y=1.03, fig_x=PANEL_LABEL_FIG_X)
 
     # --- Right: tree-ordered strip from fig4bc_strip_calls.tsv (43 panel + JU75 outgroup separated) ---
     strip_by_iso = {r["isolate"].strip(): r for r in strip_rows}
@@ -745,7 +747,7 @@ def _draw_panel_c(
         fontsize=7.6,
         pad=4,
     )
-    add_panel_label(ax_sch, "C", x=-0.05, y=1.03)
+    add_panel_label(ax_sch, "C", y=1.03, fig_x=PANEL_LABEL_FIG_X)
 
     # --- Right: III-L short-read probe strip from fig4bc_strip_calls.tsv (43 + JU75 outgroup) ---
     strip_by_iso = {r["isolate"].strip(): r for r in strip_rows}
