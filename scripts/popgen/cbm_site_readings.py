@@ -1,25 +1,21 @@
 #!/usr/bin/env python3
-"""Both readings of each CBM, a reading switch between two existing CBMs, and divergence within orientation lineages.
+"""Both readings of each CBM and flank identity within orientation lineages.
 
 The CBM core is close to a palindrome, so every site can be read on both strands; the two best 33-bp readings are
 offset by 4 bp (the retained-side extension). Scores use the scorer of cbm_min_substitutions.py (FIMO log-odds).
 
 Outputs (OUT_DIR):
-  readings.tsv        per site: best score in the standard reading (extension on the centromere side) and in the
-                      inverted reading, and their difference
-  reading_path.tsv    SITE_A -> SITE_B over the 37-bp span holding both readings: substitutions, the number of the
-                      2^n intermediate sequences that keep max(reading) >= THRESHOLD, and one shortest path that stays
-                      at or above it at every step (scores of both readings per step)
+  readings.tsv          per site: best score in the standard reading (extension on the centromere side) and in the
+                        inverted reading, and their difference
   lineage_identity.tsv  telomere-relative flank identity (difflib matching fraction, +-150 and +-500 bp around the
-                      site position) for each pair within the lineages in LINEAGES
+                        site position) for each pair within the lineages in LINEAGES
 
-Usage: cbm_reading_switch.py MEME GENOME_FA SITE_IDS_TSV OUT_DIR [SITE_A SITE_B]   (default II-R.1 II-R.2)
+Usage: cbm_site_readings.py MEME GENOME_FA SITE_IDS_TSV OUT_DIR
 """
 import csv
 import difflib
 import itertools
 import sys
-from collections import deque
 from pathlib import Path
 
 import numpy as np
@@ -27,7 +23,6 @@ import numpy as np
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from cbm_min_substitutions import SITE_PAD, read_fasta, read_meme  # noqa: E402
 
-THRESHOLD = 28.06  # weakest of the 25 CEW1 sites (min_substitutions/thresholds.tsv)
 LINEAGES = {
     "FAM03": ["I-L.3", "III-R.2", "V-R.2", "X-L.2", "X-L.3", "X-R.2"],
     "FAM10": ["IV-L.3", "V-L.2", "V-L.4"],
@@ -44,7 +39,7 @@ def rc(s):
     return s.translate(COMP)[::-1]
 
 
-def main(meme, fasta, site_tsv, out_dir, site_a="II-R.1", site_b="II-R.2"):
+def main(meme, fasta, site_tsv, out_dir):
     L = np.asarray(read_meme(meme), dtype=np.float64)
     w = L.shape[0]
     seqs = read_fasta(fasta)
@@ -77,42 +72,6 @@ def main(meme, fasta, site_tsv, out_dir, site_a="II-R.1", site_b="II-R.2"):
             std, inv = (minus, plus) if r["end"].endswith("L") else (plus, minus)
             fh.write(f"{sid}\t{r['end']}\t{r['family']}\t{r['canonical']}\t{std:.2f}\t{inv:.2f}\t{std - inv:.2f}\n")
 
-    a, b = best_span(site_a), best_span(site_b)
-    if sites[site_a]["end"][-1] != sites[site_b]["end"][-1]:
-        b = rc(b)
-    diff = [i for i in range(len(a)) if a[i] != b[i]]
-    n = len(diff)
-
-    def seq_of(mask):
-        return "".join(b[i] if i in diff and mask >> diff.index(i) & 1 else a[i] for i in range(len(a)))
-
-    def ok(mask):
-        return max(readings(seq_of(mask))) >= THRESHOLD
-
-    n_ok = sum(ok(m) for m in range(1 << n))
-    prev, q, goal = {0: None}, deque([0]), (1 << n) - 1
-    while q:
-        m = q.popleft()
-        if m == goal:
-            break
-        for j in range(n):
-            m2 = m | 1 << j
-            if m2 != m and m2 not in prev and ok(m2):
-                prev[m2] = m
-                q.append(m2)
-    path, m = [], goal if goal in prev else None
-    while m is not None:
-        path.append(m)
-        m = prev[m]
-    with open(out / "reading_path.tsv", "w") as fh:
-        fh.write(f"# {site_a} {a}\n# {site_b} {b}\n# substitutions {n} at span positions "
-                 f"{','.join(str(i + 1) for i in diff)}; intermediates >= {THRESHOLD}: {n_ok} of {1 << n}; "
-                 f"path keeping a CBM at every step: {bool(path)}\n")
-        fh.write("step\tsequence\tplus_reading\tminus_reading\n")
-        for k, m in enumerate(reversed(path)):
-            p_, m_ = readings(seq_of(m))
-            fh.write(f"{k}\t{seq_of(m)}\t{p_:.2f}\t{m_:.2f}\n")
-
     def ident(x, y):
         mb = difflib.SequenceMatcher(None, x, y, autojunk=False).get_matching_blocks()
         return sum(blk.size for blk in mb) / max(len(x), len(y))
@@ -126,4 +85,4 @@ def main(meme, fasta, site_tsv, out_dir, site_a="II-R.1", site_b="II-R.2"):
 
 
 if __name__ == "__main__":
-    main(*sys.argv[1:])
+    main(*sys.argv[1:5])
