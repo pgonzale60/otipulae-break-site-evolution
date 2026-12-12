@@ -772,6 +772,7 @@ def build_figure(
             "Bars at right show per-library MAPQ >= 20 depth relative to the unique flank: over the wild-type eliminated "
             "interval for X-R and II-L, and over the 400 bp of unique sequence between the X-L duplication and X-L.1 "
             "(X:51,400–51,800) for X-L, where the rest of the interval is repeat that short reads cannot place. "
+            "X-R has two independent mutant alleles, pdeDf6 and pdeDp22; both values are printed and the bar shows their mean. "
             "(D) Distribution of minimum base substitutions (k) required for 33-bp windows in retained DNA (blue) or "
             "eliminated GRS DNA (orange) to reach the 28.06-bit weakest CEW1 site threshold (dark bars) or the "
             "24.21-bit detection threshold (lighter bars), with the 25 break sites at k = 0 (teal), zero non-site "

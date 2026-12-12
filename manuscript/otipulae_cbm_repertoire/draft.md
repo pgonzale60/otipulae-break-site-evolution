@@ -77,7 +77,7 @@ The CBM class is narrower than the set of sequences earlier called SFEs. Of the 
 
 ![Genome-wide score distributions separate reference sites from non-sites; mutant diagrams show healing at outer sites.](../../results/UNFROZEN/popgen/gbe_figures_v2/fig2_breakage_confined.png)
 
-**Fig. 2.** In CEW1, breakage is confined to 25 CBMs. (A) Opposite-strand END-seq peak pairs versus the strand-shift null; duplicated loci can share reads. (B) The 25 sites and the remaining genome scored with the 33-bp matrix. (C) Junction positions and distal-to-flank coverage after boundary disruption; at X-L, coverage is of the unique 400 bp between the duplication and X-L.1, because the rest is repeat. At X-L the end is drawn at X-L.2, placed by coverage; healed reads map equally to its copy X-L.3. (D) Minimum substitutions to the weakest-site score (28.06 bits) or the detection threshold (24.21 bits).
+**Fig. 2.** In CEW1, breakage is confined to 25 CBMs. (A) Opposite-strand END-seq peak pairs versus the strand-shift null; duplicated loci can share reads. (B) The 25 sites and the remaining genome scored with the 33-bp matrix. (C) Junction positions and distal-to-flank coverage after boundary disruption; at X-L, coverage is of the unique 400 bp between the duplication and X-L.1, because the rest is repeat. At X-L the end is drawn at X-L.2, placed by coverage; healed reads map equally to its copy X-L.3. X-R has two independent mutant alleles, pdeDf6 and pdeDp22; both coverage ratios are given and the bar shows their mean. (D) Minimum substitutions to the weakest-site score (28.06 bits) or the detection threshold (24.21 bits).
 
 Alt text: Genome-wide score distributions separate reference sites from non-sites; mutant diagrams show healing at outer sites.
 
