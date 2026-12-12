@@ -2,7 +2,7 @@ analysis: endseq_heal_side (which side of each CEW1 break site receives the telo
 date: "2026-12-12"
 scripts:
   - {path: scripts/popgen/cew1_endseq_heal_side.py, role: "scan (per BAM) and summarise"}
-  - {path: scripts/popgen/cew1_endseq_heal_side.lsf.sh, role: "Farm22 LSF array 936249 (16 runs; submitted to normal, bswitch to yesterday), 16/16 DONE"}
+  - {path: scripts/popgen/cew1_endseq_heal_side.lsf.sh, role: "Farm22 LSF array 936249 (16 runs; submitted to normal, bswitch to yesterday), 16/16 DONE; sensitivity array 937313 (HEAL_MIN_CLIP=12, HEAL_UNITS=2, HEAL_SCAN_DIR=scan_clip12_u2), 16/16 DONE"}
 farm22_work_dir: "$SCRATCH/Oscheius_tipulae/popgen_6a/endseq/heal_side"
 inputs:
   bams: "$SCRATCH/Oscheius_tipulae/popgen_6a/endseq/bam/<run>.nxOscTipu1.2.bam (cew1_endseq_map.lsf.sh; bwa 0.7.18 mem on CEW1-patched); 15 WT PRJNA882850 + PdeSb29 PRJNA1425020 (scanned, not pooled)"
@@ -14,11 +14,12 @@ outputs:
   scan/<run>.tsv: "per run: site, junction offset, piece side (centromere / telomere), kept motif half, MAPQ tier, telomere polarity, reads"
   out/heal_side_by_site.tsv: "WT libraries pooled, correct-polarity reads, per site and MAPQ tier"
   out/heal_side_by_class.tsv: "per orientation class (boundary_standard, outer_standard, outer_inverted), time point and MAPQ tier"
+  scan_clip12_u2/, out_clip12_u2/: "same with soft clip >= 12 bp and 2 telomere units"
 results_summary:
   reads: "108,035 telomere-joined reads at the 25 sites (16 runs), 9 with wrong telomere polarity"
   junctions: "both healed pieces join the telomere within a few bp of the site position (modes -1 to +2 bp), i.e. both products of a cut are healed in embryos"
-  kept_half: "fraction of healed reads whose piece carries CBM positions 1-17 (the A/T-extension half): standard boundaries 0.658 (n = 52,578), inverted outer sites 0.662 (n = 33,836), standard outer sites 0.575 (n = 3,040); above 0.5 at 21 of 25 sites (exceptions III-L.1 0.48, V-L.2 0.40, I-L.2 0.43). In chromosome terms the telomere goes mostly to the centromere-side piece at standard boundaries (66%) and to the telomere-side piece at inverted outer sites (66%)."
+  kept_half: "fraction of healed reads whose piece carries CBM positions 1-17 (the A/T-extension half): standard boundaries 0.658 (n = 52,578), inverted outer sites 0.662 (n = 33,836), standard outer sites 0.575 (n = 3,040); above 0.5 at 22 of 25 sites (exceptions III-L.1 0.48, V-L.2 0.40, I-L.2 0.43). In chromosome terms the telomere goes mostly to the centromere-side piece at standard boundaries (66%) and to the telomere-side piece at inverted outer sites (66%)."
 caveats:
-  - "Motif half 18-33 resembles telomere repeat (GCCRAAGCC); an aligner may absorb added telomere into that half and shorten the clip. Not yet excluded: rerun with MIN_CLIP 12 and 2 telomere units as a sensitivity check."
+  - "Motif half 18-33 resembles telomere repeat (GCCRAAGCC); an aligner may absorb added telomere into that half and shorten the clip. Sensitivity run (clip >= 12 bp, 2 units) added 11% more reads in the same proportions: 0.656 standard boundaries (n = 58,401), 0.667 inverted outer (n = 37,974), 0.575 standard outer (n = 3,275); 22 of 25 sites above 0.5. Under-detection next to the 18-33 half does not explain the bias at these thresholds."
   - "Somatic embryos; whether germline breaks heal with the same bias is unknown."
   - "Multi-copy families (FAM03, FAM10, FAM06 outer) are assigned per copy by bwa; the side call does not depend on which copy because copies share orientation."

@@ -19,7 +19,9 @@ export SINGULARITY_TMPDIR=/tmp
 cd "$E/heal_side"
 read -r PRJ RUN < <(awk -v i="${LSB_JOBINDEX}" 'NR==i{print $1, $2}' "$E/runs.tsv")
 [[ -n "${RUN:-}" ]] || { echo "No run for index ${LSB_JOBINDEX}" >&2; exit 1; }
-mkdir -p scan
+# Sensitivity runs: bsub -env "all,HEAL_MIN_CLIP=12,HEAL_UNITS=2,HEAL_SCAN_DIR=scan_clip12_u2" < this script
+SCAN_DIR=${HEAL_SCAN_DIR:-scan}
+mkdir -p "$SCAN_DIR"
 python3 scripts/cew1_endseq_heal_side.py scan "$E/bam/$RUN.nxOscTipu1.2.bam" "$RUN" inputs/site_ids.tsv \
-  inputs/site_orientation.tsv "scan/$RUN.tsv" singularity exec -B /lustre "$SAM_SIF" samtools
+  inputs/site_orientation.tsv "$SCAN_DIR/$RUN.tsv" singularity exec -B /lustre "$SAM_SIF" samtools
 echo "DONE $RUN ($PRJ)"

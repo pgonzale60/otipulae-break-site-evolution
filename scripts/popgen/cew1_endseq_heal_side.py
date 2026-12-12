@@ -22,8 +22,10 @@ Usage:
   cew1_endseq_heal_side.py scan BAM RUN SITE_IDS_TSV ORIENTATION_TSV OUT_TSV [SAMTOOLS_CMD...]
   cew1_endseq_heal_side.py summarise RUN_META_TSV OUT_DIR SCAN_TSV [SCAN_TSV ...]
 SAMTOOLS_CMD defaults to `samtools`; on Farm22 pass the singularity prefix (see cew1_endseq_heal_side.lsf.sh).
+Environment (sensitivity runs): HEAL_MIN_CLIP (default 18) and HEAL_UNITS (tandem telomere units, default 3).
 """
 import csv
+import os
 import re
 import subprocess
 import sys
@@ -32,8 +34,9 @@ from pathlib import Path
 
 REGION = 200     # bp around the site position for the samtools query
 JWIN = 30        # bp: clip junction within this distance of the site position
-MIN_CLIP = 18    # bp: soft clip long enough to hold three telomere units
-TELO = re.compile(r"(TTAGGC){3}|(GCCTAA){3}")
+MIN_CLIP = int(os.environ.get("HEAL_MIN_CLIP", 18))  # bp: soft clip long enough to hold the telomere units
+UNITS = int(os.environ.get("HEAL_UNITS", 3))
+TELO = re.compile(rf"(TTAGGC){{{UNITS}}}|(GCCTAA){{{UNITS}}}")
 CIGAR = re.compile(r"(\d+)([MIDNSHP=X])")
 OUT_COLS = ["run", "site_id", "end", "family", "canonical", "orientation", "offset", "piece_side", "kept_half",
             "mapq_tier", "polarity_ok", "reads"]
