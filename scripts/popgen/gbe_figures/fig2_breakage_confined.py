@@ -549,7 +549,7 @@ def plot_panel_c(ax: plt.Axes, handover_cov: dict[tuple[str, str, str], float]) 
     ]
 
     ax.set_xlim(-0.42, 1.48)
-    ax.set_ylim(-0.95, 8.75)
+    ax.set_ylim(-1.05, 7.85)
     ax.axis("off")
     ax.set_title("Mutant boundary shifts (telomere-left)", fontsize=7.4, pad=4)
 
@@ -641,7 +641,7 @@ def plot_panel_c(ax: plt.Axes, handover_cov: dict[tuple[str, str, str], float]) 
                 ax.text(sx, wt_y + bar_h + 0.15, s["label"], fontsize=6.0, ha="center", va="bottom", color="#1E293B")
 
         note_y = y0 - 0.12
-        ax.text(0.0, note_y, f"0 (telomere)–{int(max_kb)} kb | {locus['note']}", fontsize=6.0, color="#475569", ha="left", va="top")
+        ax.text(0.0, note_y, f"0 (telomere)–{int(max_kb)} kb\n{locus['note']}", fontsize=6.0, color="#475569", ha="left", va="top", linespacing=1.15)
 
     legend_handles = [
         mpatches.Patch(facecolor=style.ELIMINATED_SHADE, edgecolor="#64748B", linewidth=0.5, label="Eliminated DNA"),
