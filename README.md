@@ -43,11 +43,12 @@ Useful flags:
 By default, `build_pdf.py` runs `build_all.py` first so any modified figure scripts or traced inputs are regenerated automatically:
 
 ```bash
-python manuscript/otipulae_cbm_repertoire/build_pdf.py --out build/otipulae_cbm_repertoire.pdf
+python manuscript/otipulae_cbm_repertoire/build_pdf.py
 ```
 
-This writes `build/otipulae_cbm_repertoire.pdf` and `build/otipulae_cbm_repertoire_supplement.pdf`. Useful flags:
+This writes `build/manuscript.pdf` and `build/supplementary.pdf` under the repository root, overwriting earlier builds. Useful flags:
 
+- `--out path/to/manuscript.pdf`: write the manuscript elsewhere; the supplement goes beside it as `supplementary.pdf`.
 - `--skip-figures`: skip running `build_all.py` and use existing files in `results/UNFROZEN/popgen/gbe_figures_v2/`.
 - `--force-figures`: pass `--force` to `build_all.py` before rendering PDFs.
 - `--figures path/to/figs`: read PNGs and `.legend.md` files from an explicit directory (skips `build_all.py`).

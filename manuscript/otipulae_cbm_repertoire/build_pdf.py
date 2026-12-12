@@ -2,7 +2,8 @@
 # requires-python = ">=3.11"
 # dependencies = ["pymupdf"]
 # ///
-"""Render the GBE manuscript and a sibling `<out stem>_supplement.pdf` with pandoc and Typst.
+"""Render the GBE manuscript (default `build/manuscript.pdf`) and a sibling `supplementary.pdf`
+with pandoc and Typst, overwriting existing files.
 
 Requires `pandoc` (>= 3.1) and `typst` on PATH. Every paragraph of the source is checked
 against the text of the rendered PDF; a missing paragraph fails the build.
@@ -84,7 +85,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--repo", type=Path, default=Path(git(Path(__file__).parent, "rev-parse", "--show-toplevel")))
     parser.add_argument("--ref", default="WORKTREE", help="WORKTREE or a git ref containing the manuscript sources")
-    parser.add_argument("--out", type=Path, required=True)
+    parser.add_argument("--out", type=Path, help="manuscript PDF (default <repo>/build/manuscript.pdf); the supplement is written beside it as supplementary.pdf")
     parser.add_argument("--figures", type=Path, help="figure PNG and legend directory (main and supplementary)")
     parser.add_argument("--skip-figures", action="store_true", help="skip incremental figure generation before rendering PDFs")
     parser.add_argument("--force-figures", action="store_true", help="pass --force to build_all.py when generating figures")
@@ -98,9 +99,9 @@ def main():
         subprocess.run(cmd, cwd=repo, check=True)
     # Figures come from the checkout being built; the main checkout's copies go stale.
     figures = (args.figures or repo / "results/UNFROZEN/popgen/gbe_figures_v2").resolve()
-    out = args.out.expanduser().resolve()
+    out = (args.out or repo / "build/manuscript.pdf").expanduser().resolve()
     out.parent.mkdir(parents=True, exist_ok=True)
-    supplement = out.with_stem(out.stem + "_supplement")
+    supplement = out.with_name("supplementary.pdf")
     msdir = (repo / MS).resolve()
 
     def read(name):
