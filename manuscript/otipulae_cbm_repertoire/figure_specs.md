@@ -5,7 +5,7 @@ One figure per Results section. Each numbered outline gives the biological quest
 ## Conventions for every figure
 
 - **Numbers** on a figure come only from the files listed; never from the draft text. If a file and the draft disagree, flag it instead of choosing.
-- **Coordinates** are nxOscTipu1.2 unless a file says nxOscTipu1.1 (gene and repeat annotations); the two differ by 1-bp indels near the ends (`frame_1p2/inputs/edits_nxOscTipu1.1_to_1.2.tsv`), invisible at figure scale.
+- **Coordinates** are `CEW1-patched` (a local working derivative of `nxOscTipu1.1` / `GCA_013425905.1`; legacy internal shorthand `nxOscTipu1.2` / `1p2`) unless a file says `nxOscTipu1.1` (gene and repeat annotations); the two differ by 1-bp indels near the ends (`frame_1p2/inputs/edits_nxOscTipu1.1_to_1.2.tsv`), invisible at figure scale.
 - **Site names** come from `site_ids/site_ids.tsv` (`IV-L.1`, `X-R.2`, `FAM10` …). Never use `common_NN`, `chr*_ref`, `g1–g5`, "canonical" or "alternative" as labels.
 - **Vocabulary:** CBM (the sequence class), break site (a place where DNA is cut, from END-seq or telomere addition), retention boundary (the innermost break site of an end; it separates eliminated from retained DNA), outer site (a break site inside eliminated DNA), somatic end (the telomere-healed retained side). See `docs/bio/break_site_glossary.md`.
 - **Orientation:** draw every chromosome end with the telomere on the left and the retained chromosome on the right, whatever the end (L or R), so that "outward" always points left.
@@ -97,7 +97,7 @@ Assign one figure per worker. For all six, the baseline is `results/UNFROZEN/pop
 | 4B/4C | `fig4bc_new_end_and_source.tsv`, `fig4bc_strip_calls.tsv` | 4B names **CEZ-156**: its new I-L end, junction and an intact FAM10 copy are all in one germline assembly. CEZ-047's new end exists only in a clip contig. Use family level, not donor. For 4C, CEZ-107 intact V-L.4 and DF5062 intact X-L.2/X-L.3 rest on spanning reads with no assembled coordinate: draw "intact (spanning reads)" without a position. DF5111 has no source evidence. Build the strips from `fig4bc_strip_calls.tsv`: 43 isolates plus JU75 as outgroup. The v2 III-L "none" column does not match the probe calls (A: CEZ-107, JU495; B: DF5062; C: DF5111). |
 | 5A | `fig5a_fam10_copies.tsv` (58 copies, 53 placed outward, 12 ends), `fig5a_fam03_units.tsv` | Draw individual copy marks. The FAM03 unit is 5.1 kb, not 9 kb, and lies within 7 kb of the tips. |
 | 5B | `fig5b_tandem_units.tsv` | The V-L units are V:21,162–26,002 (V-L.4, V-L.3) and V:26,053–30,904 (V-L.2, V-L.1). V-L.4 corresponds to V-L.2 and V-L.3 to V-L.1. X-L units hold X-L.3 and X-L.2 at matching offsets; X-L.1 is outside. |
-| 6A | `fig6a_te_instances.tsv` (17,337 instances, 3,244 loci, 173 near-end), `fig6a_ivl_nest_states.tsv` | Highlight instances with `near_end` = yes; label 173 as distinct loci. Max 5.92 is CEZ-083_DEL_1068. Nest lanes: CEW1; the eight absent isolates as one grouped lane; DF5111 partial (≈8.9 kb). All ten end at IV-L.1. Draw in nxOscTipu1.2 (nest IV:40,115–56,882). |
+| 6A | `fig6a_te_instances.tsv` (17,337 instances, 3,244 loci, 173 near-end), `fig6a_ivl_nest_states.tsv` | Highlight instances with `near_end` = yes; label 173 as distinct loci. Max 5.92 is CEZ-083_DEL_1068. Nest lanes: CEW1; the eight absent isolates as one grouped lane; DF5111 partial (≈8.9 kb). All ten end at IV-L.1. Draw in CEW1-patched (nest IV:40,115–56,882). |
 | 6B | `fig6b_tree_marks.tsv` | There are 4 site-presence changes and 24 derived-end changes; the two sets share two tips, so do not sum them. 23 placements are unique. I-L FAM10 arr.1 {DF5111, DF5123} is ambiguous: one gain plus a reversal, or two gains. Give it an undirected bracket. Polarity is assumed except for the forced DF5123 IV-L.1 loss. The CEZ I:32,199 shared-haplotype carriers are on Inner28 {CEZ-047, -156, -263} and Inner33 {CEZ-138, -144}. |
 
 Return the render, its matching caption and alt text, and the result of the **Pass** check for that figure. Inspect the exported figure at manuscript width: labels, keys and marks must be legible without zooming. Keep interpretive limitations in Discussion; define ambiguous marks locally. A number needed to distinguish two quantities belongs next to those marks, not in a second recital of the Results.
@@ -176,7 +176,7 @@ Two supplementary figures, numbered in the order the text cites them. The script
 - **Title:** "Break-site alleles in the isolates and in a published junction catalogue score apart from other loci". Do not name "Dockendorff Table S6" in the title; cite Dockendorff et al. (2022) in the legend.
 - **A, isolate alleles:** one score axis matching Figure 2B. Marks: the 25 CEW1 sites (28.06–50.23); site alleles read from Illumina spanning pairs in the 20 CEZ/DF isolates (lowest 26.79, the DF5062 FAM10 16G>A allele); the lower allele read from an assembly and long reads, labelled DF5110 IV-L.1, rearranged, 24.21; the one-read CEZ-119 X-R.1 allele (21.83) as an open mark labelled unresolved; the best locus that is not a copy of a site in each isolate (maximum 20.36, CEZ-083 and CEZ-107). Lines: detection threshold 24.21 and weakest CEW1 site 28.06, with Figure 2B's encodings. Sources: `cbm_isolate_sites/isolate_alleles.tsv`, `cbm_isolate_sites/REPORT.md` §5–6, `site_usage_matrix/somatic_end/ivl_round5/df5110_33mer_allele.tsv`.
 - **A, remove:** the five assembly-only alleles refuted by Illumina reads (not alleles under the calling rule; Table S6) and the shaded "empty 20.36–28.06 gap" (the unresolved CEZ-119 X-R.1 allele lies in it).
-- **B, published catalogue:** the 399 candidate positions catalogued from telomere-junction reads (Dockendorff et al. 2022, their Table S6), rescored on nxOscTipu1.2, in three groups: 25 at a break site, 24 within 500 bp of one, 350 elsewhere (maximum −1.50). Source: `s6_reanalysis/class_summary.tsv`. Drop the per-isolate spanall/germall/healed sets (164, 4,412, 4,056, 200); the text does not use them.
+- **B, published catalogue:** the 399 candidate positions catalogued from telomere-junction reads (Dockendorff et al. 2022, their Table S6), rescored on CEW1-patched, in three groups: 25 at a break site, 24 within 500 bp of one, 350 elsewhere (maximum −1.50). Source: `s6_reanalysis/class_summary.tsv`. Drop the per-isolate spanall/germall/healed sets (164, 4,412, 4,056, 200); the text does not use them.
 - **Legend, remove:** "Note: raw 25-site END-seq strand profiles…"; "read-supported" in the title.
 - **Pass:** every number in the legend appears in the §2 sentences that cite S1A and S1B; 24.21 is called the detection threshold.
 
@@ -189,7 +189,7 @@ Two supplementary figures, numbered in the order the text cites them. The script
 
 ## Open items for the figure author
 
-- Every older PDF under `results/UNFROZEN/popgen/gbe_grs_review/figure_*.pdf` predates nxOscTipu1.2 and the site IDs; none is reusable as is.
+- Every older PDF under `results/UNFROZEN/popgen/gbe_grs_review/figure_*.pdf` predates CEW1-patched and the site IDs; none is reusable as is.
 
 ## Reviewer feedback on the v2 artwork
 

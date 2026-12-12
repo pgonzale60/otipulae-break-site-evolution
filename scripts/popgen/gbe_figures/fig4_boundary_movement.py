@@ -905,7 +905,7 @@ def write_figure4_legend() -> Path:
         "telomere junction of unknown developmental origin, and top coloured stripes in Panels "
         "B and C indicate chromosome-end origin (key at right). In DF5123, a 7,795-bp deletion "
         "(IV:34,872–42,666) removes IV-L.1 and extends into a Helitron/RTE repeat nest "
-        f"(IV:{NEST_BP[0]:,}–{NEST_BP[1]:,}, nxOscTipu1.2), shifting the boundary 6.7 kb outward to IV-L.2; the yellow "
+        f"(IV:{NEST_BP[0]:,}–{NEST_BP[1]:,}, CEW1-patched), shifting the boundary 6.7 kb outward to IV-L.2; the yellow "
         "highlight marks the 2,151 bp of DF5123 sequence newly retained, containing a fragment of IVG6 "
         "(OG0001161): CEW1 IV:33,044–34,871 (1,828 bp) plus 395 bp of DF5123-only insertions, "
         "less 72 bp of CEW1-only sequence. "

@@ -328,6 +328,10 @@ Reference: CEW1 primary chromosomes plus the verified end contigs of the carrier
 
 Limitations: mates are counted separately; motif "exact" means no mismatch or indel overlapping the 33 bp interval, from MD and CIGAR.
 
+## Rebuilding CEW1-patched (`build_cew1_patched.py`)
+
+To rebuild `CEW1-patched` (`nxOscTipu1.2.primary.fa`) from public data, run `python3 scripts/popgen/build_cew1_patched.py --out nxOscTipu1.2.primary.fa`. It downloads GCA_013425905.1 chromosomes I–X from ENA (or reads `--insdc-fasta`), applies `results/UNFROZEN/popgen/break_motif_origin/frame_1p2/inputs/edits_nxOscTipu1.1_to_1.2.tsv` and stops unless the output SHA-256 is `7bbc821b…2f09`, the file every `1p2` analysis used. It writes the `.fai` alongside. The FASTA itself is not deposited.
+
 ## CEW1 END-seq on nxOscTipu1.2 (`cew1_endseq_*`)
 
 Question (#98, analysis 6): do the canonical CBM break sites, the END-seq "alternative" sites and `common_01` carry END-seq ends, with multimapping handled and on the patched reference `nxOscTipu1.2` (`cew1_6a_patch_ref.py`)? The earlier analysis (`$TOL/Oscheius_tipulae/analysis/endseq_common01/`) counted R1 5′ ends at 25 hand-listed loci on `cew1.fa` (= `nxOscTipu1.1`), at MAPQ ≥ 20 or all, with no genome-wide caller and no handling of multimapped reads.

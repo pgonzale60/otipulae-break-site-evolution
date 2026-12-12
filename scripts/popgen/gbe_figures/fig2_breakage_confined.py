@@ -317,7 +317,7 @@ def plot_panel_a(
     ax_bar.set_xlabel("Opposite-strand END-seq peak pairs", fontsize=6.4, labelpad=2)
     ax_bar.spines["top"].set_visible(False)
     ax_bar.spines["right"].set_visible(False)
-    ax_bar.set_title("END-seq pairs across nxOscTipu1.2", fontsize=7.4, pad=4)
+    ax_bar.set_title("END-seq pairs across CEW1-patched", fontsize=7.4, pad=4)
 
 
 def plot_panel_b(
@@ -756,7 +756,7 @@ def build_figure(
         title="Breakage during programmed DNA elimination in Oscheius tipulae is confined to 25 CBMs.",
         legend=(
             "(A) Observed opposite-strand END-seq peak pairs within 5 bp (d in [-1, 4] bp) compared "
-            "with the strand-shift null expectation across nxOscTipu1.2. "
+            "with the strand-shift null expectation across CEW1-patched. "
             "(B) Top: 33-bp CBM motif logo on a base-position axis, trained on the 12 retention boundaries. "
             "Middle: the 25 break sites on a separate strip, stacked vertically where scores coincide, "
             "distinguishing the 12 fitted retention boundaries (circles) from the 13 outer sites scored "
