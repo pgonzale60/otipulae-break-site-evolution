@@ -7,7 +7,7 @@ Main Figures:
   - Figure 2 (§3): Boundary shift to outer-site CBMs at X-R and X-L (MAPQ >= 0 vs MAPQ >= 20 resolution of pdeDf106[sfe-XL]).
   - Figure 3 (§4): Natural isolate boundary shifts among shared outer sites at IV-L.
   - Figure 4 (§4): Somatic retention intervals for outward-shifted breaks in CEW1 and carrier coordinates.
-  - Figure 5 (§5): Subtelomeric cassette architecture (FAM10, FAM03), shared-block orientation, and TE-indel negative control.
+  - Figure 5 (§5): FAM10 copies by chromosome end (A); FAM03 unit spans and telomere orientation (B); CEZ-274 IV-L outer copy (C); V-L and X-L tandem duplications (D).
   - Figure 6 (§5): Isolate tree with the four sites carrying deletions (PENDING).
 Supplementary Tables (1:1 below):
   - Table S1 (§1, §2): Panel accessions, corrected DF pairings, ONT-anchored ends, and CEW1 nxOscTipu1.2 GRS intervals & 25 break sites.
