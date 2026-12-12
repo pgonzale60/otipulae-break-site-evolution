@@ -338,7 +338,7 @@ I-L mosaic boundaries (CEW1-patched): I:26,438 in CEZ-138, I:27,015 in DF5111 an
 
 ## Table S10. Width of the CBM matrix: flank composition and model comparison
 
-MEME chose the 33-bp width from a permitted range of 8–40 bp. Matrix positions 5–33 correspond to positions 1–29 of the SFE consensus; positions 1–4 extend it on the retained side. S10a gives base composition across the 12 training windows (51 bp, all with the motif at the same offset); S10b compares models on CEW1-patched.
+MEME chose the 33-bp width from a permitted range of 8–40 bp. Matrix positions 5–33 correspond to positions 1–29 of the SFE consensus; positions 1–4 extend it on the retained side. S10a gives base composition across the 12 training windows (51 bp, all with the motif at the same offset); S10b compares models on CEW1-patched; S10c scores both readings of each site and a switch between them.
 
 **S10a, composition.**
 
@@ -357,6 +357,18 @@ MEME chose the 33-bp width from a permitted range of 8–40 bp. Matrix positions
 | CBM fit without positions 1–3, 30 bp | 28.25 | 21.03 | +7.22 |
 | Palindromic matrix, 29 bp (fitted to the 12 boundaries on nxOscTipu1.1) | 23.44 | 26.28 | −2.84 |
 | SFE consensus, 29 bp (mismatches; lower is closer) | 9 | 7 | 470 non-site loci within 9 |
+
+**S10c, both readings and a reading switch.** Because the 29-bp core is close to a palindrome, every CBM can also be read on the opposite strand, 4 bp offset, with the retained-side extension on the other side. At the 12 boundaries the standard reading scores 3.9–34.3 bits above the inverted one (II-R.1 lowest); at the 13 outer sites the difference ranges from −27.3 to +30.5 bits ([readings.tsv](../../results/UNFROZEN/popgen/break_motif_origin/site_orientation/readings.tsv)). II-R.1 (standard) and II-R.2 (inverted) differ at 6 of the 37 positions that hold both readings. Of the 64 sequences carrying any subset of those differences, 57 score at least 28.06 bits, the weakest CEW1 site, in one reading or the other, and the six can be introduced in an order that keeps a CBM at every step ([reading_path.tsv](../../results/UNFROZEN/popgen/break_motif_origin/site_orientation/reading_path.tsv)). This shows that a reading switch need not pass through a non-CBM; it does not show that II-R.2 derives from II-R.1, whose flanks beyond the motif are no more similar than unrelated sequence ([lineage_identity.tsv](../../results/UNFROZEN/popgen/break_motif_origin/site_orientation/lineage_identity.tsv)).
+
+| Step | Sequence (37 bp, + strand of chromosome II) | + reading (standard) | − reading (inverted) |
+|---|---|---|---|
+| II-R.1 | `TAAAGTTAGGCCGAGGCCGAGCCCAAACCAAATAACT` | 29.44 | 25.52 |
+| 1 | `TAAAGTTAGGCAGAGGCCGAGCCCAAACCAAATAACT` | 29.13 | 30.73 |
+| 2 | `GAAAGTTAGGCAGAGGCCGAGCCCAAACCAAATAACT` | 27.45 | 30.73 |
+| 3 | `GAAAGTTAGGCAGAGGCCGAGCCCAAACCTAATAACT` | 26.14 | 32.53 |
+| 4 | `GAAAGTTAGGCAGAGGCCGAGCCCAAACCTAATTACT` | 26.14 | 31.31 |
+| 5 | `GAAAGTTAGGCAGAGGCCGAGCCCAAACCTAATTAAT` | 26.14 | 34.14 |
+| II-R.2 | `GAAAGTTAGGCAGAGGCCGAGCCCAAACCTAATTAAA` | 26.14 | 36.13 |
 
 <!-- src: S11a and S11b: results/UNFROZEN/popgen/break_motif_origin/motif_flank_composition/composition.tsv (scripts/popgen/motif_flank_composition.py on family_heldout/inputs/hit_windows_1.2.fa, the 12 MEME training windows, 51 bp, common motif offset 9): motif positions 1–4 A/T 0.833/0.917/1.000/0.833, IC 0.51/0.67/0.70/0.29; retained flank (9 bp) mean A/T 0.583, median IC 0.14; eliminated flank (9 bp) mean A/T 0.593, max IC 0.27; genome background A+T 0.554 (genome_bg_m0); MEME -minw 8 -maxw 40 (family_heldout/MANIFEST.yaml); pwm_bar/tables/model_width_summary.tsv and REPORT.md (c): width 30 (positions 4–33) weakest site 28.25, best non-site 21.03, +7.22 --> <!-- src: family_heldout/model_comparison.tsv (33-bp, sfe_pal12 and Srinivasan consensus rows) -->
 

@@ -2,12 +2,16 @@ analysis: site_orientation (orientation of the CBM at the 25 CEW1 sites relative
 date: "2026-12-12"
 scripts:
   - {path: scripts/popgen/cbm_site_orientation.py, role: "rescoring with the cbm_min_substitutions.py scorer (best window within +-50 bp, both strands) and strand call per site; run locally"}
+  - {path: scripts/popgen/cbm_reading_switch.py, role: "both readings per site, II-R.1 -> II-R.2 reading-switch path, within-lineage flank identity; run locally"}
   - {path: scripts/popgen/build_cew1_patched.py, role: "genome rebuilt from GCA_013425905.1 (ENA) for this run; output sha256 checked"}
 inputs:
   motif: {path: configs/motifs/nxOscTipu1.2.cbm_hit_r25.meme, sha256: 64241287ab720417b0e7654cbb8cb612120b0d4a02b6fc84046fc43d57fb1dee}
   genome: {path: "CEW1-patched (nxOscTipu1.2.primary.fa), rebuilt by build_cew1_patched.py", sha256: 7bbc821bde65e346c533361382d3a2c56b316f23beb7e6a363bf37758c1a2f09}
   sites: {path: results/UNFROZEN/popgen/break_motif_origin/site_ids/site_ids.tsv, sha256: ef33168662172284f66f78957fe7405a2e86afff5643c6cc788d5b82c18ac0b5}
 outputs:
+  readings.tsv: "25 sites: best score in the standard and inverted readings (sha256 d47669c7...); difference 3.92-34.32 bits at boundaries (II-R.1 lowest), -27.29 to +30.47 at outer sites"
+  reading_path.tsv: "II-R.1 -> II-R.2 over the 37-bp span: 6 substitutions, 57 of 64 intermediates >= 28.06, a 6-step path keeping a CBM at every step (sha256 096be422...)"
+  lineage_identity.tsv: "telomere-relative flank identity within lineages, +-150 / +-500 bp: FAM03 0.987-1.000 / 0.929-1.000; FAM10 0.803-0.943 / 0.528-0.724; FAM06 outer pair 0.967 / 0.976; V-L.3-V-L.1 0.993 / 0.803; I-L.2-X-L.1 0.780 / 0.691; II-R.2-II-R.1 0.400 / 0.341 (similarity confined to the motif) (sha256 1d581a8f...)"
   site_orientation.tsv: "25 sites: score (equals min_substitutions/site_scores.tsv), best strand, strand expected for a CBM read retained -> eliminated on that end (- on left ends, + on right ends), standard / inverted"
 results_summary:
   orientation: "12 of 12 canonical boundaries standard (by construction: the matrix was fitted to windows oriented retained -> eliminated); 11 of 13 outer sites inverted (FAM03 x6, FAM10 x3, II-R.2, IV-L.2), 2 standard (I-L.2, V-L.3)"
