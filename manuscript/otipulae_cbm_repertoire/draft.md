@@ -218,7 +218,7 @@ Because the retention boundary decides which sequence the soma keeps, the two ro
 
 **Germline sequence and somatic junctions.** For each nonreference assembly, I located somatic ends from clusters of telomere-clipped reads and reconstructed the sequence beyond them from that isolate’s germline reads. I excluded telomeric, fold-back and chimeric clips before consensus assembly. Where long-read coverage was insufficient, I used Illumina junction reads or local assembly of recruited reads. An end was recovered if it extended at least 250 bp beyond the break. I assessed support separately by requiring a uniquely mapped long read spanning at least 250 bp of eliminated sequence and 1 kb of retained sequence. Junction calls require read support, so a break used in a small fraction of cells would be missed, in the mutant libraries as in the isolates.
 
-To place a somatic end, I required strand-correct telomere sequence at the junction and masked internal telomere arrays. I evaluated candidate sites from the innermost outward. A negative-binomial model accounted for chromosome depth, site-specific read yield and variation among isolates. I assigned the boundary to the innermost candidate with healed reads consistent with its expected count (lower-tail mid-*P* ≥ 0.01); otherwise the end remained unplaced. Reference-free junction discovery provided a separate check in 42 isolates (González de la Rosa 2026). In 19 published mutant and control libraries, I compared junctions and coverage distal to each candidate using both all reads and uniquely mapped reads, to distinguish elimination from loss of unique mapping within repeats (Dockendorff et al. 2022; Srinivasan et al. 2026).
+To place a somatic end, I required strand-correct telomere sequence at the junction and masked internal telomere arrays. I evaluated candidate sites from the innermost outward. A negative-binomial model accounted for chromosome depth, site-specific read yield and variation among isolates. I assigned the boundary to the innermost candidate with healed reads consistent with its expected count (lower-tail mid-*P* ≥ 0.01); otherwise the end remained unplaced. Reference-free junction discovery provided a separate check in 42 isolates (González de la Rosa 2026a). In 19 published mutant and control libraries, I compared junctions and coverage distal to each candidate using both all reads and uniquely mapped reads, to distinguish elimination from loss of unique mapping within repeats (Dockendorff et al. 2022; Srinivasan et al. 2026).
 
 **Break detection and motif specificity.** I identified reproducible strand-specific peaks across 15 wild-type CEW1 END-seq libraries (Dockendorff et al. 2022), distributing ambiguously mapped reads among their reported positions. Opposite-strand peaks were paired at offsets of −1 to +4 bp. Because this interval was chosen from known sites, I tested genome-wide pairing against a null that shifts one strand’s peaks within each chromosome; shared reads do not independently establish cleavage at each duplicated locus.
 
@@ -242,7 +242,7 @@ The author declares no competing interests.
 
 ## Data Availability
 
-Raw reads and deposited assemblies are available through the study accessions in [Table S1](supplementary.md) and [Table S5](supplementary.md). The derived files and analysis scripts behind the reported results, the figure source data, and the scripts that produce the figures and compile the manuscript are available in the project GitHub repository (https://github.com/pgonzale60/otipulae-break-site-evolution) and deposited in Zenodo (https://doi.org/10.5281/zenodo.24947318), with a SHA-256 checksum for every file; the [review data index](data-availability.md) lists their contents. The reference-free break-site and CBM discovery pipeline (`cbmdiscovery` v1.0.0) is available on GitHub (https://github.com/pgonzale60/cbmdiscovery) and archived in Zenodo (https://doi.org/10.5281/zenodo.24704959).
+The raw reads and assemblies analysed are public in NCBI BioProjects PRJNA644888 (Wellcome Sanger Institute 2020), PRJNA882448 and PRJNA882850 (University of Tennessee Knoxville 2022a, 2022b), PRJNA974388 (New York University 2024) and PRJNA1425020 (University of Tennessee Knoxville 2026); [Table S1](supplementary.md) and [Table S5](supplementary.md) give the run and assembly accessions for each isolate and library. The derived files and analysis scripts behind the reported results, the figure source data, and the scripts that produce the figures and compile the manuscript are available in the project GitHub repository (https://github.com/pgonzale60/otipulae-break-site-evolution) and deposited in Zenodo (González de la Rosa 2026b), with a SHA-256 checksum for every file; the [review data index](data-availability.md) lists their contents. The reference-free break-site and CBM discovery pipeline (`cbmdiscovery` v1.0.0) is available on GitHub (https://github.com/pgonzale60/cbmdiscovery) and archived in Zenodo (González de la Rosa 2026a).
 
 ## References
 
@@ -264,7 +264,9 @@ Estrem B, Davis RE, Wang J. 2024. End resection and telomere healing of DNA doub
 
 Freitas-Junior LH et al. 2000. Frequent ectopic recombination of virulence factor genes in telomeric chromosome clusters of *Plasmodium falciparum*. Nature. 407:1018–1022. https://doi.org/10.1038/35039531
 
-González de la Rosa PM. 2026. cbmdiscovery: reference-free discovery of programmed DNA elimination break sites and chromosome breakage motifs. Version 1.0.0. Zenodo. https://doi.org/10.5281/zenodo.24704959
+González de la Rosa PM. 2026a. cbmdiscovery: reference-free discovery of programmed DNA elimination break sites and chromosome breakage motifs. Version 1.0.0. Zenodo. https://doi.org/10.5281/zenodo.24704959
+
+[dataset] González de la Rosa PM. 2026b. Derived data for: Programmed DNA elimination break sites are reused and copied across natural isolates of *Oscheius tipulae*. Version 2. Zenodo. Dataset. https://doi.org/10.5281/zenodo.24947318
 
 González de la Rosa PM et al. 2021. A telomere-to-telomere assembly of *Oscheius tipulae* and the evolution of rhabditid nematode chromosomes. G3 (Bethesda). 11:jkaa020. https://doi.org/10.1093/g3journal/jkaa020
 
@@ -280,17 +282,27 @@ Louis EJ. 1995. The chromosome ends of *Saccharomyces cerevisiae*. Yeast. 11:155
 
 Louis EJ, Haber JE. 1990. Mitotic recombination among subtelomeric Y′ repeats in *Saccharomyces cerevisiae*. Genetics. 124:547–559. https://doi.org/10.1093/genetics/124.3.547
 
+[dataset] New York University. 2024. Genomes of 20 *Oscheius tipulae* and 1 *O.* sp. 3. NCBI BioProject. Dataset. PRJNA974388. https://www.ncbi.nlm.nih.gov/bioproject/PRJNA974388
+
 Rey C, Launay C, Wenger E, Delattre M. 2023. Programmed DNA elimination in *Mesorhabditis* nematodes. Curr Biol. 33:3711–3721.e5. https://doi.org/10.1016/j.cub.2023.07.058
 
 Srinivasan J et al. 2026. A sequence motif for DNA double-strand break and telomere healing during programmed DNA elimination. Nucleic Acids Res. 54:gkag1281. https://doi.org/10.1093/nar/gkag1281
 
-Stevens L et al. 2025. Programmed DNA elimination was present in the last common ancestor of *Caenorhabditis* nematodes. bioRxiv 2025.10.23.681605, version 2 (2026). https://doi.org/10.1101/2025.10.23.681605
+Stevens L et al. 2025. Programmed DNA elimination was present in the last common ancestor of *Caenorhabditis* nematodes. bioRxiv. https://doi.org/10.1101/2025.10.23.681605
 
 Tintori SC et al. 2024. Environmental radiation exposure at Chornobyl has not systematically affected the genomes or chemical mutagen tolerance phenotypes of local worms. Proc Natl Acad Sci USA. 121:e2314793121. https://doi.org/10.1073/pnas.2314793121
+
+[dataset] University of Tennessee Knoxville. 2022a. The nematode *Oscheius tipulae* as a genetic model for programmed DNA elimination. NCBI BioProject. Dataset. PRJNA882448. https://www.ncbi.nlm.nih.gov/bioproject/PRJNA882448
+
+[dataset] University of Tennessee Knoxville. 2022b. The nematode *Oscheius tipulae* as a genetic model for programmed DNA elimination [END-seq]. NCBI BioProject. Dataset. PRJNA882850. https://www.ncbi.nlm.nih.gov/bioproject/PRJNA882850
+
+[dataset] University of Tennessee Knoxville. 2026. A sequence motif for DNA double-strand break and telomere healing during programmed DNA elimination. NCBI BioProject. Dataset. PRJNA1425020. https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1425020
 
 Wang J, Davis RE. 2014. Programmed DNA elimination in multicellular organisms. Curr Opin Genet Dev. 27:26–34. https://doi.org/10.1016/j.gde.2014.03.012
 
 Wang J et al. 2017. Comparative genome analysis of programmed DNA elimination in nematodes. Genome Res. 27:2001–2014. https://doi.org/10.1101/gr.225730.117
+
+[dataset] Wellcome Sanger Institute. 2020. *Oscheius tipulae* Promethion sequencing and chromosome level assembly. NCBI BioProject. Dataset. PRJNA644888. https://www.ncbi.nlm.nih.gov/bioproject/PRJNA644888
 
 Yao M-C, Zheng K, Yao C-H. 1987. A conserved nucleotide sequence at the sites of developmentally regulated chromosomal breakage in *Tetrahymena*. Cell. 48:779–788. https://doi.org/10.1016/0092-8674(87)90075-4
 

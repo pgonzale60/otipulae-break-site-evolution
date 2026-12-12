@@ -149,7 +149,7 @@ def main() -> None:
             "long read and is treated as unresolved. "
             "Dash-dot line, detection threshold (24.21); dashed line, weakest CEW1 site (28.06).\n\n"
             "**B.** The 399 candidate positions catalogued from telomere-junction reads in wild isolates "
-            "(Dockendorff et al. 2022, their Table S6), rescored on CEW1-patched: 25 coincide with break sites, "
+            "in Table S6 of Dockendorff et al. (2022), rescored on CEW1-patched: 25 coincide with break sites, "
             "24 lie within 500 bp of one, and none of the other 350 reaches the weakest CEW1 site (maximum −1.50). "
             "Lines as in A."
         ),
