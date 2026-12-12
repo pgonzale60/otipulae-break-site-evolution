@@ -1,29 +1,5 @@
 # Supplementary tables
 
-<!--
-Figure & Table Inventory (1:1 with draft.md, sequential from 1):
-Main Figures:
-  - Figure 1 (§2): 33-bp CBM PWM separation, min_substitutions, and 1,000 matched-control specificity test on nxOscTipu1.2.
-  - Figure 2 (§3): Boundary shift to outer-site CBMs at X-R and X-L (MAPQ >= 0 vs MAPQ >= 20 resolution of pdeDf106[sfe-XL]).
-  - Figure 3 (§4): Natural isolate boundary shifts among shared outer sites at IV-L.
-  - Figure 4 (§4): Somatic retention intervals for outward-shifted breaks in CEW1 and carrier coordinates.
-  - Figure 5 (§5): FAM10 copies by chromosome end (A); FAM03 unit spans and telomere orientation (B); CEZ-274 IV-L outer copy (C); V-L and X-L tandem duplications (D).
-  - Figure 6 (§5): Isolate tree with the four sites carrying deletions (PENDING).
-Supplementary Tables (1:1 below):
-  - Table S1 (§1, §2): Panel accessions, corrected DF pairings, ONT-anchored ends, and CEW1 nxOscTipu1.2 GRS intervals & 25 break sites.
-  - Table S2 (§1): Illumina 43-isolate x 12-end somatic-end call matrix (calibrated within-library call).
-  - Table S3 (§1): Reference-free break discovery (cbmdiscovery v1.0.0) benchmark and per-sample recovery (S3a–S3c).
-  - Table S4 (§2, Methods): Leave-one-family-out refits of the CBM matrix.
-  - Table S5 (§3): Re-analysis of published CBM-mutant and control WGS libraries on nxOscTipu1.2 (S5a summary of CBM-mutant classes; S5b–S5e locus audit, consensus-edit reconciliation, accessions, instability screen).
-  - Table S6 (§2, §3, §5): CEW1 CBM site genotypes, alleles and deletions across the 20 CEZ/DF assemblies (placeholder [S:site-genotypes]); S6d genotype table; S6e, read-spanning deletions at break sites.
-  - Table S7 (§3, §4): Ledger of derived chromosome ends (placeholder [T:ledger]).
-  - Table S8 (§4, §5): Shared subtelomeric blocks: orientation and TE content, flank-spanning support, FAM03 units, X-L.2 interior flank, Helitron-like region (S8a–S8e; placeholders [S:shared-blocks], [S:helitron]).
-  - Table S9 (§5): Isolate tree, site-state reconstruction, detectability audit and matched loss comparison (analysis 9).
-  - Table S10 (§2, Discussion): Width of the CBM matrix: flank composition and model comparison.
-  - Table S11 (§4): Polished CEW1 97 GRS gene models and retention-interval protein content.
-  - Table S12 (§5): Per-copy turnover of break sites and TEs near chromosome ends, primary and sensitivity results (analysis 9d).
--->
-
 ## Table S1. Isolate panel accessions, corrected DF assembly pairings, reconstructed germline ends, and CEW1 CEW1-patched GRS intervals & 25 END-seq break sites
 
 - **Isolate crosswalk & corrected pairings:** [isolate_accession_crosswalk.tsv](../../results/UNFROZEN/popgen/gbe_grs_review/isolate_accession_crosswalk.tsv) (43 isolates; 5 re-paired DF assemblies with read-to-assembly edit distance 0.0066–0.0095 and heterozygosity ≤0.22 SNVs/Mb; JU75 `GCA_037178755.1` excluded).
