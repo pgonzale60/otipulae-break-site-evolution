@@ -421,17 +421,22 @@ def add_panel_label(
     ha: str = "left",
     va: str = "bottom",
     fig_x: float | None = None,
+    fig_y: float | None = None,
     **kwargs: Any,
 ) -> mpl.text.Text:
     """Add a crisp bold panel letter outside the top-left corner of an axes.
 
-    `fig_x` places the letter at a figure-fraction x (y stays axes-relative), so letters of
-    axes with different left edges line up in one column.
+    `fig_x` / `fig_y` place the letter at a figure-fraction x / y (the other coordinate stays
+    axes-relative), so letters of axes with different edges line up in one column / row.
     """
-    transform = ax.transAxes
     if fig_x is not None:
         x = fig_x
-        transform = mpl.transforms.blended_transform_factory(ax.figure.transFigure, ax.transAxes)
+    if fig_y is not None:
+        y = fig_y
+    transform = mpl.transforms.blended_transform_factory(
+        ax.figure.transFigure if fig_x is not None else ax.transAxes,
+        ax.figure.transFigure if fig_y is not None else ax.transAxes,
+    )
     return ax.text(
         x,
         y,

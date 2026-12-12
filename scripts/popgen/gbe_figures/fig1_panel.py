@@ -45,6 +45,9 @@ TOTALS_BY_END_REL = (
     "somatic_end_totals_by_end.tsv"
 )
 
+# Shared figure-fraction y for the A–C letters; the panels' axes start at different heights.
+PANEL_LABEL_FIG_Y = 0.948
+
 # Panel C somatic-end placement categories (never use "canonical" or "alternative")
 CAT_BOUNDARY = "boundary"
 CAT_REARRANGED = "rearranged"
@@ -337,7 +340,7 @@ def build_figure() -> tuple[Path, Path, Path]:
         ha="left",
         color="#0F172A",
     )
-    add_panel_label(ax_tree, "A", x=-0.01, y=1.024)
+    add_panel_label(ax_tree, "A", x=-0.01, fig_y=PANEL_LABEL_FIG_Y)
 
     # Scale bar for substitutions/site in bottom-left below tree
     ax_sb = fig.add_subplot(outer_gs[1, 0])
@@ -431,7 +434,7 @@ def build_figure() -> tuple[Path, Path, Path]:
         spine.set_linewidth(0.5)
         spine.set_edgecolor("#64748B")
     ax_ends.set_title("Germline ends (21 assemblies)", fontsize=7.4, loc="left", pad=10)
-    add_panel_label(ax_ends, "B", x=-0.26, y=1.03)
+    add_panel_label(ax_ends, "B", x=-0.26, fig_y=PANEL_LABEL_FIG_Y)
 
     # Legends & Colorbar area (bottom-middle)
     ax_leg = fig.add_subplot(mid_gs[1, 0])
@@ -663,7 +666,7 @@ def build_figure() -> tuple[Path, Path, Path]:
     for spine in ax_som.spines.values():
         spine.set_visible(False)
     ax_som.set_title(f"Somatic ends ({n_ill} panel isolates)", fontsize=7.4, loc="left", pad=10)
-    add_panel_label(ax_som, "C", x=-0.28, y=1.024)
+    add_panel_label(ax_som, "C", x=-0.28, fig_y=PANEL_LABEL_FIG_Y)
 
     # Bottom strip: Unplaced ends per arm
     unplaced_counts = [totals_by_end[end][CAT_NOT_PLACED] for end in CHROM_ENDS]
