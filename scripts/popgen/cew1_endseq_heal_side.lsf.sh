@@ -5,7 +5,7 @@
 # scripts/popgen/cew1_endseq_run_meta.tsv); BAMs are those of cew1_endseq_map.lsf.sh.
 # Afterwards: python3 scripts/cew1_endseq_heal_side.py summarise inputs/run_meta.tsv out scan/*.tsv
 #BSUB -J "cew1_endseq_heal_side[1-16]"
-#BSUB -q normal
+#BSUB -q yesterday
 #BSUB -n 1
 #BSUB -M 2000
 #BSUB -R "select[mem>2000] rusage[mem=2000] span[hosts=1]"
