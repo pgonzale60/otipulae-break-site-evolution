@@ -43,6 +43,20 @@ Supplementary Tables (1:1 below):
 | X-L.3 | FAM03 | 0 | 3,824 |
 | V-L.3 | V-L boundary copy | 129 | 967 |
 
+**S1, CBM orientation at the CEW1 sites and the copied boundaries.** The 33-bp CBM is asymmetric: positions 1–4 are an A/T-rich extension that all 12 CEW1 retention boundaries keep on the retained side, since the matrix was fitted to windows oriented from retained to eliminated sequence. A site is standard when its motif lies that way relative to its chromosome end, and inverted when the extension faces the telomere. CEW1 sites were rescored on CEW1-patched with the scorer of the minimum-substitution analysis (best window within ±50 bp, both strands; [site_orientation.tsv](../../results/UNFROZEN/popgen/break_motif_origin/site_orientation/site_orientation.tsv)); copied boundaries are read from the isolate's healed reads or germline contig ([fig4bc_new_end_and_source.tsv](../../results/UNFROZEN/popgen/break_motif_origin/figure_inputs/handover/fig4bc_new_end_and_source.tsv)).
+
+| Sites | Family | Orientation | Evidence |
+|---|---|---|---|
+| 12 retention boundaries | FAM01, FAM02, FAM04–FAM09, FAM11–FAM14 | standard | By construction of the matrix |
+| I-L.2, V-L.3 | FAM02, FAM12 | standard | CEW1 rescoring |
+| I-L.3, III-R.2, V-R.2, X-L.2, X-L.3, X-R.2 | FAM03 | inverted | CEW1 rescoring |
+| IV-L.3, V-L.2, V-L.4 | FAM10 | inverted | CEW1 rescoring |
+| II-R.2, IV-L.2 | FAM06 | inverted | CEW1 rescoring |
+| CEZ-047 I-L boundary | FAM10 copy | inverted | ONT clip contig: telomere repeat joined to CBM positions 18–33, positions 1–17 replaced |
+| CEZ-107 III-L boundary | FAM10 copy | inverted | 41 telomere-joined ONT reads break inside the CBM |
+| DF5062 III-L boundary | FAM03 copy | inverted | 73 healed ONT reads |
+| CEZ-156 I-L; DF5111 III-L; DF5111 and DF5123 I-L | FAM10; FAM03-type; — | not called | Germline assembly only; eliminated-side motif half not recovered; junctions only |
+
 ## Table S2. Illumina 43-isolate × 12-end somatic-end call matrix
 
 One row per isolate-end (516). The call places the somatic end at the innermost site whose healed-read count meets the expectation fitted from the isolate's own retention boundaries (Supplementary Methods, Somatic-end calls); healed reads outward of the somatic end are not interpreted.

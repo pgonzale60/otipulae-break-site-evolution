@@ -1,0 +1,14 @@
+analysis: site_orientation (orientation of the CBM at the 25 CEW1 sites relative to the chromosome end)
+date: "2026-12-12"
+scripts:
+  - {path: scripts/popgen/cbm_site_orientation.py, role: "rescoring with the cbm_min_substitutions.py scorer (best window within +-50 bp, both strands) and strand call per site; run locally"}
+  - {path: scripts/popgen/build_cew1_patched.py, role: "genome rebuilt from GCA_013425905.1 (ENA) for this run; output sha256 checked"}
+inputs:
+  motif: {path: configs/motifs/nxOscTipu1.2.cbm_hit_r25.meme, sha256: 64241287ab720417b0e7654cbb8cb612120b0d4a02b6fc84046fc43d57fb1dee}
+  genome: {path: "CEW1-patched (nxOscTipu1.2.primary.fa), rebuilt by build_cew1_patched.py", sha256: 7bbc821bde65e346c533361382d3a2c56b316f23beb7e6a363bf37758c1a2f09}
+  sites: {path: results/UNFROZEN/popgen/break_motif_origin/site_ids/site_ids.tsv, sha256: ef33168662172284f66f78957fe7405a2e86afff5643c6cc788d5b82c18ac0b5}
+outputs:
+  site_orientation.tsv: "25 sites: score (equals min_substitutions/site_scores.tsv), best strand, strand expected for a CBM read retained -> eliminated on that end (- on left ends, + on right ends), standard / inverted"
+results_summary:
+  orientation: "12 of 12 canonical boundaries standard (by construction: the matrix was fitted to windows oriented retained -> eliminated); 11 of 13 outer sites inverted (FAM03 x6, FAM10 x3, II-R.2, IV-L.2), 2 standard (I-L.2, V-L.3)"
+  copied_boundaries: "from figure_inputs/handover/fig4bc_new_end_and_source.tsv (sha256 a593def20afa499e2c4d2d84d05af52e416187b88ebbb044ac317b2ec9ec6f42), strand_to_telomere '+' = same strand as CEW1 V-L.4 (inverted): CEZ-047 I-L FAM10 copy (ONT clip contig: telomere joined to CBM positions 18-33), CEZ-107 III-L FAM10 copy (41 telomere-joined ONT reads inside the CBM), DF5062 III-L FAM03 copy (73 healed ONT reads) are inverted and heal on the retained side. Not called: CEZ-156 I-L (same arrangement, germline assembly only), DF5111 III-L (eliminated-side motif half not recovered), DF5111/DF5123 I-L (junctions only)."
