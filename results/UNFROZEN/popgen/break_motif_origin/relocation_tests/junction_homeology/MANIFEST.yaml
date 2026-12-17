@@ -16,10 +16,11 @@ commands:
 outputs:
   - junctions.tsv (13 switches; microhomology, non-templated bp, parental homeology vs 400 random windows, telomeric repeats)
   - junction_alignments.txt (carrier / recipient / donor at each switch)
-  - fam10_block_edges.tsv (46 anchored FAM10 blocks; ITS at edges; placement of the sequence beyond the inner edge)
+  - fam10_block_edges.tsv (46 anchored FAM10 blocks; end of donor homology vs nearest CEW1 ITS; flank cluster and placement of the 300 bp beyond it)
 results_summary:
   junction_microhomology: '0-1 bp at all 13 switches; parental homeology at background (best local alignment spans the switch in 0 of 13)'
   junction_position_vs_cew1_heal: 'CEZ type +11; DF5111/DF5123 inner +61, outer -170; DF5062 I-L +132; DF5103 +742; III-L +644, +2312, +3067'
   telomeric_junction: 'DF5103 only: FAM10 unit ITS (IV:28148) + (GCCTAA)x3+ joined to I:27927'
-  fam10_inner_edge_ITS: '30/46 inner edges with (GCCTAA)>=2 within -50..+350 bp (21 at +169..+182); background 0.0065 per 400 bp'
-  beyond_inner_edge_at_cbm: '2/40 within 50 bp of a CEW1 break site'
+  fam10_homology_ends_at_ITS: '33/46 blocks: donor homology ends within 15 bp (median +1) of the last base of the unit ITS (V:23502 x26, V:28400 x3, IV:28147 x3, V:19139 x1); no per-block chance null (shared descent, ITS-rich subtelomeres)'
+  fam10_flank_contexts: '26 flank clusters among 32 ITS-ending blocks with >=150 bp flank; flanks on 9 chromosome ends or internal'
+  beyond_inner_end_at_cbm: '3/41 flanks within 50 bp of a CEW1 break site'

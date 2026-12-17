@@ -6,8 +6,10 @@ Questions
      CEW1 somatic healing position of the resident break site (I-L.1, III-L.1)?
   2. Homeology: is there shared sequence at the switch between recipient and donor
      (exact microhomology, and parental homeology over +-150 bp scored against random genomic windows)?
-  3. Relocated FAM10 blocks: what bounds them? Edges are classified for interstitial telomeric
-     repeats (ITS, (GCCTAA)>=2) and for the nearest CEW1 break site of the sequence beyond the inner edge.
+  3. Relocated FAM10 blocks: what bounds them? Donor homology is extended past the minimap2 inner edge
+     by local alignment to CEW1; its end is compared with the nearest CEW1 interstitial telomeric repeat
+     (ITS, (GCCTAA)>=2). The carrier sequence beyond the end of donor homology is clustered across blocks
+     (distinct flanks = distinct junction contexts) and placed by BLAST.
 
 Subcommands
   run OUTDIR      all tests; writes junctions.tsv, junction_alignments.txt, fam10_block_edges.tsv
@@ -251,16 +253,67 @@ def run_junctions(ctx, carriers):
         print(name, "done", file=sys.stderr)
     pd.DataFrame(rows).to_csv(os.path.join(ctx.out, "junctions.tsv"), sep="\t", index=False)
     open(os.path.join(ctx.out, "junction_alignments.txt"), "w").write("\n".join(aln))
-    # background rate of (GCCTAA|TTAGGC){2,} per 400 bp
-    g = sum(len(regex.findall("(?:GCCTAA){2,}", s)) + len(regex.findall("(?:TTAGGC){2,}", s)) for s in ctx.ref.values())
-    return g / sum(len(s) for s in ctx.ref.values()) * 400
 
 
 # --------------------------------------------------------------------------- FAM10 blocks
 DONOR_REGIONS = {"V": (17000, 31000), "IV": (24500, 29500)}
+EXT_PAD, EXT_LEN = 30, 600  # homology extension: carrier and CEW1 from 30 bp before the edge to 600 bp past it
+ITS_TOL = 15  # donor homology "ends at the ITS" if its last base is within this of the ITS's last base
+FLANK = 300  # carrier sequence beyond the end of donor homology
+FLANK_MIN, FLANK_SAME = 150, 120  # min flank length to cluster; local score (first 250 bp) to join a cluster
+
+# extension anchored at the edge: global alignment with free right-end gaps, trimmed where the cumulative score
+# peaks (X-drop). Match +1 / mismatch -2 keeps a positive drift at ~80% identity and a negative one on unrelated sequence.
+# Gap -3/-1 bridges the 15-28-bp indel just past V:23,293; -4/-2 does not (REPORT §4).
+EXT_MATCH, EXT_MM, EXT_GO, EXT_GE = 1, -2, -3, -1
+EXT_ALN = Align.PairwiseAligner()
+EXT_ALN.mode = "global"
+EXT_ALN.match_score, EXT_ALN.mismatch_score = EXT_MATCH, EXT_MM
+EXT_ALN.open_gap_score, EXT_ALN.extend_gap_score = EXT_GO, EXT_GE
+EXT_ALN.open_right_insertion_score = EXT_ALN.extend_right_insertion_score = 0
+EXT_ALN.open_right_deletion_score = EXT_ALN.extend_right_deletion_score = 0
+# stricter local aligner for flank identity
+FLANK_ALN = Align.PairwiseAligner()
+FLANK_ALN.mode = "local"
+FLANK_ALN.match_score, FLANK_ALN.mismatch_score = 1, -2
+FLANK_ALN.open_gap_score, FLANK_ALN.extend_gap_score = -3, -1
 
 
-def run_blocks(ctx, its_bg):
+def extend_homology(ctx, so, qe, tch, te):
+    """Last CEW1 base (1-based) and carrier index (0-based, exclusive) of donor homology continuing from the edge.
+
+    Both sequences start EXT_PAD bp before the minimap2 edge, where they are already aligned.
+    """
+    c = so[qe - EXT_PAD:qe + EXT_LEN]
+    t0 = te - EXT_PAD
+    d = ctx.ref[tch][t0:te + EXT_LEN]
+    qa, ta = EXT_ALN.align(c, d)[0].aligned
+    # cumulative score counted from the edge (the first EXT_PAD bp are the minimap2-aligned anchor)
+    score, best, best_q, best_t, prev = 0, 0, EXT_PAD, EXT_PAD, None
+    for (q1, q2), (t1, t2) in zip(qa, ta):
+        if prev is not None and q1 >= EXT_PAD:
+            for g in (q1 - prev[0], t1 - prev[1]):
+                if g:
+                    score += EXT_GO + EXT_GE * (g - 1)
+        for k in range(max(0, EXT_PAD - q1), q2 - q1):
+            score += EXT_MATCH if c[q1 + k] == d[t1 + k] else EXT_MM
+            if score > best:
+                best, best_q, best_t = score, q1 + k + 1, t1 + k + 1
+        prev = (q2, t2)
+    return max(te, t0 + best_t), max(qe, qe - EXT_PAD + best_q)
+
+
+def nearest_its_end(ctx, tch, pos):
+    """Signed distance from pos to the last base of the nearest CEW1 (GCCTAA)>=2 run within 1 kb, and that base."""
+    lo = max(0, pos - 1000)
+    ends = [lo + m.end() for m in regex.finditer("(?:GCCTAA){2,}", ctx.ref[tch][lo:pos + 1000])]
+    if not ends:
+        return None, None
+    e = min(ends, key=lambda x: abs(pos - x))
+    return pos - e, e
+
+
+def run_blocks(ctx):
     wins = {r.id: str(r.seq).upper() for r in SeqIO.parse(gzip.open(os.path.join(ctx.inp, "fam10_block_windows.fa.gz"), "rt"), "fasta")}
     dfa, wfa = os.path.join(ctx.work, "donor.fa"), os.path.join(ctx.work, "wins.fa")
     with open(dfa, "w") as f:
@@ -294,7 +347,9 @@ def run_blocks(ctx, its_bg):
         qs, qe = (r.qs, r.qe) if r.st == "+" else (L - r.qe, L - r.qs)
         inner_its = [(m.start() - 50, (m.end() - m.start()) // 6) for m in regex.finditer("(?:GCCTAA){2,}", so[max(0, qe - 50):qe + 350])]
         outer_its = [(m.start() - 350, (m.end() - m.start()) // 6) for m in regex.finditer("(?:GCCTAA){2,}", so[max(0, qs - 350):qs + 50])]
-        beyond = so[qe:qe + 400]
+        hom_end, hom_q = extend_homology(ctx, so, qe, r.tch, r.Te)
+        its_dist, its_end = nearest_its_end(ctx, r.tch, hom_end)
+        beyond = so[hom_q:hom_q + FLANK]
         hit, site = "", ""
         if len(beyond) >= 100:
             d = ctx.blast(beyond, ws=11, ev=1e-10)
@@ -310,12 +365,30 @@ def run_blocks(ctx, its_bg):
                          cew1_unit=f"{r.tch}:{r.Ts + 1}-{r.Te}", inner_edge_at_contig_end=qe >= L - 50,
                          outer_edge_at_contig_end=qs <= 50, inner_ITS_offsets=str(inner_its), outer_ITS_offsets=str(outer_its),
                          inner_has_ITS=bool(inner_its), outer_has_ITS=bool(outer_its),
+                         hom_end_cew1=f"{r.tch}:{hom_end}", hom_extended_bp=hom_end - r.Te,
+                         nearest_cew1_ITS_end=f"{r.tch}:{its_end}" if its_end else "", hom_end_minus_ITS_end=its_dist,
+                         ends_at_ITS=its_dist is not None and abs(its_dist) <= ITS_TOL,
+                         flank_len=len(beyond), flank=beyond,
                          beyond_inner_top_hit=hit, beyond_inner_nearest_site=str(site)))
-    E = pd.DataFrame(rows).drop_duplicates(["isolate", "contig", "cew1_unit"])
-    E.to_csv(os.path.join(ctx.out, "fam10_block_edges.tsv"), sep="\t", index=False)
+    E = pd.DataFrame(rows).drop_duplicates(["isolate", "contig", "cew1_unit"]).reset_index(drop=True)
+    # cluster flanks beyond the end of donor homology (greedy, first 250 bp)
+    reps, cl = [], []
+    for f in E.flank:
+        if len(f) < FLANK_MIN:
+            cl.append("")
+            continue
+        k = next((i for i, g in enumerate(reps) if FLANK_ALN.score(f[:250], g[:250]) >= FLANK_SAME), None)
+        if k is None:
+            reps.append(f)
+            k = len(reps) - 1
+        cl.append(f"F{k}")
+    E["flank_cluster"] = cl
+    E.drop(columns="flank").to_csv(os.path.join(ctx.out, "fam10_block_edges.tsv"), sep="\t", index=False)
     inner = E[~E.inner_edge_at_contig_end]
-    print(f"blocks {len(E)}; inner edges with ITS within -50..+350: {inner.inner_has_ITS.sum()}/{len(inner)}; "
-          f"background P(run in 400 bp) {its_bg:.4f}", file=sys.stderr)
+    at = inner[inner.ends_at_ITS]
+    ctx_n = at.flank_cluster[at.flank_cluster != ""]
+    print(f"blocks {len(E)}; donor homology ends within {ITS_TOL} bp of a CEW1 ITS: {len(at)}/{len(inner)}; "
+          f"distinct flanks beyond it: {ctx_n.nunique()} of {len(ctx_n)} with >= {FLANK_MIN} bp", file=sys.stderr)
 
 
 def main():
@@ -323,8 +396,8 @@ def main():
         sys.exit(__doc__)
     ctx = Ctx(sys.argv[2])
     carriers = load_carriers(ctx)
-    its_bg = run_junctions(ctx, carriers)
-    run_blocks(ctx, its_bg)
+    run_junctions(ctx, carriers)
+    run_blocks(ctx)
 
 
 if __name__ == "__main__":
