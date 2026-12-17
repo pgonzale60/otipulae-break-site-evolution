@@ -1,0 +1,25 @@
+analysis: 'junction_homeology (homeology and junction-position tests at copied chromosome-end blocks: I-L, III-L copy arrangements; relocated FAM10 blocks)'
+date: '2026-12-17'
+report: REPORT.md
+scripts:
+  main: scripts/popgen/junction_homeology.py (run OUTDIR; local; blastn 2.x, minimap2, biopython, pandas, numpy, regex)
+  fetch: scripts/popgen/junction_homeology_fetch.py (Farm22; windows around FAM10 anchors from the 20 assemblies in cbm_hunt/inputs/genomes21.tsv)
+inputs:
+  - inputs/nxOscTipu1.2.primary.fa (gitignored; Farm22 $SCRATCH/Oscheius_tipulae/popgen_6a/ref/nxOscTipu1.2.primary.fa, sha256 7bbc821bde65e346c533361382d3a2c56b316f23beb7e6a363bf37758c1a2f09)
+  - inputs/clip/<isolate>/I-L.1.{clip_contigs.fa,clip_contigs.paf,junctions.tsv} (8 I-L carriers; copied from Farm22 $WF/PDE_origin/results/UNFROZEN/popgen/break_motif_origin/cbm_isolate_sites/inputs/relaxed/)
+  - inputs/fam10_block_windows.fa.gz (fetch script; +-14 kb around each non-CEW1 anchor in site_usage_matrix/somatic_end/fam10_blocks_by_end.tsv)
+  - ../iiil/inputs/extract/{CEZ-107,DF5062,DF5111}.iiil_end.fa.gz
+  - site_ids/site_ids.tsv; site_usage_matrix/junctions_raw.tsv (CEW1 healing positions I:27184, III:16298, hard-coded as HEAL)
+commands:
+  - "f22: python3 junction_homeology_fetch.py genomes21.tsv fam10_blocks_by_end.tsv | gzip > inputs/fam10_block_windows.fa.gz"
+  - python3 scripts/popgen/junction_homeology.py run results/UNFROZEN/popgen/break_motif_origin/relocation_tests/junction_homeology
+outputs:
+  - junctions.tsv (13 switches; microhomology, non-templated bp, parental homeology vs 400 random windows, telomeric repeats)
+  - junction_alignments.txt (carrier / recipient / donor at each switch)
+  - fam10_block_edges.tsv (46 anchored FAM10 blocks; ITS at edges; placement of the sequence beyond the inner edge)
+results_summary:
+  junction_microhomology: '0-1 bp at all 13 switches; parental homeology at background (best local alignment spans the switch in 0 of 13)'
+  junction_position_vs_cew1_heal: 'CEZ type +11; DF5111/DF5123 inner +61, outer -170; DF5062 I-L +132; DF5103 +742; III-L +644, +2312, +3067'
+  telomeric_junction: 'DF5103 only: FAM10 unit ITS (IV:28148) + (GCCTAA)x3+ joined to I:27927'
+  fam10_inner_edge_ITS: '30/46 inner edges with (GCCTAA)>=2 within -50..+350 bp (21 at +169..+182); background 0.0065 per 400 bp'
+  beyond_inner_edge_at_cbm: '2/40 within 50 bp of a CEW1 break site'

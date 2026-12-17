@@ -1,0 +1,14 @@
+junction	carrier	arrangement	side	recipient	recipient_allele	recipient_dist_from_cew1_heal_bp	donor	donor_nearest_site	carrier_edge0	nontemplated_bp	overlap_bp	microhomology_bp	homeology_score	null_median	null_p	best_local_aln_spans_switch	GCCTAA_pm80	TTAGGC_pm80	note
+CEZ-047 I-L	CEZ-047	I-L FAM10 (CEZ type)	inner	I:27196	CEW1	11	IV:7414621(+)	(3765432, 'IV-R.1')	4993	8	0	0	20.0	18.0	0.2725	False	0	1	donor is a ~160-bp dispersed repeat (>=6 copies at >=96%)
+CEZ-138 I-L	CEZ-138	I-L FAM10 (CEZ type)	inner	I:27196	CEW1	11	IV:7414621(+)	(3765432, 'IV-R.1')	12894	8	0	0	20.0	18.0	0.2725	False	0	1	as CEZ-047
+CEZ-156 I-L	CEZ-156	I-L FAM10 (CEZ type)	inner	I:27196	CEW1	11	IV:7414621(+)	(3765432, 'IV-R.1')	3679	8	0	0	20.0	18.0	0.2725	False	0	1	as CEZ-047
+CEZ-263 I-L	CEZ-263	I-L FAM10 (CEZ type)	inner	I:27196	CEW1	11	IV:7414621(+)	(3765432, 'IV-R.1')	3944	8	0	0	20.0	18.0	0.2725	False	0	1	as CEZ-047
+DF5062 I-L	DF5062	I-L FAM10 (DF5062)	inner	I:27317	CEW1	132	V:8237614(+)	(2546082, 'V-R.1')	28588	31	0	0	18.0	18.0	0.635	False	0	0	donor block V:8,235,454-8,237,614 internal
+DF5103 I-L	DF5103	I-L FAM10 (DF5103)	inner	I:27927	CEW1	742	IV:28148(+)	(1892, 'IV-L.3')	2789	5	0	0	16.0	18.0	0.93	False	4	0	donor = IV-L.3-type FAM10 unit IV:26,256-28,148 ending in its ITS
+DF5111 I-L inner	DF5111	I-L FAM10 (SML insert)	inner	I:27246	nonCEW1_IL	61	X:11142099(-)	(33682, 'X-R.1')	15211	11	0	0	17.0	18.0	0.8125	False	0	0	donor X internal (180 kb from X-R)
+DF5123 I-L inner	DF5123	I-L FAM10 (SML insert)	inner	I:27246	nonCEW1_IL	61	X:11142099(-)	(33682, 'X-R.1')	14657	11	0	0	17.0	18.0	0.8125	False	0	0	as DF5111
+DF5111 I-L outer	DF5111	I-L FAM10 (SML insert)	outer	I:27015	CEW1	-170	X:11145964(-)	(29817, 'X-R.1')	12885	0	0	0	16.0	18.0	0.9275	False	0	0	outer side of the 2.35-kb insert
+DF5123 I-L outer	DF5123	I-L FAM10 (SML insert)	outer	I:27015	CEW1	-170	X:11145964(-)	(29817, 'X-R.1')	12331	0	0	0	16.0	18.0	0.9275	False	0	0	as DF5111
+CEZ-107 III-L	CEZ-107	III-L A (FAM10)	inner	III:16943	CEW1	644	V:1301506(-)	(1270836, 'V-L.1')	19782	63	0	0	27.0	18.0	0.0075	False	0	0	donor ~200-bp repeat (>=2 copies)
+DF5062 III-L	DF5062	III-L B (FAM03)	inner	III:18611	CEW1	2312	III:212584(-)	(196280, 'III-L.1')	72724	67	0	0	18.0	18.0	0.61	False	0	0	weak donor hit (81%)
+DF5111 III-L	DF5111	III-L C (FAM03)	inner	III:19366	CEW1	3067	III:21159(+)	(4855, 'III-L.1')	17062	0	0	1	20.0	18.0	0.3025	False	0	0	donor = III 1.8 kb inward, same orientation (local duplication)

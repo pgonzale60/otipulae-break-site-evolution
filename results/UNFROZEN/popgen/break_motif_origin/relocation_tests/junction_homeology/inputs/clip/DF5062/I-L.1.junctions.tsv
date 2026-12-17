@@ -1,0 +1,10 @@
+set	side	median_junction	min	max	n_reads	n_mapq20	nearest_target	dist_bp
+ont	right	7160	7160	7160	1	0	I-L.1	20002
+ont	left	8997	8997	8997	1	0	I-L.1	18165
+ont	left	9644	9644	9644	1	1	I-L.1	17518
+ont	right	14743	14737	14744	4	4	I-L.1	12419
+ont	left	19813	19813	19813	4	4	I-L.1	7349
+ont	left	20976	20976	20991	3	2	I-L.1	6186
+ont	left	22274	22274	22274	1	1	I-L.1	4888
+ont	right	26113	26113	26113	2	2	I-L.1	1049
+ont	left	31293	31293	31300	11	11	I-L.1	4079
