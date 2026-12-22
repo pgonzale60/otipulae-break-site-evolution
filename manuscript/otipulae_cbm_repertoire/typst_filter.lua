@@ -1,8 +1,8 @@
 -- pandoc Lua filter for build_pdf.py (markdown -> Typst PDF).
 -- Metadata: figdir (absolute PNG directory), msdir (absolute manuscript directory),
--- supplement (supplement PDF file name).
+-- supplement (supplement PDF file name), datadoi (optional URL replacing links to repository files).
 
-local figdir, msdir, supplement
+local figdir, msdir, supplement, datadoi
 
 local function raw(s) return pandoc.RawBlock("typst", s) end
 
@@ -10,6 +10,12 @@ local function is_legend(para)
   local first = para.content[1]
   if not first then return false end
   if first.t == "Strong" and pandoc.utils.stringify(first):match("^Fig%. %d") then return true end
+  return false
+end
+
+-- Alt text is supplied with the figures at submission, not printed in the review PDF;
+-- it stays in draft.md and <stem>.legend.md.
+local function is_alt_text(para)
   return pandoc.utils.stringify(para):match("^Alt text:") ~= nil
 end
 
@@ -17,6 +23,7 @@ function Meta(meta)
   figdir = pandoc.utils.stringify(meta.figdir or "")
   msdir = pandoc.utils.stringify(meta.msdir or "")
   supplement = pandoc.utils.stringify(meta.supplement or "")
+  datadoi = pandoc.utils.stringify(meta.datadoi or "")
 end
 
 function Image(img)
@@ -32,7 +39,8 @@ function Link(link)
   if t == "supplementary.md" or t == "data-availability.md" then
     link.target = supplement
   elseif not t:match("^%a[%w+.-]*:") and not t:match("^#") then
-    link.target = "file://" .. msdir .. "/" .. t
+    -- The deposit mirrors the repository layout (data-availability.md), so the DOI stands in for every file.
+    link.target = datadoi ~= "" and datadoi or ("file://" .. msdir .. "/" .. t)
   end
   return link
 end
@@ -41,6 +49,9 @@ function Para(para)
   -- A figure starts a fresh page so it is never squeezed below a paragraph.
   if #para.content == 1 and para.content[1].t == "Image" then
     return { raw("#pagebreak(weak: true)"), para }
+  end
+  if is_alt_text(para) then
+    return {}
   end
   if is_legend(para) then
     return { raw("#[#set text(size: 9pt)"), para, raw("]") }

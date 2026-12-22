@@ -42,7 +42,7 @@ FAM03_UNITS_REL = (
 TANDEM_UNITS_REL = (
     "results/UNFROZEN/popgen/break_motif_origin/figure_inputs/handover/fig5b_tandem_units.tsv"
 )
-# Panel letters: A and E share a left column, B–D a right column; A and B share the top row.
+# Panel letters: A (tandem duplications) spans the top row; B sits left and C–E right in the bottom row.
 PANEL_LABEL_LEFT_X = 0.012
 PANEL_LABEL_RIGHT_X = 0.46
 PANEL_LABEL_TOP_Y = 0.965
@@ -482,7 +482,7 @@ def build_figure() -> tuple[Path, Path, Path]:
         2,
         1,
         figure=fig,
-        height_ratios=[1.38, 0.88],
+        height_ratios=[0.88, 1.38],
         hspace=0.30,
         left=0.095,
         right=0.97,
@@ -490,8 +490,8 @@ def build_figure() -> tuple[Path, Path, Path]:
         bottom=0.06,
     )
 
-    # Top row: left A (FAM10 copies) + right column B (FAM03 unit), C (orientation) and D (CEZ-274)
-    gs_a = gridspec.GridSpecFromSubplotSpec(1, 2, subplot_spec=outer[0], width_ratios=[1.05, 1.15], wspace=0.28)
+    # Bottom row: left B (FAM10 copies) + right column C (FAM03 unit), D (orientation) and E (CEZ-274)
+    gs_a = gridspec.GridSpecFromSubplotSpec(1, 2, subplot_spec=outer[1], width_ratios=[1.05, 1.15], wspace=0.28)
     ax_fam10 = fig.add_subplot(gs_a[0, 0])
 
     gs_a_right = gridspec.GridSpecFromSubplotSpec(
@@ -501,8 +501,8 @@ def build_figure() -> tuple[Path, Path, Path]:
     ax_orient = fig.add_subplot(gs_a_right[1])
     ax_cez = fig.add_subplot(gs_a_right[2])
 
-    # Panel E: bottom row split into V-L and X-L tandem duplications
-    gs_b = gridspec.GridSpecFromSubplotSpec(1, 2, subplot_spec=outer[1], width_ratios=[1.0, 1.12], wspace=0.22)
+    # Panel A: top row split into V-L and X-L tandem duplications
+    gs_b = gridspec.GridSpecFromSubplotSpec(1, 2, subplot_spec=outer[0], width_ratios=[1.0, 1.12], wspace=0.22)
     ax_vl = fig.add_subplot(gs_b[0, 0])
     ax_xl = fig.add_subplot(gs_b[0, 1])
 
@@ -511,30 +511,36 @@ def build_figure() -> tuple[Path, Path, Path]:
     _plot_cez274_consequence(ax_cez, cez_rows)
     _plot_panel_e(ax_vl, ax_xl, tandem_rows)
 
-    add_panel_label(ax_fam10, "A", fig_x=PANEL_LABEL_LEFT_X, fig_y=PANEL_LABEL_TOP_Y)
-    add_panel_label(ax_fam03, "B", fig_x=PANEL_LABEL_RIGHT_X, fig_y=PANEL_LABEL_TOP_Y)
-    add_panel_label(ax_orient, "C", fig_x=PANEL_LABEL_RIGHT_X, y=1.18)
-    add_panel_label(ax_cez, "D", fig_x=PANEL_LABEL_RIGHT_X, y=1.10)
-    add_panel_label(ax_vl, "E", fig_x=PANEL_LABEL_LEFT_X, y=1.06)
+    add_panel_label(ax_vl, "A", fig_x=PANEL_LABEL_LEFT_X, fig_y=PANEL_LABEL_TOP_Y)
+    add_panel_label(ax_fam10, "B", fig_x=PANEL_LABEL_LEFT_X, y=1.06)
+    add_panel_label(ax_fam03, "C", fig_x=PANEL_LABEL_RIGHT_X, y=1.06)
+    add_panel_label(ax_orient, "D", fig_x=PANEL_LABEL_RIGHT_X, y=1.18)
+    add_panel_label(ax_cez, "E", fig_x=PANEL_LABEL_RIGHT_X, y=1.10)
 
     pdf_path, png_path, _tif_path = save_figure(fig, FIGURES_DIR / "fig5_copied_sites")
     plt.close(fig)
 
     legend_path = write_legend_md(
         FIGURES_DIR / "fig5_copied_sites.legend.md",
-        title="Copied break sites ride on sequence shared among chromosome ends and keep their orientation to the telomere.",
+        title="Break sites spread by tandem duplication within ends and by copying between them.",
         legend=(
-            "(A–D) Copying between chromosome ends. (A) Individual positions of the 58 FAM10 "
+            "(A) Tandem duplications within chromosome ends in CEW1, drawn telomere-left. "
+            "Left: V-L 4.8-kb/4.9-kb tandem units (99.73% identity), pairing V-L.4 with V-L.3 "
+            "in Unit 1 and V-L.2 with V-L.1 in Unit 2, with dotted lines linking corresponding "
+            "FAM10 and FAM12 sites. Right: X-L 21.6-kb tandem units (99.88% identity) holding "
+            "X-L.3 and X-L.2 at matching offsets, with the retention boundary X-L.1 outside Unit 2 "
+            "(linked to the pdeDf106 mutant shift in Figure 2C). "
+            "(B–E) Copying between chromosome ends. (B) Individual positions of the 58 FAM10 "
             "copies across 21 assemblies grouped by chromosome end (53 placed copies across all "
             "12 ends, all pointing outward; the 5 unplaced copies, without tip distance or "
             "orientation, are counted in the key); blue bars indicate longer shared "
-            "blocks (1 kb or longer) carrying the shorter repeat. (B) The 5.1-kb FAM03 "
+            "blocks (1 kb or longer) carrying the shorter repeat. (C) The 5.1-kb FAM03 "
             "unit compared with spans of qualifying matching hits pooled across reference copies "
             "in five isolates whose near edge lies within 7 kb of another chromosome tip (labels "
             "give the span of matching hits and, in parentheses, the best-matching reference site "
-            "rather than a proven donor). (C) Telomere-orientation counts "
+            "rather than a proven donor). (D) Telomere-orientation counts "
             "shown separately for shared end blocks (1,652 of 1,736 conserved) and placed FAM10 "
-            "repeats (53 of 53 outward). (D) CEZ-274 IV-L drawn telomere-left with "
+            "repeats (53 of 53 outward). (E) CEZ-274 IV-L drawn telomere-left with "
             "the same glyphs as Figure 4B, showing a FAM10 copy 2.96 kb outward of IV-L.1 while "
             "the somatic telomere remains at IV-L.1 (shaded grey, eliminated DNA; unshaded, "
             "retained DNA). "
@@ -543,19 +549,13 @@ def build_figure() -> tuple[Path, Path, Path]:
             "individual break sites or matching reference copies numbered from the tip within an "
             "end; FAM03, FAM09, FAM10 and FAM12 are break-site repeat families; CEZ-083, CEZ-138, "
             "CEZ-274, DF5062, DF5110, DF5111 and CEW1 are isolate or assembly identifiers; "
-            "bp, base pairs; kb, kilobases; Tip, chromosome tip (telomere-proximal end). "
-            "(E) Tandem duplications within chromosome ends in CEW1, drawn telomere-left. "
-            "Left: V-L 4.8-kb/4.9-kb tandem units (99.73% identity), pairing V-L.4 with V-L.3 "
-            "in Unit 1 and V-L.2 with V-L.1 in Unit 2, with dotted lines linking corresponding "
-            "FAM10 and FAM12 sites. Right: X-L 21.6-kb tandem units (99.88% identity) holding "
-            "X-L.3 and X-L.2 at matching offsets, with the retention boundary X-L.1 outside Unit 2 "
-            "(linked to the pdeDf106 mutant shift in Figure 2C)."
+            "bp, base pairs; kb, kilobases; Tip, chromosome tip (telomere-proximal end)."
         ),
         alt_text=(
-            "Five-panel figure showing between-end copying of FAM10 repeats (Panel A), the 5.1-kb "
-            "FAM03 unit (Panel B), conserved telomere orientation (Panel C), CEZ-274 IV-L, where a "
-            "FAM10 copy outward of IV-L.1 leaves the somatic end unchanged (Panel D), and within-end "
-            "tandem duplications at V-L and X-L in CEW1 (Panel E)."
+            "Five-panel figure showing within-end tandem duplications at V-L and X-L in CEW1 (Panel A), "
+            "between-end copying of FAM10 repeats (Panel B), the 5.1-kb FAM03 unit (Panel C), conserved "
+            "telomere orientation (Panel D) and CEZ-274 IV-L, where a FAM10 copy outward of IV-L.1 "
+            "leaves the somatic end unchanged (Panel E)."
         ),
     )
     return pdf_path, png_path, legend_path

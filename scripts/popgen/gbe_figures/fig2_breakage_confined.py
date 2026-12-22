@@ -427,7 +427,7 @@ def plot_panel_b(
         color="#D55E00",
         alpha=0.55,
         edgecolor="none",
-        label="Eliminated GRS non-site",
+        label="Eliminated non-site",
         zorder=3,
     )
 
@@ -554,7 +554,7 @@ def plot_panel_c(ax: plt.Axes, handover_cov: dict[tuple[str, str, str], float]) 
     ax.set_title("Mutant boundary shifts (telomere-left)", fontsize=7.4, pad=4)
 
     # Column header for per-library GRS/flank MAPQ >= 20 depth bars
-    ax.text(1.03, 6.72, "GRS/flank\n(MAPQ≥20)", fontsize=6.0, fontweight="bold", color="#334155", ha="left", va="bottom")
+    ax.text(1.03, 6.72, "Distal/flank\n(MAPQ≥20)", fontsize=6.0, fontweight="bold", color="#334155", ha="left", va="bottom")
 
     y_bases = [5.35, 2.55, -0.15]
     bar_h = 0.38
@@ -671,17 +671,17 @@ def plot_panel_d(
     xs_grs = [k + width / 2 for k in ks]
 
     ax.bar(xs_ret, ret_24, width=width, color="#93C5FD", alpha=0.65, edgecolor="#60A5FA", linewidth=0.4, label="Retained (≥ 24.21, detection threshold)", zorder=2)
-    ax.bar(xs_grs, grs_24, width=width, color="#FDBA74", alpha=0.65, edgecolor="#FB923C", linewidth=0.4, label="Eliminated GRS (≥ 24.21)", zorder=2)
+    ax.bar(xs_grs, grs_24, width=width, color="#FDBA74", alpha=0.65, edgecolor="#FB923C", linewidth=0.4, label="Eliminated (≥ 24.21)", zorder=2)
 
     ax.bar(xs_ret, ret_28, width=width * 0.72, color="#0072B2", edgecolor="#0F172A", linewidth=0.4, label="Retained (≥ 28.06, weakest site)", zorder=3)
-    ax.bar(xs_grs, grs_28, width=width * 0.72, color="#D55E00", edgecolor="#0F172A", linewidth=0.4, label="Eliminated GRS (≥ 28.06)", zorder=3)
+    ax.bar(xs_grs, grs_28, width=width * 0.72, color="#D55E00", edgecolor="#0F172A", linewidth=0.4, label="Eliminated (≥ 28.06)", zorder=3)
 
     ax.bar([0.0], [sites_k0], width=0.55, color="#0F766E", edgecolor="#0F172A", linewidth=0.6, label="25 CEW1 break sites (k = 0)", zorder=4)
     ax.text(0.0, sites_k0 * 1.4, "25\nsites", ha="center", va="bottom", fontsize=6.0, fontweight="bold", color="#0F766E")
 
     ax.scatter([1.0], [1.0], s=18, marker="x", color="#0F172A", linewidths=0.9, zorder=5)
     ax.annotate(
-        "k=1: 0 non-site (either threshold)\nk=2: 3 retained (28.06);\n15 retained + 3 GRS (24.21)",
+        "k=1: 0 non-site (either threshold)\nk=2: 3 retained (28.06);\n15 retained + 3 eliminated (24.21)",
         xy=(1.0, 1.2),
         xytext=(0.2, 1.0e8),
         fontsize=6.0,
@@ -762,7 +762,7 @@ def build_figure(
             "Middle: the 25 break sites on a separate strip, stacked vertically where scores coincide, "
             "distinguishing the 12 fitted retention boundaries (circles) from the 13 outer sites scored "
             "after fitting (diamonds), with marker colours encoding CBM family (FAM01–FAM14). "
-            "Bottom: genome-wide 33-bp PWM score histogram of retained (grey) and eliminated GRS (orange) "
+            "Bottom: genome-wide 33-bp PWM score histogram of retained (grey) and eliminated (orange) "
             "non-site windows on a log10 count axis, showing the gap (12.98 to 28.06 bits), the detection threshold "
             "(24.21, the lowest confidently sequenced allele at a confirmed break; orange dash-dot line), and the weakest CEW1 site (28.06, crimson dashed line). "
             "(C) Chromosome-end schematics for X-R, X-L, and II-L drawn telomere-left, comparing wild type (WT) "
@@ -775,10 +775,10 @@ def build_figure(
             "(X:51,400–51,800) for X-L, where the rest of the interval is repeat that short reads cannot place. "
             "X-R has two independent mutant alleles, pdeDf6 and pdeDp22; both values are printed and the bar shows their mean. "
             "(D) Distribution of minimum base substitutions (k) required for 33-bp windows in retained DNA (blue) or "
-            "eliminated GRS DNA (orange) to reach the 28.06-bit weakest CEW1 site threshold (dark bars) or the "
+            "eliminated DNA (orange) to reach the 28.06-bit weakest CEW1 site threshold (dark bars) or the "
             "24.21-bit detection threshold (lighter bars), with the 25 break sites at k = 0 (teal), zero non-site "
-            "windows at k = 1, and the genome-wide median at k = 13 (dashed line). GRS, genome-restricted sequence (DNA eliminated from the somatic genome); "
-            "retained, non-GRS sequence kept in the soma; CBM, chromosome break motif; PWM, position weight matrix; MAPQ, mapping quality."
+            "windows at k = 1, and the genome-wide median at k = 13 (dashed line). Eliminated, DNA removed from the somatic genome; "
+            "retained, sequence kept in the soma; CBM, chromosome break motif; PWM, position weight matrix; MAPQ, mapping quality."
         ),
         alt_text=(
             "Four-panel figure showing END-seq opposite-strand peak pairs versus null (Panel A), "

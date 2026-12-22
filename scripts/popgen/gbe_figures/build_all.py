@@ -22,9 +22,10 @@ SCRIPTS: tuple[str, ...] = (
     "fig3_site_conservation.py",
     "fig4_boundary_movement.py",
     "fig5_copied_sites.py",
-    "fig6_tes_and_tree.py",
     "figS1_isolate_alleles.py",
     "figS2_xl_swap.py",
+    "figS3_te_screen.py",
+    "figS4_derived_tree.py",
 )
 
 FIGURE_INPUTS: dict[str, tuple[str, ...]] = {
@@ -73,14 +74,6 @@ FIGURE_INPUTS: dict[str, tuple[str, ...]] = {
         "results/UNFROZEN/popgen/break_motif_origin/figure_inputs/handover/fig5b_tandem_units.tsv",
         "results/UNFROZEN/popgen/break_motif_origin/site_usage_matrix/somatic_end/CEZ-274_IV-L_evidence.tsv",
     ),
-    "fig6_tes_and_tree.py": (
-        "results/UNFROZEN/popgen/break_motif_origin/figure_inputs/handover/fig6a_te_instances.tsv",
-        "results/UNFROZEN/popgen/break_motif_origin/figure_inputs/handover/fig6b_tree_marks.tsv",
-        "results/UNFROZEN/popgen/break_motif_origin/ivl_te_nest/nest_annotation.tsv",
-        "results/UNFROZEN/popgen/break_motif_origin/min_substitutions/site_scores.tsv",
-        "results/UNFROZEN/popgen/break_motif_origin/site_history/analysis9/core.nwk",
-        "results/UNFROZEN/popgen/lineage_pi_dstat/isolate_lineage.tsv",
-    ),
     "figS1_isolate_alleles.py": (
         "results/UNFROZEN/popgen/break_motif_origin/cbm_isolate_sites/isolate_alleles.tsv",
         "results/UNFROZEN/popgen/break_motif_origin/min_substitutions/site_scores.tsv",
@@ -91,6 +84,16 @@ FIGURE_INPUTS: dict[str, tuple[str, ...]] = {
         "results/UNFROZEN/popgen/break_motif_origin/site_relations/fam03/xl2_tip/tips.tsv",
         "results/UNFROZEN/popgen/break_motif_origin/site_relations/fam03/xl_joint/reads.tsv",
         "results/UNFROZEN/popgen/break_motif_origin/site_relations/fam03/xl_joint/summary.tsv",
+    ),
+    "figS3_te_screen.py": (
+        "results/UNFROZEN/popgen/break_motif_origin/figure_inputs/handover/fig6a_te_instances.tsv",
+        "results/UNFROZEN/popgen/break_motif_origin/ivl_te_nest/nest_annotation.tsv",
+        "results/UNFROZEN/popgen/break_motif_origin/min_substitutions/site_scores.tsv",
+    ),
+    "figS4_derived_tree.py": (
+        "results/UNFROZEN/popgen/break_motif_origin/figure_inputs/handover/fig6b_tree_marks.tsv",
+        "results/UNFROZEN/popgen/break_motif_origin/site_history/analysis9/core.nwk",
+        "results/UNFROZEN/popgen/lineage_pi_dstat/isolate_lineage.tsv",
     ),
 }
 

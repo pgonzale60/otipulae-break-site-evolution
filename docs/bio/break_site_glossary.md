@@ -35,6 +35,7 @@
 3. "Break site" requires breakage evidence for that genome or state. In *O. tipulae* CEW1, END-seq covers all 25 CBMs; for copies in other isolates, breakage is inferred from identity unless the copy is the retention boundary and healing shows it.
 4. Roles shift; CBMs stay. Losing a retention boundary makes the next break site on its eliminated side the new boundary (nothing "switches"), so the GRS shrinks from that flank, terminal or intercalary. If no break site remains on that flank, the flank is not broken: no CBM, no fission (a single CBM inserted inside a chromosome yields a fission; Srinivasan et al. 2026), so an intercalary segment stays joined to that flank and is retained. A copy on the eliminated side of a boundary leaves the somatic end unchanged.
 5. Read counts measure detectability, not breakage. Healing at outer sites lies on DNA being eliminated, so WGS undercounts it.
+6. Use "break site" and "breakage" as nouns and "is cut" (passive) as the verb; avoid "break" as a verb, "healing position", and "GRS" in running prose (use "eliminated DNA" outside Methods).
 
 ## Central relation (*O. tipulae*)
 

@@ -2,7 +2,7 @@
 
 The raw WGS accessions and corrected assembly pairings are in the [isolate accession crosswalk](../../results/UNFROZEN/popgen/gbe_grs_review/isolate_accession_crosswalk.tsv). Sequence-dependent motif, break-site and mutant analyses use `CEW1-patched`, a local working derivative of the published CEW1 primary reference `nxOscTipu1.1` ([GCA_013425905.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_013425905.1/)), rather than a replacement INSDC assembly. Internal scripts, file paths and table columns retain the legacy shorthand `nxOscTipu1.2` / `1p2` for `CEW1-patched`. Gene and repeat annotations remain on `GCA_013425905.1` (`nxOscTipu1.1`) coordinates. The developmental RNA used for gene annotation comes from [PRJNA882848](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA882848).
 
-Every file linked below is in the project repository (https://github.com/pgonzale60/otipulae-break-site-evolution) and deposited under the same path in the Zenodo snapshot (https://doi.org/10.5281/zenodo.24947318), together with the analysis scripts and derived files cited in the manuscript, the figure and figure-input scripts, the manuscript sources and a SHA256SUMS file.
+Every file linked below is in the project repository (https://github.com/pgonzale60/otipulae-break-site-evolution) and deposited under the same path in the Zenodo snapshot (https://doi.org/10.5281/zenodo.24892269), together with the analysis scripts and derived files cited in the manuscript, the rendered figures, the figure and figure-input scripts, the manuscript sources and a SHA256SUMS file.
 
 | Data | Location |
 | --- | --- |

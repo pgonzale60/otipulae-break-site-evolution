@@ -84,7 +84,7 @@ def _draw_telomere(ax: plt.Axes, x: float, y: float, h: float = 0.28) -> None:
 
 
 def _draw_unknown_telomere(ax: plt.Axes, x: float, y: float, h: float = 0.28) -> None:
-    """Draw a distinct glyph for a telomere junction of unknown developmental origin."""
+    """Draw a distinct glyph for a telomere junction without a CBM."""
     ax.plot([x, x], [y - h * 0.65, y + h * 0.65], color="#475569", lw=1.2, ls="--", zorder=6)
     ax.scatter(
         [x],
@@ -392,10 +392,10 @@ def _draw_panel_a(
     ax_key.text(0.18, yk - 0.02, "Somatic telomere", fontsize=6.0, va="center")
     yk -= 0.10
 
-    # Telomere junction of unknown developmental origin
+    # Telomere junction without a CBM
     ax_key.plot([0.07, 0.07], [yk - 0.055, yk + 0.015], color="#475569", lw=1.1, ls="--")
     ax_key.scatter([0.07], [yk - 0.02], s=16, marker="D", facecolor="#FFFFFF", edgecolor="#475569", linewidth=1.0, zorder=5)
-    ax_key.text(0.18, yk - 0.02, "Telomere junction\n(origin unknown)", fontsize=6.0, va="center", linespacing=1.05)
+    ax_key.text(0.18, yk - 0.02, "Telomere junction\n(no CBM)", fontsize=6.0, va="center", linespacing=1.05)
     yk -= 0.13
 
     ax_key.text(0.0, yk, "Origin band (top stripe)", fontsize=6.0, fontweight="bold", va="top")
@@ -518,7 +518,6 @@ def _draw_panel_b(
     # 1. CEW1 continuous
     y = 6.45
     _draw_block(ax_sch, 2.2, 5.1, y, "I-L", eliminated=True)
-    ax_sch.text(4.12, y - 0.025, "I-L GRS", ha="center", va="center", fontsize=6.0, fontweight="bold", color="#0F172A", zorder=5)
     _draw_block(ax_sch, 5.1, 10.2, y, "I-L", label="I-L retained (I:27,188–32,199+)")
     _draw_cbm_marker(ax_sch, 2.6, y, "FAM03", "I-L.3", label_dy=0.19)
     _draw_cbm_marker(ax_sch, 3.4, y, "FAM02", "I-L.2", label_dy=0.19)
@@ -693,7 +692,7 @@ def _draw_panel_c(
 
     # 1. CEW1 III-L
     y = 7.10
-    _draw_block(ax_sch, 2.2, 5.2, y, "III-L", eliminated=True, label="III-L GRS")
+    _draw_block(ax_sch, 2.2, 5.2, y, "III-L", eliminated=True, label="III-L eliminated")
     _draw_block(ax_sch, 5.2, 10.2, y, "III-L", label="III-L retained (III:16,304+)")
     _draw_cbm_marker(ax_sch, 5.2, y, "FAM07", "III-L.1", label_dy=0.26)
     _draw_telomere(ax_sch, 5.2, y, h=0.30)
@@ -712,7 +711,7 @@ def _draw_panel_c(
     _draw_cbm_marker(ax_sch, 2.65, y, "FAM10", "V-L.4", label_dy=0.19)
     ax_sch.plot([2.2, 2.1, 2.1, 2.2], [5.20, 5.20, 6.05, 6.05], color=FAMILY_PALETTE["FAM10"], lw=1.0)
 
-    # 3. JU1094 (Telomere junction at III:16,944; unknown developmental origin)
+    # 3. JU1094 (Telomere junction at III:16,944; no CBM)
     y = 4.15
     _draw_block(ax_sch, jx_16944, 10.2, y, "III-L", label="Telomere junction at III:16,944")
     _draw_unknown_telomere(ax_sch, jx_16944, y, h=0.30)
@@ -904,7 +903,7 @@ def write_figure4_legend() -> Path:
         "in Figure 2C). Shaded grey regions indicate eliminated DNA, unshaded regions indicate "
         "retained DNA, hatched red indicates deleted sequence, triangles mark CBMs coloured by "
         "family, combs mark somatic telomere-addition ends, the dashed open diamond marks a "
-        "telomere junction of unknown developmental origin, and top coloured stripes in Panels "
+        "telomere junction without a CBM, and top coloured stripes in Panels "
         "B and C indicate chromosome-end origin (key at right). In DF5123, a 7,795-bp deletion "
         "(IV:34,872–42,666) removes IV-L.1 and extends into a Helitron/RTE repeat nest "
         f"(IV:{NEST_BP[0]:,}–{NEST_BP[1]:,}, CEW1-patched), shifting the boundary 6.7 kb outward to IV-L.2; the yellow "
@@ -922,7 +921,7 @@ def write_figure4_legend() -> Path:
         "distances) of CEW1 III-L compared with relocated FAM10 (CEZ-107, type A, "
         "paired with intact V-L.4 from spanning reads) and FAM03 (DF5062, type B, paired with "
         "intact X-L.2/X-L.3 from spanning reads) arrangements, the telomere junction at "
-        "III:16,944 in JU1094 (unknown developmental origin, aligned to the edge of the CEZ-107 block), and DF5111 "
+        "III:16,944 in JU1094 (no CBM half retained; aligned to the edge of the CEZ-107 block), and DF5111 "
         "(type C, open mark indicating a FAM03-type block with no source evidence). Right: "
         "tree-ordered strip of III-L short-read probe calls (A, B, C, or None, where None "
         "indicates no tested junction detected rather than absence of a CBM)."

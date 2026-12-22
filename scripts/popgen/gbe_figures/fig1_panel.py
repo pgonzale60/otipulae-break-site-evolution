@@ -20,10 +20,13 @@ if str(ROOT) not in sys.path:
 from scripts.popgen.gbe_figures.style import (  # noqa: E402
     CHROM_ENDS,
     DOUBLE_COL_IN,
+    ELIMINATED_SHADE,
     FIGURES_DIR,
     LINEAGE_PALETTE,
+    RETAINED_FILL,
     add_panel_label,
     apply_gbe_style,
+    family_color,
     lineage_color,
     load_core_tree_and_order,
     open_repo_file,
@@ -252,13 +255,13 @@ def build_figure() -> tuple[Path, Path, Path]:
         3,
         figure=fig,
         width_ratios=[1.12, 1.00, 1.08],
-        height_ratios=[6.95, 0.48],
+        height_ratios=[6.35, 1.10],
         wspace=0.45,
-        hspace=0.10,
+        hspace=0.08,
         left=0.02,
         right=0.975,
         top=0.93,
-        bottom=0.075,
+        bottom=0.055,
     )
 
     # ------------------------------------------------------------------
@@ -342,24 +345,54 @@ def build_figure() -> tuple[Path, Path, Path]:
     )
     add_panel_label(ax_tree, "A", x=-0.01, fig_y=PANEL_LABEL_FIG_Y)
 
-    # Scale bar for substitutions/site in bottom-left below tree
+    # Scale bar + Panel A key in bottom-left below tree (beside A, not in B)
     ax_sb = fig.add_subplot(outer_gs[1, 0])
-    ax_sb.set_xlim(-max_x * 0.03, max_x * 1.76)
+    ax_sb.set_xlim(0, 1)
     ax_sb.set_ylim(0, 1)
     ax_sb.axis("off")
-    sb_len = 0.05
-    ax_sb.plot([0.0, sb_len], [0.72, 0.72], color="#334155", lw=0.9)
-    ax_sb.text(sb_len * 0.5, 0.48, "0.05", ha="center", va="top", fontsize=6.0, color="#334155")
+    sb_frac = 0.05 / (max_x * 1.79)
+    ax_sb.plot([0.01, 0.01 + sb_frac], [0.80, 0.80], color="#334155", lw=0.9)
+    ax_sb.text(0.01 + sb_frac * 0.5, 0.67, "0.05", ha="center", va="top", fontsize=6.0, color="#334155")
+
+    a_handles = [
+        mpatches.Patch(facecolor=LINEAGE_PALETTE["NML"], label="NML"),
+        mpatches.Patch(facecolor=LINEAGE_PALETTE["SML"], label="SML"),
+        mpatches.Patch(facecolor=LINEAGE_PALETTE["LL"], label="LL"),
+        mpatches.Patch(facecolor=LINEAGE_PALETTE["outgroup"], label="Outgroup (JU75)"),
+        mpatches.Patch(facecolor=LINEAGE_PALETTE["unassigned"], label="Unassigned"),
+        Line2D(
+            [0], [0], marker="s", linestyle="none", markersize=3.6,
+            markerfacecolor="#1E293B", markeredgecolor="#1E293B",
+            label="LR: Long-read",
+        ),
+    ]
+    leg_a = ax_sb.legend(
+        handles=a_handles,
+        loc="upper left",
+        bbox_to_anchor=(0.27, 0.94),
+        ncol=2,
+        columnspacing=0.9,
+        fontsize=6.0,
+        handlelength=1.1,
+        handletextpad=0.45,
+        labelspacing=0.20,
+        borderpad=0.0,
+        title="Panel A lineages & data",
+        title_fontsize=6.2,
+    )
+    leg_a._legend_box.align = "left"
+    leg_a.get_title().set_fontweight("bold")
+    ax_sb.add_artist(leg_a)
 
     # ------------------------------------------------------------------
-    # Panel B (top-middle) + Legends (bottom-middle)
+    # Panel B (top-middle) + B/C Legends (mid-middle) + Panel D scheme (bottom-middle)
     # ------------------------------------------------------------------
     mid_gs = gridspec.GridSpecFromSubplotSpec(
-        2,
+        3,
         1,
         subplot_spec=outer_gs[:, 1],
-        height_ratios=[1.02, 1.18],
-        hspace=0.16,
+        height_ratios=[1.12, 0.72, 0.56],
+        hspace=0.20,
     )
     ax_ends = fig.add_subplot(mid_gs[0, 0])
 
@@ -441,7 +474,7 @@ def build_figure() -> tuple[Path, Path, Path]:
     ax_leg.axis("off")
 
     # Colorbar for Panel B
-    cb_ax = ax_leg.inset_axes([0.02, 0.89, 0.90, 0.055])
+    cb_ax = ax_leg.inset_axes([0.02, 0.85, 0.90, 0.075])
     sm = plt.cm.ScalarMappable(cmap=cmap_b, norm=norm_b)
     sm.set_array([])
     cbar = fig.colorbar(sm, cax=cb_ax, orientation="horizontal")
@@ -451,8 +484,8 @@ def build_figure() -> tuple[Path, Path, Path]:
     cbar.outline.set_linewidth(0.5)
     ax_leg.text(
         0.02,
-        0.965,
-        "GRS recovered beyond break",
+        0.955,
+        "Eliminated DNA recovered beyond break site",
         fontsize=6.2,
         fontweight="bold",
         color="#0F172A",
@@ -486,65 +519,25 @@ def build_figure() -> tuple[Path, Path, Path]:
     leg_b = ax_leg.legend(
         handles=b_handles,
         loc="upper left",
-        bbox_to_anchor=(0.0, 0.80),
+        bbox_to_anchor=(0.0, 0.72),
         fontsize=6.0,
         handlelength=1.4,
         handletextpad=0.5,
-        labelspacing=0.22,
+        labelspacing=0.20,
         borderpad=0.0,
-        title="Panel B markers",
+        title=f"Panel B ({n_rec}/{n_b_tot} recovered; {n_anc} MQ60)",
         title_fontsize=6.2,
     )
     leg_b._legend_box.align = "left"
     leg_b.get_title().set_fontweight("bold")
     ax_leg.add_artist(leg_b)
-    ax_leg.text(
-        0.01,
-        0.635,
-        f"{n_rec}/{n_b_tot} recovered;\n{n_anc}/{n_rec} supported by a\nspanning long read",
-        fontsize=6.0,
-        color="#334155",
-        va="top",
-        linespacing=1.18,
-        transform=ax_leg.transAxes,
-    )
-
-    # Panel A legend (Lineages + LR assembly)
-    a_handles = [
-        mpatches.Patch(facecolor=LINEAGE_PALETTE["NML"], label="NML"),
-        mpatches.Patch(facecolor=LINEAGE_PALETTE["SML"], label="SML"),
-        mpatches.Patch(facecolor=LINEAGE_PALETTE["LL"], label="LL"),
-        mpatches.Patch(facecolor=LINEAGE_PALETTE["outgroup"], label="Outgroup (JU75)"),
-        mpatches.Patch(facecolor=LINEAGE_PALETTE["unassigned"], label="Unassigned"),
-        Line2D(
-            [0], [0], marker="s", linestyle="none", markersize=3.6,
-            markerfacecolor="#1E293B", markeredgecolor="#1E293B",
-            label="LR: Long-read assembly",
-        ),
-    ]
-    leg_a = ax_leg.legend(
-        handles=a_handles,
-        loc="upper left",
-        bbox_to_anchor=(0.0, 0.505),
-        ncol=1,
-        fontsize=6.0,
-        handlelength=1.2,
-        handletextpad=0.5,
-        labelspacing=0.18,
-        borderpad=0.0,
-        title="Panel A lineages & data",
-        title_fontsize=6.2,
-    )
-    leg_a._legend_box.align = "left"
-    leg_a.get_title().set_fontweight("bold")
-    ax_leg.add_artist(leg_a)
 
     # Panel C legend: group teal & gold under "At the CEW1 retention boundary (480)"
     all_tot = totals_by_end["ALL"]
     n_at_boundary = all_tot[CAT_BOUNDARY] + all_tot[CAT_REARRANGED]
     ax_leg.text(
         0.0,
-        0.230,
+        0.41,
         f"Panel C somatic end (n = {all_tot['total']})",
         fontsize=6.2,
         fontweight="bold",
@@ -553,7 +546,7 @@ def build_figure() -> tuple[Path, Path, Path]:
     )
     ax_leg.text(
         0.01,
-        0.192,
+        0.34,
         f"At the CEW1 boundary ({n_at_boundary})",
         fontsize=6.0,
         fontweight="bold",
@@ -577,11 +570,11 @@ def build_figure() -> tuple[Path, Path, Path]:
     leg_c1 = ax_leg.legend(
         handles=c_boundary_handles,
         loc="upper left",
-        bbox_to_anchor=(0.04, 0.175),
+        bbox_to_anchor=(0.04, 0.31),
         fontsize=6.0,
         handlelength=1.2,
         handletextpad=0.5,
-        labelspacing=0.18,
+        labelspacing=0.16,
         borderpad=0.0,
     )
     ax_leg.add_artist(leg_c1)
@@ -603,20 +596,115 @@ def build_figure() -> tuple[Path, Path, Path]:
     leg_c2 = ax_leg.legend(
         handles=c_other_handles,
         loc="upper left",
-        bbox_to_anchor=(0.0, 0.080),
+        bbox_to_anchor=(0.0, 0.14),
         fontsize=6.0,
         handlelength=1.2,
         handletextpad=0.5,
-        labelspacing=0.18,
+        labelspacing=0.16,
         borderpad=0.0,
     )
     ax_leg.add_artist(leg_c2)
 
     # ------------------------------------------------------------------
+    # Panel D: Break-site nomenclature schematic (telomere left)
+    # ------------------------------------------------------------------
+    ax_scheme = fig.add_subplot(mid_gs[2, 0])
+    ax_scheme.set_xlim(0, 10.0)
+    ax_scheme.set_ylim(0, 4.2)
+    ax_scheme.axis("off")
+    ax_scheme.set_title("Break-site nomenclature", fontsize=7.4, loc="left", pad=4)
+    scheme_pos = ax_scheme.get_position()
+    add_panel_label(ax_scheme, "D", x=-0.26, fig_y=scheme_pos.y1 + 0.012)
+
+    # Germline chromosome (top track, y=2.65..3.13)
+    y_g = 2.65
+    h_bar = 0.48
+    x_tel = 1.20
+    x_bndry = 6.35
+    x_end = 9.75
+    # Eliminated DNA (shaded) and Retained DNA (unshaded)
+    ax_scheme.add_patch(
+        mpatches.Rectangle(
+            (x_tel, y_g), x_bndry - x_tel, h_bar,
+            facecolor=ELIMINATED_SHADE, edgecolor="#475569", linewidth=0.55, zorder=2,
+        )
+    )
+    ax_scheme.add_patch(
+        mpatches.Rectangle(
+            (x_bndry, y_g), x_end - x_bndry, h_bar,
+            facecolor=RETAINED_FILL, edgecolor="#475569", linewidth=0.55, zorder=2,
+        )
+    )
+    # Germline telomere on left
+    telo_col = "#0D9488"
+    ym_g = y_g + h_bar * 0.5
+    ax_scheme.plot([x_tel, x_tel], [ym_g - 0.19, ym_g + 0.19], color="#475569", lw=1.1, zorder=4)
+    for dy in (-0.14, 0.0, 0.14):
+        ax_scheme.plot([x_tel - 0.35, x_tel], [ym_g + dy, ym_g + dy], color="#475569", lw=0.85, zorder=4)
+    ax_scheme.text(0.05, ym_g, "Tel", fontsize=6.0, va="center", ha="left", color="#334155")
+
+    # Outer sites (.3, .2) and retention boundary (.1) as CBM triangles coloured by family
+    cbm_sites = [
+        (2.65, "FAM01", ".3"),
+        (4.45, "FAM10", ".2"),
+        (x_bndry, "FAM03", ".1"),
+    ]
+    for cx, fam, lbl in cbm_sites:
+        ax_scheme.scatter(
+            [cx], [y_g + h_bar + 0.05], marker="^", s=26,
+            color=family_color(fam), edgecolor="#0F172A", linewidth=0.5, zorder=6,
+        )
+        ax_scheme.text(
+            cx, y_g + h_bar + 0.28, lbl, ha="center", va="bottom",
+            fontsize=6.0, fontweight="bold", color="#0F172A",
+        )
+    ax_scheme.text(
+        0.5 * (x_tel + x_bndry), y_g + h_bar * 0.5, "Eliminated",
+        ha="center", va="center", fontsize=6.0, color="#334155", zorder=3,
+    )
+    ax_scheme.text(
+        0.5 * (x_bndry + x_end), y_g + h_bar * 0.5, "Retained",
+        ha="center", va="center", fontsize=6.0, color="#0F172A", zorder=3,
+    )
+    ax_scheme.text(0.05, y_g + h_bar + 0.28, "Germline", fontsize=6.0, va="bottom", ha="left", color="#475569")
+    ax_scheme.text(3.55, y_g - 0.18, "Outer sites", fontsize=6.0, va="top", ha="center", color="#475569")
+    ax_scheme.text(x_bndry, y_g - 0.18, "Boundary", fontsize=6.0, va="top", ha="center", fontweight="bold", color="#0F172A")
+
+    # Somatic healed end (bottom track, y=0.65..1.13)
+    y_s = 0.65
+    ym_s = y_s + h_bar * 0.5
+    ax_scheme.add_patch(
+        mpatches.Rectangle(
+            (x_bndry, y_s), x_end - x_bndry, h_bar,
+            facecolor=RETAINED_FILL, edgecolor="#475569", linewidth=0.55, zorder=2,
+        )
+    )
+    ax_scheme.plot([x_bndry, x_bndry], [ym_s - 0.19, ym_s + 0.19], color=telo_col, lw=1.3, zorder=6)
+    for dy in (-0.14, 0.0, 0.14):
+        ax_scheme.plot([x_bndry - 0.42, x_bndry], [ym_s + dy, ym_s + dy], color=telo_col, lw=1.0, zorder=6)
+    ax_scheme.scatter([x_bndry], [ym_s], s=14, color=telo_col, zorder=7)
+    ax_scheme.text(
+        0.5 * (x_bndry + x_end), ym_s, "Retained",
+        ha="center", va="center", fontsize=6.0, color="#0F172A", zorder=3,
+    )
+    ax_scheme.text(x_bndry - 0.68, ym_s, "Somatic\nend", fontsize=6.0, va="center", ha="right", color=telo_col, fontweight="bold")
+    ax_scheme.text(0.05, 0.10, "CBM triangles coloured by family", fontsize=6.0, va="bottom", ha="left", color="#475569")
+
+    # Dashed guide from boundary .1 to somatic end
+    ax_scheme.plot([x_bndry, x_bndry], [y_s + h_bar + 0.05, y_g - 0.42], color="#94A3B8", lw=0.6, ls=":", zorder=1)
+
+    # ------------------------------------------------------------------
     # Panel C: 43 short-read isolates x 12 ends + JU75 outgroup row
     # ------------------------------------------------------------------
     ax_som = fig.add_subplot(outer_gs[0, 2])
-    ax_unplaced = fig.add_subplot(outer_gs[1, 2], sharex=ax_som)
+    c_bot_gs = gridspec.GridSpecFromSubplotSpec(
+        2,
+        1,
+        subplot_spec=outer_gs[1, 2],
+        height_ratios=[0.16, 0.84],
+        hspace=0.0,
+    )
+    ax_unplaced = fig.add_subplot(c_bot_gs[0, 0])
 
     n_ill = len(ill_order)
     for tip in tip_order:
@@ -661,6 +749,8 @@ def build_figure() -> tuple[Path, Path, Path]:
             tick_lbl.set_style("italic")
         elif t == "CEW1":
             tick_lbl.set_fontweight("bold")
+    # Arm ticks and labels sit under the unplaced-ends strip, which is directly below the heatmap.
+    ax_som.set_xticks(range(n_ends))
     ax_som.tick_params(axis="x", bottom=False, labelbottom=False)
     ax_som.tick_params(axis="y", length=2.0, pad=1.5)
     for spine in ax_som.spines.values():
@@ -693,16 +783,18 @@ def build_figure() -> tuple[Path, Path, Path]:
             color="#0F172A" if cnt > 0 else "#94A3B8",
         )
 
+    ax_unplaced.set_xlim(-0.5, n_ends - 0.5)
     ax_unplaced.set_ylim(-0.5, 0.5)
-    ax_unplaced.set_yticks([])
+    ax_unplaced.set_yticks([0.0])
+    ax_unplaced.set_yticklabels(["Unplaced ends"], fontsize=6.0, fontweight="bold")
     ax_unplaced.set_xticks(range(n_ends))
     ax_unplaced.set_xticklabels(CHROM_ENDS, rotation=55, ha="right", fontsize=6.0)
-    ax_unplaced.tick_params(axis="x", length=2.0, pad=1.5)
+    ax_unplaced.tick_params(axis="x", bottom=True, labelbottom=True, length=2.0, pad=1.5)
+    ax_unplaced.tick_params(axis="y", length=2.0, pad=1.5)
     for spine in ax_unplaced.spines.values():
         spine.set_visible(True)
         spine.set_linewidth(0.5)
         spine.set_edgecolor("#64748B")
-    ax_unplaced.set_title("Unplaced ends per arm", fontsize=6.2, loc="left", pad=2.5, fontweight="bold")
 
     pdf_path, png_path, _tif_path = save_figure(fig, FIGURES_DIR / "fig1_panel")
     plt.close(fig)
@@ -719,7 +811,7 @@ def build_figure() -> tuple[Path, Path, Path]:
             "JU75 have short-read Illumina data. This tip order is preserved in Figures 3, 4, and 6. "
             "(B) Germline sequence recovered beyond the break across the 21 long-read assemblies "
             "(rows, in tree order) and 12 chromosome ends (columns). Cell colour shows the length "
-            "of germline-restricted sequence recovered (log scale, from 250 bp to 100 kb); hatched "
+            "of eliminated DNA recovered (log scale, from 250 bp to 100 kb); hatched "
             "grey cells indicate ends with less than 250 bp recovered. White circles mark ends "
             "anchored by at least one long read with mapping quality of at least 60 (MQ60) across the break. "
             "(C) Somatic end placement across all 43 panel isolates (rows, horizontally aligned "
@@ -729,16 +821,15 @@ def build_figure() -> tuple[Path, Path, Path]:
             "at another position (crimson), or unplaced (visibly empty white cells). Panel C reports "
             "placement by the panel-wide short-read assay; native assemblies and arrangement-specific "
             "probes resolve additional ends in Figure 4, and white cells are not evidence against "
-            "relocation. The bottom strip shows the count of unplaced ends per chromosome arm."
+            "relocation. The strip directly below shows the count of unplaced ends per chromosome arm. "
+            "(D) Break-site nomenclature at a chromosome end (telomere left): germline DNA is divided "
+            "into eliminated DNA (shaded) and retained DNA (unshaded), with CBM triangles coloured by "
+            "family at outer sites (.3, .2) and the retention boundary (.1); the healed somatic end "
+            "below carries telomere addition at .1."
         ),
         alt_text=(
-            "Three-panel figure showing the 43-isolate Oscheius tipulae core-SNP phylogeny with "
-            "lineage and long-read assembly indicators (Panel A), germline sequence recovery across "
-            "21 long-read assemblies and 12 chromosome ends (Panel B), and somatic end placement "
-            "across all 43 short-read panel isolates aligned with the tree (Panel C). Panel B "
-            "encodes recovered germline length on a log colour scale with hatched cells below 250 bp "
-            "and circles for uniquely anchored ends, while Panel C colours each isolate-end by "
-            "placement category with an unplaced-ends strip below."
+            "Tree, two end-by-isolate matrices and a nomenclature schematic show more complete "
+            "placement of somatic junctions than recovery of distal germline sequence."
         ),
     )
 

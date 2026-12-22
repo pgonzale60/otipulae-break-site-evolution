@@ -21,16 +21,17 @@ What each figure claims, how it is drawn, where its numbers come from, and the c
 
 Paths are relative to `results/UNFROZEN/popgen/break_motif_origin/` unless they start with `results/`, `docs/` or `data/`. Adjudicated per-panel inputs are in `figure_inputs/handover/`; each TSV has a sibling `.md` naming its sources. Draw from supplied calls, counts, coordinates and tree assignments; do not call alleles, infer donors or reconstruct tree events in a figure script.
 
-## Figure 1 — `fig1_panel`: a population panel of germline ends and somatic junctions
+## Figure 1 — `fig1_panel`: a population panel of germline ends, somatic junctions and break-site nomenclature
 
 **Claim:** germline ends rebuilt from each isolate's own reads recover the sequence beyond the break at most ends, and somatic ends placed from short reads sit at the CEW1 retention boundary at almost every end.
 
-- **A, the panel.** The 43-isolate core-SNP tree rooted with JU75; lineage and long-read assembly membership (21 assemblies; JU75 is not one). Each ingroup tip aligns with its row in C; JU75 has an outgroup row with no C cells.
+- **A, the panel.** The 43-isolate core-SNP tree rooted with JU75; lineage and long-read assembly membership (21 assemblies; JU75 is not one), with the lineage and LR key beside/below A in column 0. Each ingroup tip aligns with its row in C; JU75 has an outgroup row with no C cells.
   - Data: `site_history/analysis9/core.nwk`; `results/UNFROZEN/popgen/lineage_pi_dstat/isolate_lineage.tsv`; `t6_ont_validation/t6_all21_ends.tsv`; `site_usage_matrix/somatic_end/somatic_end_calls.tsv`.
 - **B, germline ends recovered.** 21 assemblies × 12 ends; bp recovered beyond the break, hatching for < 250 bp recovered, circles for a spanning long read (MAPQ ≥ 60).
   - Data: `t6_ont_validation/t6_all21_ends.tsv`.
-- **C, short-read placement.** 43 isolates × 12 ends: at the CEW1 retention boundary (reference arrangement, or the rearranged IV-L.1 allele, grouped under one heading), at another position, unplaced (white). One strip of unplaced ends per arm.
+- **C, short-read placement.** 43 isolates × 12 ends: at the CEW1 retention boundary (reference arrangement, or the rearranged IV-L.1 allele, grouped under one heading), at another position, unplaced (white). X-axis arm ticks sit directly under the heatmap columns, with the strip of unplaced ends per arm immediately below and aligned to them.
   - Data: `site_usage_matrix/somatic_end/{somatic_end_calls.tsv,non_canonical_somatic_ends.tsv,somatic_end_totals_by_end.tsv}`.
+- **D, break-site nomenclature.** Schematic of one chromosome end (telomere left, per orientation convention): germline chromosome showing eliminated DNA (shaded) vs retained DNA (unshaded), outer sites `.3` and `.2`, the retention boundary `.1`, CBM triangles coloured by family, and the healed somatic end below with telomere addition at `.1` (reusing Figure 4 glyphs).
 - **Check:** CEZ-138 is included; JU75 is not counted among the 516 ends; the four disjoint counts (475 + 5 at the boundary, 2 elsewhere, 34 unplaced) sum to 516. The five rearranged IV-L cells read as a changed allele at an unmoved boundary. The legend says C is panel-wide short-read placement and that white is not evidence against relocation.
 
 ## Figure 2 — `fig2_breakage_confined`: in CEW1, breakage is confined to 25 CBMs
@@ -72,31 +73,21 @@ Paths are relative to `results/UNFROZEN/popgen/break_motif_origin/` unless they 
   - Data: `figure_inputs/handover/fig4bc_strip_calls.tsv`; `relocation_tests/iiil/` and `relocation_tests/iiil_shortreads/` tables.
 - **Check:** the key sits beside the first chromosome pair, with origin colours separate from DNA-fate shading; a reader can point to the newly retained interval in A and to the new end **and** intact source in the same isolate in B and C.
 
-## Figure 5 — `fig5_copied_sites`: copied break sites ride on sequence shared among chromosome ends
+## Figure 5 — `fig5_copied_sites`: break sites spread by tandem duplication within ends and by copying between them
 
-**Claim:** copies travel on a ≤ 310-bp CBM-bearing repeat (FAM10) or a 5.1-kb unit (FAM03), keep their orientation to the telomere, and change the somatic end only when they arrive inward of the boundary; tandem duplications add outer sites within an end.
+**Claim:** tandem duplications make outer sites within an end; between ends, copies travel on a ≤ 310-bp CBM-bearing repeat (FAM10) or a 5.1-kb unit (FAM03), keep their orientation to the telomere, and a copy outward of the boundary adds an outer site.
 
-- **A, FAM10 copies between ends.** Each copy of the ≤ 310-bp repeat in the 21 assemblies, grouped by chromosome end, pointing outward (53 placed of 58; unplaced copies counted in the key, with no position or orientation); bars for longer shared FAM10 blocks (≥ 1 kb). The short repeat is drawn within its block, not stretched to block length.
-  - Data: `figure_inputs/handover/fig5a_fam10_copies.tsv`.
-- **B, the FAM03 unit.** The 5.1-kb unit against matching spans near the tips of other ends in five isolates; labels give the best-matching CEW1 site, not a donor.
-  - Data: `figure_inputs/handover/fig5a_fam03_units.tsv`.
-- **C, orientation.** Shared end blocks (1,652 of 1,736 keep their orientation) kept separate from placed FAM10 repeats (53 of 53 outward).
-  - Data: the shared-block count from Table S9 (S9b), set as a constant in the script; FAM10 orientation from `figure_inputs/handover/fig5a_fam10_copies.tsv`.
-- **D, a copy outward of the boundary changes nothing.** CEZ-274 IV-L with a FAM10 copy 2.96 kb outward of IV-L.1 and the somatic end still at IV-L.1, in Figure 4's glyphs; no read-count bar.
-  - Data: `site_usage_matrix/somatic_end/CEZ-274_IV-L_evidence.tsv`.
-- **E, copies within an end.** CEW1 V-L 4.8-kb tandem (units V:21,162–26,002 with V-L.4, V-L.3 and V:26,053–30,904 with V-L.2, V-L.1; .4 ↔ .2, .3 ↔ .1) and X-L 21.6-kb tandem (X-L.3 | X-L.2; X-L.1 outside), with percent identity; the legend links X-L to Figure 2C.
+- **A, copies within an end.** CEW1 V-L 4.8-kb tandem (units V:21,162–26,002 with V-L.4, V-L.3 and V:26,053–30,904 with V-L.2, V-L.1; .4 ↔ .2, .3 ↔ .1) and X-L 21.6-kb tandem (X-L.3 | X-L.2; X-L.1 outside), with percent identity; the legend links X-L to Figure 2C. Top row.
   - Data: `figure_inputs/handover/fig5b_tandem_units.tsv`; `site_relations/{selfdup.tsv,unit_hits.tsv,synteny_onset.tsv}`.
-- **Check:** the short repeat, the larger block and the 5.1-kb unit can be told apart without comparing unrelated scales; the CEZ-274 copy is not marked as the boundary; site ticks in E are placed from the unit coordinates.
-
-## Figure 6 — `fig6_tes_and_tree`: polymorphic transposable elements carry no known break-site sequence
-
-**Claim:** TEs that differ among isolates carry no CBM, at the genome scale and at IV-L.1; site changes on the isolate tree are deletions and copies. No rate comparison (that is Table S12).
-
-- **A, TEs carry no CBM.** Top: best 33-mer score per polymorphic TE-associated indel instance (17,337), instances at the 173 near-end loci highlighted through the instance-to-locus map; the 25 CEW1 sites on a strip on the same axis; lines at the TE maximum (5.92), 24.21 and 28.06. Bottom: the IV-L.1 region in CEW1, the eight isolates lacking the Helitron/RTE nest (one lane) and DF5111 (partial, ≈ 8.9 kb), each with the somatic end at IV-L.1.
-  - Data: `figure_inputs/handover/{fig6a_te_instances.tsv,fig6a_ivl_nest_states.tsv}`; `frame_1p2/te_svs_1p2.tsv`; `site_history/analysis9d/te_loci_1p2.tsv`; `ivl_te_nest/nest_annotation.tsv`.
-- **B, changes on the tree.** Figure 1 topology and order. The four site-presence reconstructions (only DF5123 IV-L.1 a forced loss) kept distinct from the 24 minimum derived-end state changes (13 copy/relocation, 1 rearranged allele, 2 losses, 8 unresolved); the two sets share tips and are not summed. Undirected marks for unpolarised changes; I-L FAM10 {DF5111, DF5123} gets an undirected bracket. The CEZ carriers of the I:32,199 arrangement (CEZ-047, -156, -263 and CEZ-138, -144) are joined by their shared flank haplotype without altering the tree.
-  - Data: `figure_inputs/handover/fig6b_tree_marks.tsv`; `site_history/analysis9/{core.nwk,motif_tree_summary.tsv,motif_tree_edges.tsv}`; `site_history/derived_events/{derived_events_by_arrangement.tsv,derived_events_states_by_isolate.tsv}`.
-- **Check:** the histogram counts instances and 173 is labelled as distinct loci; no plot or legend claims that CBMs turn over more slowly than TEs or that tree changes are independent origins.
+- **B, FAM10 copies between ends.** Each copy of the ≤ 310-bp repeat in the 21 assemblies, grouped by chromosome end, pointing outward (53 placed of 58; unplaced copies counted in the key, with no position or orientation); bars for longer shared FAM10 blocks (≥ 1 kb). The short repeat is drawn within its block, not stretched to block length.
+  - Data: `figure_inputs/handover/fig5a_fam10_copies.tsv`.
+- **C, the FAM03 unit.** The 5.1-kb unit against matching spans near the tips of other ends in five isolates; labels give the best-matching CEW1 site, not a donor.
+  - Data: `figure_inputs/handover/fig5a_fam03_units.tsv`.
+- **D, orientation.** Shared end blocks (1,652 of 1,736 keep their orientation) kept separate from placed FAM10 repeats (53 of 53 outward).
+  - Data: the shared-block count from Table S9 (S9b), set as a constant in the script; FAM10 orientation from `figure_inputs/handover/fig5a_fam10_copies.tsv`.
+- **E, a copy outward of the boundary adds an outer site.** CEZ-274 IV-L with a FAM10 copy 2.96 kb outward of IV-L.1 and the somatic end still at IV-L.1, in Figure 4's glyphs; no read-count bar.
+  - Data: `site_usage_matrix/somatic_end/CEZ-274_IV-L_evidence.tsv`.
+- **Check:** the short repeat, the larger block and the 5.1-kb unit can be told apart without comparing unrelated scales; the CEZ-274 copy is not marked as the boundary; site ticks in A are placed from the unit coordinates.
 
 ## Supplementary figures
 
@@ -120,3 +111,20 @@ Cited from the X-L.2 interior flank (Table S9, S9d).
 - **B, somatic joints.** Read classes: 298 reads ending in telomere; 7 crossing into the assembled tail; 1 folded V read in CEZ-119. The legend says the assembled sequence past the telomere is not used.
   - Data: `site_relations/fam03/xl2_tip/{tips,hits_cew1,hits_self}.tsv`, `site_relations/fam03/xl_joint/{summary,reads}.tsv`.
 - **Check:** isolate lists, identities and read counts match Table S9, S9d; the legend does not say "swap" or "replacement" (which arrangement is ancestral cannot be told).
+
+### Figure S3 — `figS3_te_screen`: polymorphic transposable elements carry no CBM
+
+**Claim:** TEs that differ among isolates carry no CBM, at the genome scale and at IV-L.1. No rate comparison (that is Table S12).
+
+- **A, TEs carry no CBM.** Best 33-mer score per polymorphic TE-associated indel instance (17,337), instances at the 173 near-end loci highlighted through the instance-to-locus map; the 25 CEW1 sites on a strip on the same axis; lines at the TE maximum (5.92), 24.21 and 28.06.
+- **B, IV-L.1 across TE states.** The IV-L.1 region in CEW1, the eight isolates lacking the Helitron/RTE nest (one lane) and DF5111 (partial, ≈ 8.9 kb), each with the somatic end at IV-L.1.
+  - Data: `figure_inputs/handover/{fig6a_te_instances.tsv,fig6a_ivl_nest_states.tsv}`; `frame_1p2/te_svs_1p2.tsv`; `site_history/analysis9d/te_loci_1p2.tsv`; `ivl_te_nest/nest_annotation.tsv`.
+- **Check:** the histogram counts instances and 173 is labelled as distinct loci; no plot or legend claims that CBMs turn over more slowly than TEs.
+
+### Figure S4 — `figS4_derived_tree`: derived ends on the isolate tree
+
+**Claim:** site changes on the isolate tree are deletions and copies; the tree orders isolates and does not test independent origins.
+
+- **Tree.** Figure 1 topology and order. The four site-presence reconstructions (only DF5123 IV-L.1 a forced loss) kept distinct from the 24 minimum derived-end state changes (13 copy/relocation, 1 rearranged allele, 2 losses, 8 unresolved); the two sets share tips and are not summed. Undirected marks for unpolarised changes; I-L FAM10 {DF5111, DF5123} gets an undirected bracket. The CEZ carriers of the I:32,199 arrangement (CEZ-047, -156, -263 and CEZ-138, -144) are joined by their shared flank haplotype without altering the tree.
+  - Data: `figure_inputs/handover/fig6b_tree_marks.tsv`; `site_history/analysis9/{core.nwk,motif_tree_summary.tsv,motif_tree_edges.tsv}`; `site_history/derived_events/{derived_events_by_arrangement.tsv,derived_events_states_by_isolate.tsv}`.
+- **Check:** no plot or legend claims that tree changes are independent origins.
